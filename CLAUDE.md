@@ -13,3 +13,12 @@ YouTube-Kanal @SchwarzeEpochen: Geschichte in langen Videos (keine Shorts), auf 
 ## Fakten
 - Aussagen mit Quellen prüfen, Unsicheres kennzeichnen.
 - Bei Bibelgeschichten klar sagen, was die Bibel erzählt und was historisch belegt ist.
+
+## Produktion
+- Spannend erzählen: Story-Loop pro Kapitel (Skill `story-loop`), jede offene Frage wird beantwortet.
+- Passende Musik ist immer Pflicht: Stimmung je Szene, leiser unter der Stimme.
+- Soundeffekte gezielt und passend zur Handlung.
+- Logische, weiche Bewegungen (Kamera, Karten, Übergänge).
+- Hochwertige Bauteile (Karten, Zeitstrahl, Einblendungen), die das Video abheben.
+- Nichts Klatschiges: keine falsch platzierten oder überlappenden Texte. Vor dem Upload Standbilder prüfen.
+- Nur Musik, Sounds und Bilder mit geklärter Lizenz; Quellen notieren.
