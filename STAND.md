@@ -5,3 +5,4 @@
 - Videoplan: 1 Ägypten/Pyramiden, 2 Römisches Reich, 3 Französische Revolution, 4 David gegen Goliat (Vorschlag).
 - Nächster Schritt: Testszene ca. 45 s zu Video 1 (noch nicht bestätigt), dann Skript.
 - Noch offen: Code für Langvideos (Schnitt, Musik, Upload).
+- Stil-Parameter in STIL.md festgelegt (noch vom Nutzer zu bestätigen).

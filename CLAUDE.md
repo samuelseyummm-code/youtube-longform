@@ -26,6 +26,6 @@ YouTube-Kanal @SchwarzeEpochen: Geschichte in langen Videos (keine Shorts), auf 
 ## Codewort "Projekt ALPHA"
 Schreibt der Nutzer "Projekt ALPHA", ist dieses Projekt gemeint (Kanal Schwarze Epochen). Dann:
 1. Diese Datei ganz lesen und befolgen.
-2. Stand in `STAND.md` lesen.
+2. Stand in `STAND.md` und Stil in `STIL.md` lesen.
 3. Kurz sagen, wo wir stehen, und den nächsten Schritt vorschlagen.
 Am Ende jeder Arbeitssitzung `STAND.md` aktualisieren.
