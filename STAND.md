@@ -1,8 +1,29 @@
 # Stand (14.12.2026)
 - Kanal @SchwarzeEpochen angelegt: Name, Banner, Profilbild, Beschreibung.
 - Skills installiert: yt-* und story-loop unter `.claude/skills/`.
-- Stimme: Gemini TTS geplant (Stimme noch nicht gewählt).
+- Videosprache jetzt **Englisch** (in CLAUDE.md festgehalten). Stimme: Gemini TTS **"Algenib"** (nach Hörprobe gewählt). Soundeffekte: selbst synthetisiert (vom Nutzer bestätigt).
 - Videoplan: 1 Ägypten/Pyramiden, 2 Römisches Reich, 3 Französische Revolution, 4 David gegen Goliat (Vorschlag).
-- Nächster Schritt: Testszene ca. 45 s zu Video 1 (noch nicht bestätigt), dann Skript.
-- Noch offen: Code für Langvideos (Schnitt, Musik, Upload).
-- Stil-Parameter in STIL.md festgelegt - Stil und Farben am 14.12. vom Nutzer bestätigt.
+- Stil-Parameter in STIL.md, Stil und Farben am 14.12. vom Nutzer bestätigt.
+
+## Testszene "Napoleon: The Retreat from Moscow" (14.12.2026, Branch `testszene-napoleon`)
+- Ordner `produktion/napoleon_test/`: `skript.md` (story-loop und Faktenprüfung mit Quellen), `render.py` (Bild), `audio.py` (Musik, Geräusche, Mischung), `align.py` (Wortzeiten), `tts_platzhalter.swift`.
+- Ergebnis: `produktion/napoleon_test/napoleon_testszene.mp4`, **60,4 s** mit Stimme Algenib, 1920x1080, 30 fps. Nicht hochgeladen.
+- Wortzeiten jetzt mit whisperx-Alignment (`align_gemini.py`, Modell wav2vec2 einmalig geladen). Alte Platzhalterdaten in `audio/platzhalter_daniel/`.
+- Stimmproben: `produktion/stimmproben/` (Google: Charon, Algenib, Orus, Iapetus; lokal: Qwen3-TTS).
+- 8 Szenen: brennendes Moskau, 5 Wochen Warten, Abmarsch 19.10., Schneesturm, Einfrieren "November", leere Kolonne, Minard-Karte, Beresina.
+- Untertitel wortgenau, 2-4 Wörter, aktives Wort in Ocker. Standbilder geprüft (Übergänge, Text nie über Text).
+- Pegel neu (Nutzer: Stimme kaum verständlich): Stimme verdichtet und -16 dB RMS, Musik unter Stimme -29 dB (13 dB Abstand), Gesamt -14 LUFS. Regeln in STIL.md angepasst.
+- Musik und Geräusche selbst synthetisiert, vom Nutzer nach Neumischung als passend bestätigt. Schrift DejaVu (freie Lizenz, `stil/fonts/`).
+
+## Offen
+- **Upload-Plan:** 3 Videos pro Woche à ca. 8 min (Mo/Mi/Fr 16:00).
+- **Studio-App gebaut** (`produktion/app/`, Start: `Studio starten.command`, Anleitung: `produktion/app/ANLEITUNG.md`): Videoliste, Prüfen und Freigeben am Handy, Wochenplan, Upload per YouTube Data API (privat und mit Termin), Push über ntfy, Passwort für Handy-Zugriff im WLAN. Getestet: Oberfläche (Handy-Größe), Login und Sicherheit, Video-Streaming. **Nicht getestet:** echter YouTube-Upload und ntfy-Versand (Zugangsdaten fehlen noch).
+- Nutzer muss einrichten: Google-Cloud-Projekt und OAuth-Client (YouTube), ntfy-App, Passwort. Danach Google-Audit beantragen, sonst bleiben API-Uploads privat.
+- Napoleon-Testszene ist als erstes Video in der App (Status „Zur Prüfung“).
+- **14.12.:** Fester Ablauf pro Video mit Skills (yt-plan, yt-script, story-loop, yt-package, yt-seo, yt-chapters) und Loop-Struktur für 8-Minuten-Videos in CLAUDE.md festgeschrieben. Kanalprofil `.claude/youtube/voice.md` ausgefüllt.
+- Offen: Napoleon-Testszene hat nur eine Schleife (laut Skill 2–3 pro Minute nötig); Titel, Beschreibung und Tags noch ohne yt-package/yt-seo.
+- Nichts committet, nichts auf GitHub.
+- Nutzer-Feedback zu Stimme Algenib im ganzen Video einholen.
+- Länge 60 s statt ca. 45 s (Algenib spricht ruhig). Optional: Tempo +8 % oder Skript kürzen.
+- Gemini-Kontingent gratis knapp (3.8-Modell: 10/Tag; dort wurde die Stilanweisung mitgesprochen, deshalb 2.5 nutzen). Für die Langvideos Abrechnung in AI Studio aktivieren.
+- Danach: Skript für Video 1. Noch offen: Code für Langvideos (Schnitt, Upload).

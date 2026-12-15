@@ -1,33 +1,30 @@
-# voice.md
+# voice.md – Kanalprofil @SchwarzeEpochen
 
-Copy this to `~/.claude/youtube/voice.md` and fill it in. Every skill in this pack reads it. Ten
-minutes here is worth more than any prompt you will ever write, because on YouTube you have to say
-the words out loud and a script in the wrong voice is unreadable on camera.
+Alle yt-Skills lesen diese Datei. Verbindlich sind außerdem CLAUDE.md und STIL.md.
 
 ## Who I am talking to
-
-One person. Name them properly - not "creators", but "someone with under a thousand subs who has
-made nine videos and cannot work out why none of them break 400 views".
+Schüler der 5. bis 13. Klasse, die ein Geschichtsthema aus dem Unterricht verstehen wollen und sich spannende Geschichten wünschen.
+Zum Beispiel: eine 15-Jährige, die morgen einen Test über Napoleon schreibt und lieber ein Video schaut als das Schulbuch zu lesen.
 
 ## How I actually talk
-
-Paste the transcript of your best-performing video here, or three of them. Not what you wish you
-sounded like.
+Englisch. Ruhiger, tiefer Erzähler (Stimme Algenib), wie in einer guten Dokumentation. Kurze, klare Sätze.
+Erst die Szene und der Mensch, dann die Fakten. Fachbegriffe werden sofort in einem halben Satz erklärt.
+Beispiel (Napoleon-Testszene): "Moscow, October 1812. Napoleon holds the city, but he is losing his army."
 
 ## Words I never use
-
-The ones that are not mine. Be specific: "unlock", "game-changer", "dive in", "let's get into it".
+Clickbait und Übertreibungen: "insane", "you won't believe", "shocking", "dive in", "let's get into it", "smash that like button".
+Keine drastischen Gewaltbeschreibungen. Verluste nennen wir als Zahl, nicht im Detail.
 
 ## Words I do use
-
-Your tics. The phrases that are yours. Keep them.
+Genaue Daten und Orte ("On October nineteenth, 1812"). Ehrliche Unsicherheit: "about", "more than", "historians estimate".
+Bei Bibelgeschichten: "The Bible tells…" getrennt von "Historians know…".
 
 ## What I will not claim
-
-Numbers I cannot show, results that are not mine, tools I have not used. Write them down so the
-skills refuse them for you instead of you catching it in the edit.
+Zahlen ohne Quelle. Schätzungen werden als Schätzung gesagt. Nichts erfinden, auch nicht für eine Wendung.
+Keine Aussagen über Reichweite oder Erfolg des Kanals.
 
 ## My format
-
-Length, how a video opens, whether there is an intro, whether you swear, whether you appear on
-camera, what the desk looks like.
+Lange Videos von ca. 8 Minuten, 3 pro Woche (Mo/Mi/Fr 16:00). Keine Shorts.
+Keine Person vor der Kamera: animierte Szenen in Silhouetten-Optik (Farben und Schrift laut STIL.md), Karten, Zeitstrahl.
+Kein Intro-Vorspann. Das Video beginnt direkt mit der Hook-Szene. Untertitel Wort für Wort, das aktive Wort in Ocker.
+Jedes 4. Video ist eine Bibelgeschichte. Musik und Soundeffekte selbst synthetisiert.

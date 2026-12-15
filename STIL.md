@@ -21,9 +21,10 @@ Figuren, Szenen, Texte und Musik sind eigene. Werte sind Startwerte für die Tes
 - Überschriften/Zahlen oben mittig, nie gleichzeitig über Figuren. Rand mindestens 100 px.
 
 ## Ton
-- Stimme ruhig, warm, 130-145 Wörter/min, Pause vor Schlüsselsätzen. Stimme -6 dB.
-- Musik je Szene passend, unter der Stimme abgesenkt auf ca. -23 dB, Aufbau zum Kapitelende.
-- Soundeffekte -10 dB, an Bild gebunden (Schritte, Wind, Stein, Papier, Whoosh, Zähler).
+- Stimme ruhig, warm, 130-145 Wörter/min, Pause vor Schlüsselsätzen. Stimme klar vorn: verdichtet (Kompressor), Präsenz 2-5 kHz, ca. -16 dB RMS beim Sprechen (14.12.: "-6 dB Spitze" war zu leise).
+- Musik je Szene passend, unter der Stimme mindestens 12 dB leiser als die Stimme (ca. -29 dB), in Pausen ca. -22 dB, Aufbau zum Kapitelende.
+- Soundeffekte Spitze ca. -12 dB, unter der Stimme 5 dB abgesenkt, an Bild gebunden (Schritte, Wind, Stein, Papier, Whoosh, Zähler).
+- Endmischung für YouTube: -14 LUFS, Spitze -1 dBTP.
 
 ## Dramaturgie
 - Einstieg mitten im Geschehen, eine offene Frage, Kapitel als Story-Loops, Antwort am Ende.

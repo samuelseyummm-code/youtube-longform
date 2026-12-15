@@ -1,0 +1,696 @@
+{
+ "dauer": 60.409,
+ "stimme": "Gemini Algenib",
+ "woerter": [
+  {
+   "word": "Moscow,",
+   "start": 1.1,
+   "end": 1.762,
+   "satz": 0
+  },
+  {
+   "word": "October",
+   "start": 2.283,
+   "end": 2.844,
+   "satz": 0
+  },
+  {
+   "word": "1812.",
+   "start": 3.044,
+   "end": 4.227,
+   "satz": 0
+  },
+  {
+   "word": "Napoleon",
+   "start": 5.048,
+   "end": 5.65,
+   "satz": 0
+  },
+  {
+   "word": "holds",
+   "start": 5.75,
+   "end": 6.171,
+   "satz": 0
+  },
+  {
+   "word": "the",
+   "start": 6.251,
+   "end": 6.351,
+   "satz": 0
+  },
+  {
+   "word": "city,",
+   "start": 6.411,
+   "end": 6.712,
+   "satz": 0
+  },
+  {
+   "word": "but",
+   "start": 7.233,
+   "end": 7.353,
+   "satz": 0
+  },
+  {
+   "word": "he",
+   "start": 7.413,
+   "end": 7.534,
+   "satz": 0
+  },
+  {
+   "word": "is",
+   "start": 7.614,
+   "end": 7.694,
+   "satz": 0
+  },
+  {
+   "word": "losing",
+   "start": 7.794,
+   "end": 8.215,
+   "satz": 0
+  },
+  {
+   "word": "his",
+   "start": 8.355,
+   "end": 8.496,
+   "satz": 0
+  },
+  {
+   "word": "army.",
+   "start": 8.676,
+   "end": 8.896,
+   "satz": 0
+  },
+  {
+   "word": "For",
+   "start": 9.728,
+   "end": 9.848,
+   "satz": 1
+  },
+  {
+   "word": "five",
+   "start": 9.988,
+   "end": 10.349,
+   "satz": 1
+  },
+  {
+   "word": "weeks",
+   "start": 10.45,
+   "end": 10.791,
+   "satz": 1
+  },
+  {
+   "word": "he",
+   "start": 10.891,
+   "end": 11.031,
+   "satz": 1
+  },
+  {
+   "word": "waits",
+   "start": 11.132,
+   "end": 11.473,
+   "satz": 1
+  },
+  {
+   "word": "for",
+   "start": 11.593,
+   "end": 11.733,
+   "satz": 1
+  },
+  {
+   "word": "the",
+   "start": 11.773,
+   "end": 11.854,
+   "satz": 1
+  },
+  {
+   "word": "Tsar",
+   "start": 11.894,
+   "end": 12.315,
+   "satz": 1
+  },
+  {
+   "word": "to",
+   "start": 12.395,
+   "end": 12.495,
+   "satz": 1
+  },
+  {
+   "word": "offer",
+   "start": 12.636,
+   "end": 12.876,
+   "satz": 1
+  },
+  {
+   "word": "peace.",
+   "start": 12.957,
+   "end": 13.318,
+   "satz": 1
+  },
+  {
+   "word": "It",
+   "start": 14.08,
+   "end": 14.16,
+   "satz": 1
+  },
+  {
+   "word": "never",
+   "start": 14.3,
+   "end": 14.581,
+   "satz": 1
+  },
+  {
+   "word": "comes.",
+   "start": 14.701,
+   "end": 15.103,
+   "satz": 1
+  },
+  {
+   "word": "On",
+   "start": 16.114,
+   "end": 16.194,
+   "satz": 2
+  },
+  {
+   "word": "October",
+   "start": 16.274,
+   "end": 16.755,
+   "satz": 2
+  },
+  {
+   "word": "nineteenth,",
+   "start": 16.815,
+   "end": 17.456,
+   "satz": 2
+  },
+  {
+   "word": "in",
+   "start": 17.897,
+   "end": 17.977,
+   "satz": 2
+  },
+  {
+   "word": "mild",
+   "start": 18.057,
+   "end": 18.498,
+   "satz": 2
+  },
+  {
+   "word": "autumn",
+   "start": 18.678,
+   "end": 18.918,
+   "satz": 2
+  },
+  {
+   "word": "weather,",
+   "start": 18.959,
+   "end": 19.279,
+   "satz": 2
+  },
+  {
+   "word": "he",
+   "start": 19.68,
+   "end": 19.8,
+   "satz": 2
+  },
+  {
+   "word": "orders",
+   "start": 19.96,
+   "end": 20.301,
+   "satz": 2
+  },
+  {
+   "word": "the",
+   "start": 20.381,
+   "end": 20.501,
+   "satz": 2
+  },
+  {
+   "word": "retreat.",
+   "start": 20.541,
+   "end": 20.982,
+   "satz": 2
+  },
+  {
+   "word": "Everyone",
+   "start": 21.752,
+   "end": 22.174,
+   "satz": 3
+  },
+  {
+   "word": "knows",
+   "start": 22.234,
+   "end": 22.575,
+   "satz": 3
+  },
+  {
+   "word": "the",
+   "start": 22.635,
+   "end": 22.755,
+   "satz": 3
+  },
+  {
+   "word": "ending:",
+   "start": 22.896,
+   "end": 23.217,
+   "satz": 3
+  },
+  {
+   "word": "the",
+   "start": 23.738,
+   "end": 23.859,
+   "satz": 3
+  },
+  {
+   "word": "Russian",
+   "start": 23.919,
+   "end": 24.3,
+   "satz": 3
+  },
+  {
+   "word": "winter",
+   "start": 24.36,
+   "end": 24.782,
+   "satz": 3
+  },
+  {
+   "word": "destroyed",
+   "start": 24.942,
+   "end": 25.604,
+   "satz": 3
+  },
+  {
+   "word": "his",
+   "start": 25.664,
+   "end": 25.805,
+   "satz": 3
+  },
+  {
+   "word": "army.",
+   "start": 25.965,
+   "end": 26.206,
+   "satz": 3
+  },
+  {
+   "word": "But",
+   "start": 27.156,
+   "end": 27.277,
+   "satz": 4
+  },
+  {
+   "word": "the",
+   "start": 27.317,
+   "end": 27.437,
+   "satz": 4
+  },
+  {
+   "word": "hard",
+   "start": 27.497,
+   "end": 27.758,
+   "satz": 4
+  },
+  {
+   "word": "frost",
+   "start": 27.858,
+   "end": 28.259,
+   "satz": 4
+  },
+  {
+   "word": "only",
+   "start": 28.499,
+   "end": 28.74,
+   "satz": 4
+  },
+  {
+   "word": "came",
+   "start": 28.82,
+   "end": 29.181,
+   "satz": 4
+  },
+  {
+   "word": "in",
+   "start": 29.301,
+   "end": 29.381,
+   "satz": 4
+  },
+  {
+   "word": "November.",
+   "start": 29.461,
+   "end": 29.942,
+   "satz": 4
+  },
+  {
+   "word": "By",
+   "start": 31.225,
+   "end": 31.386,
+   "satz": 5
+  },
+  {
+   "word": "then,",
+   "start": 31.446,
+   "end": 31.748,
+   "satz": 5
+  },
+  {
+   "word": "most",
+   "start": 32.11,
+   "end": 32.392,
+   "satz": 5
+  },
+  {
+   "word": "of",
+   "start": 32.432,
+   "end": 32.493,
+   "satz": 5
+  },
+  {
+   "word": "the",
+   "start": 32.533,
+   "end": 32.634,
+   "satz": 5
+  },
+  {
+   "word": "army",
+   "start": 32.775,
+   "end": 33.036,
+   "satz": 5
+  },
+  {
+   "word": "was",
+   "start": 33.197,
+   "end": 33.358,
+   "satz": 5
+  },
+  {
+   "word": "already",
+   "start": 33.519,
+   "end": 33.962,
+   "satz": 5
+  },
+  {
+   "word": "gone.",
+   "start": 34.043,
+   "end": 34.405,
+   "satz": 5
+  },
+  {
+   "word": "More",
+   "start": 35.156,
+   "end": 35.316,
+   "satz": 6
+  },
+  {
+   "word": "than",
+   "start": 35.356,
+   "end": 35.497,
+   "satz": 6
+  },
+  {
+   "word": "four",
+   "start": 35.617,
+   "end": 35.897,
+   "satz": 6
+  },
+  {
+   "word": "hundred",
+   "start": 35.997,
+   "end": 36.338,
+   "satz": 6
+  },
+  {
+   "word": "thousand",
+   "start": 36.398,
+   "end": 36.858,
+   "satz": 6
+  },
+  {
+   "word": "men",
+   "start": 36.938,
+   "end": 37.198,
+   "satz": 6
+  },
+  {
+   "word": "marched",
+   "start": 37.399,
+   "end": 37.799,
+   "satz": 6
+  },
+  {
+   "word": "into",
+   "start": 37.899,
+   "end": 38.12,
+   "satz": 6
+  },
+  {
+   "word": "Russia.",
+   "start": 38.18,
+   "end": 38.54,
+   "satz": 6
+  },
+  {
+   "word": "Only",
+   "start": 39.281,
+   "end": 39.541,
+   "satz": 6
+  },
+  {
+   "word": "about",
+   "start": 39.621,
+   "end": 39.902,
+   "satz": 6
+  },
+  {
+   "word": "one",
+   "start": 40.122,
+   "end": 40.222,
+   "satz": 6
+  },
+  {
+   "word": "hundred",
+   "start": 40.342,
+   "end": 40.682,
+   "satz": 6
+  },
+  {
+   "word": "thousand",
+   "start": 40.722,
+   "end": 41.223,
+   "satz": 6
+  },
+  {
+   "word": "reached",
+   "start": 41.423,
+   "end": 41.724,
+   "satz": 6
+  },
+  {
+   "word": "Moscow.",
+   "start": 41.824,
+   "end": 42.284,
+   "satz": 6
+  },
+  {
+   "word": "Hunger,",
+   "start": 42.954,
+   "end": 43.376,
+   "satz": 7
+  },
+  {
+   "word": "disease",
+   "start": 43.657,
+   "end": 44.199,
+   "satz": 7
+  },
+  {
+   "word": "and",
+   "start": 44.36,
+   "end": 44.44,
+   "satz": 7
+  },
+  {
+   "word": "desertion",
+   "start": 44.48,
+   "end": 45.023,
+   "satz": 7
+  },
+  {
+   "word": "had",
+   "start": 45.364,
+   "end": 45.505,
+   "satz": 7
+  },
+  {
+   "word": "cost",
+   "start": 45.585,
+   "end": 45.946,
+   "satz": 7
+  },
+  {
+   "word": "more",
+   "start": 46.027,
+   "end": 46.228,
+   "satz": 7
+  },
+  {
+   "word": "men",
+   "start": 46.288,
+   "end": 46.549,
+   "satz": 7
+  },
+  {
+   "word": "than",
+   "start": 46.649,
+   "end": 46.81,
+   "satz": 7
+  },
+  {
+   "word": "any",
+   "start": 47.051,
+   "end": 47.232,
+   "satz": 7
+  },
+  {
+   "word": "battle.",
+   "start": 47.292,
+   "end": 47.633,
+   "satz": 7
+  },
+  {
+   "word": "The",
+   "start": 48.574,
+   "end": 48.674,
+   "satz": 8
+  },
+  {
+   "word": "winter",
+   "start": 48.735,
+   "end": 49.095,
+   "satz": 8
+  },
+  {
+   "word": "did",
+   "start": 49.176,
+   "end": 49.336,
+   "satz": 8
+  },
+  {
+   "word": "not",
+   "start": 49.376,
+   "end": 49.557,
+   "satz": 8
+  },
+  {
+   "word": "start",
+   "start": 49.697,
+   "end": 50.018,
+   "satz": 8
+  },
+  {
+   "word": "the",
+   "start": 50.078,
+   "end": 50.158,
+   "satz": 8
+  },
+  {
+   "word": "disaster.",
+   "start": 50.198,
+   "end": 50.76,
+   "satz": 8
+  },
+  {
+   "word": "It",
+   "start": 51.361,
+   "end": 51.421,
+   "satz": 8
+  },
+  {
+   "word": "finished",
+   "start": 51.582,
+   "end": 51.983,
+   "satz": 8
+  },
+  {
+   "word": "it.",
+   "start": 52.063,
+   "end": 52.123,
+   "satz": 8
+  },
+  {
+   "word": "And",
+   "start": 52.853,
+   "end": 52.933,
+   "satz": 9
+  },
+  {
+   "word": "the",
+   "start": 52.974,
+   "end": 53.094,
+   "satz": 9
+  },
+  {
+   "word": "worst",
+   "start": 53.134,
+   "end": 53.455,
+   "satz": 9
+  },
+  {
+   "word": "was",
+   "start": 53.515,
+   "end": 53.636,
+   "satz": 9
+  },
+  {
+   "word": "still",
+   "start": 53.716,
+   "end": 53.977,
+   "satz": 9
+  },
+  {
+   "word": "waiting,",
+   "start": 54.037,
+   "end": 54.418,
+   "satz": 9
+  },
+  {
+   "word": "at",
+   "start": 54.819,
+   "end": 54.9,
+   "satz": 9
+  },
+  {
+   "word": "an",
+   "start": 54.94,
+   "end": 55.0,
+   "satz": 9
+  },
+  {
+   "word": "icy",
+   "start": 55.201,
+   "end": 55.501,
+   "satz": 9
+  },
+  {
+   "word": "river",
+   "start": 55.582,
+   "end": 55.863,
+   "satz": 9
+  },
+  {
+   "word": "called",
+   "start": 56.123,
+   "end": 56.505,
+   "satz": 9
+  },
+  {
+   "word": "the",
+   "start": 56.725,
+   "end": 56.826,
+   "satz": 9
+  },
+  {
+   "word": "Berezina.",
+   "start": 56.866,
+   "end": 57.528,
+   "satz": 9
+  }
+ ]
+}

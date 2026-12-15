@@ -1,0 +1,12 @@
+{
+  "name": "Schwarze Epochen Studio",
+  "short_name": "Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0E0E0F",
+  "theme_color": "#0E0E0F",
+  "icons": [
+    {"src": "/static/icon.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "/static/icon180.png", "sizes": "180x180", "type": "image/png"}
+  ]
+}
