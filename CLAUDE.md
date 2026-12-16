@@ -29,3 +29,12 @@ Schreibt der Nutzer "Projekt ALPHA", ist dieses Projekt gemeint (Kanal Schwarze 
 2. Stand in `STAND.md` und Stil in `STIL.md` lesen.
 3. Kurz sagen, wo wir stehen, und den nächsten Schritt vorschlagen.
 Am Ende jeder Arbeitssitzung `STAND.md` aktualisieren.
+
+## Entscheidungen (Stand 16.12.2026)
+- Kanal: Schwarze Epochen (@SchwarzeEpochen) ist bereits angelegt mit Name, Banner, Profilbild, Beschreibung. Nicht neu anlegen.
+- Stil und Farben: verbindlich, siehe `STIL.md` und `stil/referenz_napoleon.png` (vom Nutzer bestätigt).
+- Stimme: männlich, tief, warm, ruhig (Gemini TTS, Vorschlag `Charon`). Nutzer wünscht eine ENGLISCHE Stimme.
+- Offen, Nutzer entscheidet: Sprache des ganzen Kanals (Deutsch oder Englisch) und "Für Kinder gemacht?" bei YouTube.
+- Themenplan: Nutzer hat noch keinen festgelegt. Gewünscht ist ein Vorschlag nach Schulstoff, jedes 4. Video Bibelgeschichte.
+- Testszene: Napoleon, Rückzug aus Moskau 1812. Zuerst als Datei liefern, nichts hochladen, bis der Nutzer es sagt.
+- Zum Hochladen und für Push-Nachrichten gibt es im Repo social-autopilot (anderes Projekt) fertigen Code. Dort nichts ändern, nur ansehen.
