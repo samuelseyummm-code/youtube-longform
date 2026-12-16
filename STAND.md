@@ -7,17 +7,14 @@
 - Noch offen: Code für Langvideos (Schnitt, Musik, Upload).
 - Stil-Parameter in STIL.md festgelegt - Stil und Farben am 14.12. vom Nutzer bestätigt.
 
-# ZIEL: Vollautomatik bis 30.12.2026 (Nutzer, 16.12.)
-Ein Video pro Woche entsteht ohne Handarbeit: Thema aus Plan, Skript, Stimme, Bild, Musik, Untertitel, Prüfung, privater Upload, Push-Nachricht, Freigabe per Knopfdruck.
-## Bis 23.12. (Pipeline von Hand auslösbar)
-- Testszene Napoleon fertig und vom Nutzer freigegeben.
-- Ein Befehl erzeugt aus einem Thema ein komplettes MP4 (Skript, TTS, Szenen-Renderer im Stil von STIL.md, Musik/SFX, Untertitel, Standbild-Prüfung).
-- Themenplan 12 Videos in `plan.yaml`.
-## Bis 30.12. (Automatik)
-- GitHub Actions: wöchentlich nächstes Thema aus `plan.yaml` rendern.
-- YouTube-API-Upload (privat) für @SchwarzeEpochen, Push-Nachricht, Freigabe-Knopf (Code aus social-autopilot als Vorbild).
-- Qualitätsprüfung automatisch: Text überlappt nicht, Lautstärke, Länge, Faktenliste mit Quellen.
-## Vom Nutzer nötig
-- GEMINI_API_KEY und YouTube-OAuth (Kanal @SchwarzeEpochen wählen) als GitHub-Secrets.
+# ZIEL (Nutzer, 16.12.): komplett fertig bis 23.12., dann Vollautomatik
+- Bis 23.12.: alles fertig gebaut. Der Nutzer schaut sich bis dahin alles selbst an (Testszene, erstes komplettes Video, Themenplan `plan.yaml`).
+- Am 23.12. schaltet Claude die Automatik scharf (GitHub-Actions-Zeitplan, GitHub-Secrets, Upload).
+- Ablauf danach ohne Handarbeit bis zum öffentlichen Upload, KEINE manuelle Freigabe (Wunsch des Nutzers).
+- Ersatz für die Freigabe: automatische Faktenprüfung (Jahreszahlen, Namen, Quellenliste) und Qualitätsprüfung (Text überlappt nicht, Lautstärke, Länge). Bei Fehlschlag: nicht veröffentlichen, Push-Nachricht an den Nutzer.
+- Pipeline: Thema aus plan.yaml, Skript, Stimme, Szenen im Stil von STIL.md, Musik/SFX, Untertitel, Prüfung, Upload, Push.
+## Vom Nutzer nötig (nur Eingaben, keine Passwörter in den Chat)
+- GEMINI_API_KEY und YouTube-OAuth für @SchwarzeEpochen als GitHub-Secrets.
 - Entscheidungen: Kanalsprache, "Für Kinder gemacht?".
-- Hinweis: Uploads einer nicht geprüften YouTube-API-App bleiben privat, bis das API-Audit durch ist. Bis dahin Freigabe manuell in YouTube Studio.
+## Zu prüfen
+- Ob Uploads öffentlich gehen, hängt vom YouTube-API-Audit des verwendeten Google-Cloud-Projekts ab. Nicht annehmen: früh mit einem Test-Upload prüfen. Bleibt es privat, Veröffentlichung zunächst per Hand oder Audit beantragen.
