@@ -59,6 +59,24 @@ def notify(titel, text, vid=None, prio='default', tags='film_frames'):
         traceback.print_exc(); return False
 
 
+def youtube_erinnern():
+    """7-Tage-Grenze im Testmodus: einen Tag vorher erinnern, beim Ablauf noch einmal."""
+    import time
+    ab = YT.ablauf()
+    if not ab: return
+    rest = ab - time.time()
+    wann = dt.datetime.fromtimestamp(ab).strftime('%a %d.%m. %H:%M')
+    if rest <= 0 or YT.merker('abgelaufen'):
+        if not YT.merker('gemeldetAbgelaufen') and notify('YouTube neu verbinden ⚠️',
+                'Die Verbindung ist abgelaufen. Uploads gehen erst wieder nach dem Neu-Verbinden. Am Mac: Studio → Einstellungen → „Neu verbinden“.',
+                None, 'high', 'warning'):
+            YT.markiere(gemeldetAbgelaufen=True)
+    elif rest < 86400 and not YT.merker('gemeldetBald'):
+        if notify('YouTube-Verbindung läuft bald ab', f'Läuft ab: {wann}. Am Mac: Studio → Einstellungen → „Neu verbinden“ (30 Sekunden).',
+                  None, 'high', 'hourglass'):
+            YT.markiere(gemeldetBald=True)
+
+
 def waechter():
     """Prüft jede Minute: neue Videos zur Prüfung -> einmal benachrichtigen."""
     import time
@@ -68,6 +86,10 @@ def waechter():
                 if v.get('status') == 'pruefen' and not v.get('gemeldetPruefen'):
                     if notify('Video bereit zur Prüfung', v.get('titel', v['id']), v['id'], 'high', 'eyes'):
                         d = load(v['id']); d['gemeldetPruefen'] = True; save(v['id'], d)
+        except Exception:
+            traceback.print_exc()
+        try:
+            youtube_erinnern()
         except Exception:
             traceback.print_exc()
         time.sleep(60)

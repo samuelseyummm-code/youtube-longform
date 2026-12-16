@@ -18,6 +18,7 @@ Solange das Terminal-Fenster offen ist, läuft die App, und der Mac geht nicht i
 3. Prüfliste abhaken, dann **„Freigeben & hochladen“**. Die App lädt das Video privat hoch und setzt den Termin. Nach dem Upload kommt eine Push-Nachricht.
 
 ## Wichtig
+- **Wöchentlich neu verbinden:** Die Google-App ist im Testmodus, deshalb gilt die YouTube-Verbindung nur 7 Tage. Einen Tag vorher kommt eine Push-Nachricht (und ein Hinweis in der App). Dann am Mac: Einstellungen → „Neu verbinden“ → Konto wählen → „Continue“ → erlauben. Dauert ca. 30 Sekunden. Abgelöst wird das erst mit „In Produktion“ (braucht öffentliche Startseite und Datenschutzerklärung).
 - **Privat-Sperre:** Solange Google dein API-Projekt nicht geprüft hat („Audit“), lässt YouTube per API hochgeladene Videos privat. Bis dahin in YouTube Studio auf „Planen“ stellen.
 - Die Ordner `produktion/app/daten/` (Zugangsdaten) und `.env` kommen nie in Git.
 - Von unterwegs (außerhalb des WLANs) geht es nur mit einem VPN wie Tailscale. Das kann später ergänzt werden.

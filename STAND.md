@@ -22,8 +22,11 @@
 - Napoleon-Testszene ist als erstes Video in der App (Status „Zur Prüfung“).
 - **14.12.:** Fester Ablauf pro Video mit Skills (yt-plan, yt-script, story-loop, yt-package, yt-seo, yt-chapters) und Loop-Struktur für 8-Minuten-Videos in CLAUDE.md festgeschrieben. Kanalprofil `.claude/youtube/voice.md` ausgefüllt.
 - Offen: Napoleon-Testszene hat nur eine Schleife (laut Skill 2–3 pro Minute nötig); Titel, Beschreibung und Tags noch ohne yt-package/yt-seo.
-- Nichts committet, nichts auf GitHub.
+- Auf GitHub: Branch testszene-napoleon, PR #1 nach main (offen).
+- **16.12.: YouTube verbunden** (Google-Cloud-Projekt `schwarze-epochen-studio`, OAuth-Client „Studio-App Mac“, Testnutzer eingetragen). App zeigt „Verbunden mit Schwarze Epochen“. Status bleibt „Testing“ (Entscheidung Nutzer 16.12.): Verbindung gilt 7 Tage, die App erinnert einen Tag vorher per Push und Hinweis, Nutzer verbindet am Mac neu. Aktuelle Verbindung gültig bis 23.12. 19:31. „In Produktion“ erst zusammen mit dem Google-Audit (braucht öffentliche Startseite und Datenschutzerklärung). Noch kein Probe-Upload.
 - Nutzer-Feedback zu Stimme Algenib im ganzen Video einholen.
 - Länge 60 s statt ca. 45 s (Algenib spricht ruhig). Optional: Tempo +8 % oder Skript kürzen.
 - Gemini-Kontingent gratis knapp (3.8-Modell: 10/Tag; dort wurde die Stilanweisung mitgesprochen, deshalb 2.5 nutzen). Für die Langvideos Abrechnung in AI Studio aktivieren.
 - Danach: Skript für Video 1. Noch offen: Code für Langvideos (Schnitt, Upload).
+- **16.12.: Push eingerichtet** (ntfy, Thema in `produktion/app/daten/einstellungen.json`). Test-Nachricht von ntfy.sh angenommen; Empfang auf dem Handy vom Nutzer zu bestätigen. Handy-Zugriff (Passwort) noch nicht eingerichtet.
+- **16.12.: Musik von Pixabay** (5 Titel, je 11–20 min, ohne Content ID, nicht KI) nach Hörprobe vom Nutzer freigegeben. Dateien in `produktion/sounds/pixabay/` (nicht in Git), Liste und Zuordnung in `produktion/sounds/LIZENZEN.md`.

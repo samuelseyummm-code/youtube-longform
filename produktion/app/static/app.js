@@ -54,7 +54,12 @@ async function listView() {
   const ord = { pruefen: 0, fehler: 1, hochladen: 2, entwurf: 3, hochgeladen: 4 };
   vs.sort((a, b) => (ord[a.status] ?? 9) - (ord[b.status] ?? 9));
   const offen = vs.filter(v => v.status === 'pruefen').length;
-  main.innerHTML = `
+  const yt = await api('/api/youtube').catch(() => ({}));
+  if (!aktuell(n)) return;
+  const bald = yt.ablauf && !yt.abgelaufen && yt.ablauf * 1000 - Date.now() < 86400000;
+  const warn = yt.abgelaufen ? 'YouTube-Verbindung abgelaufen – am Mac unter Einstellungen „Neu verbinden“.'
+    : bald ? 'YouTube-Verbindung läuft in weniger als 24 Stunden ab – am Mac „Neu verbinden“.' : '';
+  main.innerHTML = (warn ? `<a href="#einst" class="card" style="display:block;border-color:var(--rot);color:var(--creme);text-decoration:none">⚠️ ${warn}</a>` : '') + `
     <p class="label" style="margin:4px 2px 12px">${offen ? (offen > 1 ? `${offen} Videos warten auf deine Prüfung` : '1 Video wartet auf deine Prüfung') : 'Alle Videos'}</p>
     <div class="vlist">${vs.length ? vs.map(v => `
       <div class="vitem" data-id="${esc(v.id)}">
@@ -242,8 +247,11 @@ async function einstView() {
   main.innerHTML = `
   <div class="card">
     <h3 style="font-size:19px;margin-bottom:8px">YouTube</h3>
-    ${yt.verbunden ? `<p>✅ Verbunden${yt.kanal ? ' mit <b>' + esc(yt.kanal) + '</b>' : ''}.</p>${yt.fehler ? `<p class="hint" style="color:var(--rot)">${esc(yt.fehler)}</p>` : ''}
-      ${e.lokal ? '<button class="btn danger" id="trennen">Verbindung trennen</button>' : ''}` : e.lokal ? `
+    ${yt.abgelaufen ? `<p style="color:var(--rot)">⚠️ ${esc(yt.fehler)}</p>
+      ${e.lokal ? '<button class="btn primary" id="verb">Neu verbinden</button>' : '<p class="hint">Am Mac neu verbinden.</p>'}` :
+    yt.verbunden ? `<p>✅ Verbunden${yt.kanal ? ' mit <b>' + esc(yt.kanal) + '</b>' : ''}.</p>${yt.fehler ? `<p class="hint" style="color:var(--rot)">${esc(yt.fehler)}</p>` : ''}
+      ${yt.ablauf ? `<p class="hint">Gültig bis <b>${fmtTermin(new Date(yt.ablauf * 1000).toISOString())}</b>. Google erlaubt im Testmodus nur 7 Tage; einen Tag vorher kommt eine Erinnerung aufs Handy.</p>` : ''}
+      ${e.lokal ? '<div class="row"><button class="btn primary" id="verb">Neu verbinden</button><button class="btn danger" id="trennen">Trennen</button></div>' : ''}` : e.lokal ? `
       <ol class="steps">
         <li>In der <a href="https://console.cloud.google.com/" target="_blank">Google Cloud Console</a> ein Projekt anlegen.</li>
         <li>Unter „APIs &amp; Dienste“ die <b>YouTube Data API v3</b> aktivieren.</li>

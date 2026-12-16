@@ -8,7 +8,7 @@ YouTube-Kanal @SchwarzeEpochen: Geschichte in langen Videos (keine Shorts).
 - Stimme: Gemini TTS **"Algenib"** (tief, warm, ruhig; vom Nutzer am 14.12.2026 nach Hörprobe gewählt statt "Charon").
   Modell `gemini-2.5-flash-preview-tts`, Schlüssel in `.env` (`GEMINI_API_KEY`, nie committen). Werkzeug: `produktion/gemini_tts.py`.
   Ganzes Skript in EINER Anfrage erzeugen (gleichmäßiger Klang, Gratis-Kontingent nur ca. 10 Anfragen/Tag pro Modell).
-- Soundeffekte und Musik: **selbst synthetisiert** (`audio.py`, eigenes Werk, Lizenz geklärt). Vom Nutzer am 14.12.2026 als passend bestätigt; YouTube Audio Library nur bei Bedarf ergänzen.
+- Soundeffekte und Musik: **selbst synthetisiert** (`audio.py`, eigenes Werk, Lizenz geklärt). Vom Nutzer am 14.12.2026 als passend bestätigt; Ergänzend Musik von Pixabay (Liste und Prüfung in `produktion/sounds/LIZENZEN.md`): nur Titel ohne „Content ID Registered“ und ohne KI-Kennzeichnung, Status vor jeder Nutzung neu prüfen. YouTube Audio Library nur bei Bedarf ergänzen.
 
 ## Zielgruppe
 - Hauptsächlich Schüler der 5. bis 13. Klasse.

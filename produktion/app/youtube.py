@@ -2,7 +2,7 @@
 - OAuth "Desktop-App" mit Loopback-Weiterleitung auf diese lokale App
 - Upload per Resumable-Upload (videos.insert), Vorschaubild per thumbnails.set
 Zugangsdaten liegen in daten/ (nicht in Git)."""
-import http.client, json, os, secrets, time, urllib.parse, urllib.request
+import http.client, json, os, secrets, time, urllib.error, urllib.parse, urllib.request
 
 DATEN = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'daten')
 CLIENT = os.path.join(DATEN, 'client_secret.json')
@@ -46,19 +46,59 @@ def finish_auth(code, state):
     tok = _post('https://oauth2.googleapis.com/token', {'code': code, 'client_id': c['client_id'], 'client_secret': c['client_secret'],
                                                         'redirect_uri': _state['redirect'], 'grant_type': 'authorization_code'})
     tok['expires_at'] = time.time() + tok.get('expires_in', 3600) - 60
+    tok['verbunden_am'] = time.time()   # Google-App im Testmodus: Refresh-Token gilt 7 Tage ab Zustimmung
+    _save(tok)
+
+
+TESTMODUS_TAGE = 7
+
+
+class Abgelaufen(RuntimeError):
+    pass
+
+
+def _save(tok):
     with open(TOKEN, 'w') as f: json.dump(tok, f)
     os.chmod(TOKEN, 0o600)
 
 
+def _load():
+    tok = json.load(open(TOKEN))
+    if 'verbunden_am' not in tok:   # ältere Token-Datei: Erstellzeit der Datei nehmen
+        st = os.stat(TOKEN); tok['verbunden_am'] = getattr(st, 'st_birthtime', st.st_mtime); _save(tok)
+    return tok
+
+
+def ablauf():
+    """Zeitpunkt (Unix), an dem die Verbindung im Testmodus abläuft, oder None."""
+    if not os.path.exists(TOKEN): return None
+    return _load()['verbunden_am'] + TESTMODUS_TAGE * 86400
+
+
+def markiere(**kw):
+    tok = _load(); tok.update(kw); _save(tok)
+
+
+def merker(k):
+    return _load().get(k) if os.path.exists(TOKEN) else None
+
+
 def access_token():
     if not os.path.exists(TOKEN): raise RuntimeError('Nicht mit YouTube verbunden.')
-    tok = json.load(open(TOKEN))
+    tok = _load()
+    if tok.get('abgelaufen'): raise Abgelaufen('YouTube-Verbindung abgelaufen. Am Mac neu verbinden (Einstellungen).')
     if time.time() > tok.get('expires_at', 0):
         c = client()
-        new = _post('https://oauth2.googleapis.com/token', {'refresh_token': tok['refresh_token'], 'client_id': c['client_id'],
-                                                            'client_secret': c['client_secret'], 'grant_type': 'refresh_token'})
+        try:
+            new = _post('https://oauth2.googleapis.com/token', {'refresh_token': tok['refresh_token'], 'client_id': c['client_id'],
+                                                                'client_secret': c['client_secret'], 'grant_type': 'refresh_token'})
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 401) and b'invalid_grant' in e.read():
+                tok['abgelaufen'] = True; _save(tok)
+                raise Abgelaufen('YouTube-Verbindung abgelaufen. Am Mac neu verbinden (Einstellungen).')
+            raise
         tok['access_token'] = new['access_token']; tok['expires_at'] = time.time() + new.get('expires_in', 3600) - 60
-        with open(TOKEN, 'w') as f: json.dump(tok, f)
+        _save(tok)
     return tok['access_token']
 
 
@@ -67,7 +107,12 @@ def disconnect():
 
 
 def status():
-    s = {'client': client() is not None, 'verbunden': os.path.exists(TOKEN), 'kanal': None, 'fehler': None}
+    s = {'client': client() is not None, 'verbunden': os.path.exists(TOKEN), 'kanal': None, 'fehler': None,
+         'ablauf': ablauf(), 'abgelaufen': bool(merker('abgelaufen'))}
+    if s['ablauf'] and time.time() > s['ablauf']: s['abgelaufen'] = True
+    if s['abgelaufen']:
+        s['verbunden'] = False; s['fehler'] = 'Verbindung abgelaufen (7-Tage-Grenze im Testmodus). Bitte neu verbinden.'
+        return s
     if s['verbunden']:
         try:
             req = urllib.request.Request('https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true',

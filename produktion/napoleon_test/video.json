@@ -18,5 +18,6 @@
  "synthetisch": false,
  "status": "pruefen",
  "checkliste": {},
- "upload": {}
+ "upload": {},
+ "gemeldetPruefen": true
 }
