@@ -30,3 +30,6 @@
 - Danach: Skript für Video 1. Noch offen: Code für Langvideos (Schnitt, Upload).
 - **16.12.: Push eingerichtet** (ntfy, Thema in `produktion/app/daten/einstellungen.json`). Test-Nachricht von ntfy.sh angenommen; Empfang auf dem Handy vom Nutzer zu bestätigen. Handy-Zugriff (Passwort) noch nicht eingerichtet.
 - **16.12.: Musik von Pixabay** (5 Titel, je 11–20 min, ohne Content ID, nicht KI) nach Hörprobe vom Nutzer freigegeben. Dateien in `produktion/sounds/pixabay/` (nicht in Git), Liste und Zuordnung in `produktion/sounds/LIZENZEN.md`.
+- **16.12.: 4-Wochen-Plan** (12 Videos) als Entwurf in `produktion/plan_4_wochen.md`; Video 1–4 vom Nutzer vorgegeben (Ägypten, Rom, Franz. Revolution, David gegen Goliat), 5–12 Vorschläge. Wartet auf Freigabe.
+- „Für Kinder gemacht?“: Tendenz des Nutzers **Nein** (Klasse 5–13, Fokus Ältere). Endgültig entscheidet er beim ersten Upload.
+- Hinweis Nutzer: Repo `social-autopilot` (Kanal „Besser Jeden Tag“) enthält fertigen Code für YouTube-Upload, ntfy und eine Cloud-App (GitHub Actions + Dashboard auf Cloudflare Pages). Nur ansehen und wiederverwenden, nichts daran ändern.

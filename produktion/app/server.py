@@ -16,6 +16,8 @@ PORT = int(os.environ.get('PORT', 8765))
 LOCK = threading.Lock()
 STATUS = ['entwurf', 'pruefen', 'freigegeben', 'hochladen', 'hochgeladen', 'fehler']
 DEFAULT_PLAN = {'tage': [0, 2, 4], 'uhrzeit': '16:00', 'proWoche': 3}   # Mo, Mi, Fr
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import themen as TH   # produktion/themen.py
 EINST = os.path.join(YT.DATEN, 'einstellungen.json')
 SESS = set()
 
@@ -86,6 +88,15 @@ def waechter():
                 if v.get('status') == 'pruefen' and not v.get('gemeldetPruefen'):
                     if notify('Video bereit zur Prüfung', v.get('titel', v['id']), v['id'], 'high', 'eyes'):
                         d = load(v['id']); d['gemeldetPruefen'] = True; save(v['id'], d)
+        except Exception:
+            traceback.print_exc()
+        try:
+            d = TH.laden(); neu = [t for t in d['themen'] if t['status'] == 'vorschlag' and not t.get('gemeldet')]
+            if neu and notify('Neuer Themenplan zur Freigabe', f"{len(neu)} neue Themen, z. B. „{neu[0]['thema']}“. Bitte in der App ansehen.",
+                              None, 'default', 'memo'):
+                for t in d['themen']:
+                    if t in neu: t['gemeldet'] = True
+                TH.speichern(d)
         except Exception:
             traceback.print_exc()
         try:
@@ -248,6 +259,7 @@ class H(BaseHTTPRequestHandler):
                 if rel.startswith('..') or os.path.isabs(rel): return self.send(403, {'fehler': 'verboten'})
                 return self.file(vpath(m.group(1), rel))
             if p == '/api/plan': return self.send(200, {'plan': plan(), 'termine': termine()})
+            if p == '/api/themen': return self.send(200, {'themen': TH.laden()['themen'], 'status': TH.status()})
             if p == '/api/youtube': return self.send(200, YT.status())
             if p == '/api/youtube/connect':
                 if not YT.client(): return self.send(400, {'fehler': 'Erst die Client-Datei hochladen.'})
@@ -311,6 +323,19 @@ class H(BaseHTTPRequestHandler):
                 save(vid, d)
                 threading.Thread(target=upload_job, args=(vid,), daemon=True).start()
                 return self.send(200, info(vid))
+            if p == '/api/themen':
+                b = self.body(); d = TH.laden(); geaendert = 0
+                for t in d['themen']:
+                    if t['status'] != 'vorschlag': continue
+                    if b.get('aktion') == 'freigeben' and (b.get('nrs') == 'alle' or t['nr'] in (b.get('nrs') or [])):
+                        t['status'] = 'freigegeben'; geaendert += 1
+                    elif b.get('aktion') == 'ablehnen' and t['nr'] == b.get('nr'):
+                        t['status'] = 'abgelehnt'; t['wunsch'] = str(b.get('wunsch', ''))[:500]; geaendert += 1
+                    else: continue
+                    t['geaendert'] = dt.datetime.now().isoformat(timespec='seconds')
+                if not geaendert: return self.send(400, {'fehler': 'Nichts zu ändern (nur Vorschläge lassen sich freigeben oder ablehnen).'})
+                TH.speichern(d)
+                return self.send(200, {'themen': d['themen'], 'status': TH.status()})
             if p == '/api/plan':
                 b = self.body(); pl = plan()
                 if 'tage' in b: pl['tage'] = sorted({int(x) for x in b['tage'] if 0 <= int(x) <= 6})

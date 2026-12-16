@@ -15,6 +15,19 @@ YouTube-Kanal @SchwarzeEpochen: Geschichte in langen Videos (keine Shorts).
 - Verständliche Sprache, Fachbegriffe kurz erklären, sachlich richtig, altersgerecht (keine drastische Gewalt).
 
 ## Themenfolge
+- Themenplan: `produktion/themenplan.json` (Werkzeug `produktion/themen.py`). Plan 1 (Video 1–12) vom Nutzer am 16.12.2026 freigegeben, Video 1–4 von ihm vorgegeben. Lesbare Fassung: `produktion/plan_4_wochen.md`.
+
+## Themenplan automatisch nachfüllen (vom Nutzer am 16.12.2026 gewünscht)
+Bei jedem Arbeitsstart zuerst `python3 produktion/themen.py status` ausführen.
+- Produziert wird immer das nächste **freigegebene** Thema (`themen.py naechstes`). Danach den Status setzen: `in_arbeit` mit Videoordner, nach der Anmeldung in der App `fertig`.
+- Zeigt `status` „nachschubNoetig: true“ (weniger als 6 freigegebene Themen offen, kein Vorschlag wartet): mit Skill `yt-plan` die nächsten 12 Themen als **Vorschlag** anlegen.
+  - Nummern fortlaufend; Bibelgeschichte genau bei den Nummern aus `bibelNr` (jedes 4. Video).
+  - Möglichst nah am Schulstoff Klasse 5–13. Epochen abwechseln. Kein Thema doppelt; auch abgelehnte nicht erneut vorschlagen.
+  - Wünsche des Nutzers (Feld `wunsch` bei abgelehnten Themen) berücksichtigen.
+  - Für jedes Thema eine Hauptfrage nach der Loop-Struktur. Alle Felder wie bei Plan 1 ausfüllen, dazu `status: "vorschlag"` und `plan: "Plan N (Datum)"`.
+  - Die Studio-App meldet den Vorschlag per Push. Der Nutzer gibt in der App frei oder lehnt einzelne Themen ab.
+- Für ein abgelehntes Thema mit derselben Nummer einen Ersatz vorschlagen.
+- Nie ein Thema produzieren, das nur „vorschlag“ ist.
 - Jedes 4. Video ist eine Bibelgeschichte (Video 4, 8, 12, ...).
 - Die übrigen Videos: Geschichtsthemen, möglichst nah am Schulstoff.
 
@@ -27,6 +40,7 @@ YouTube-Kanal @SchwarzeEpochen: Geschichte in langen Videos (keine Shorts).
 - Passende Musik ist immer Pflicht: Stimmung je Szene, leiser unter der Stimme.
 - Soundeffekte gezielt und passend zur Handlung.
 - Logische, weiche Bewegungen (Kamera, Karten, Übergänge).
+- Einstieg mitten im Geschehen. Kein Abo-Hinweis in der Mitte, nur am Ende.
 - Hochwertige Bauteile (Karten, Zeitstrahl, Einblendungen), die das Video abheben.
 - Nichts Klatschiges: keine falsch platzierten oder überlappenden Texte. Vor dem Upload Standbilder prüfen.
 - Nur Musik, Sounds und Bilder mit geklärter Lizenz; Quellen notieren.

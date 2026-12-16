@@ -215,10 +215,28 @@ function bestaetigen(id, d) {
 async function planView() {
   const n = navId;
   setHeader('Wochenplan', false);
-  const [p, vs] = await Promise.all([api('/api/plan'), api('/api/videos')]);
+  const [p, vs, th] = await Promise.all([api('/api/plan'), api('/api/videos'), api('/api/themen')]);
   if (!aktuell(n)) return;
   const byT = {}; vs.forEach(v => { if (v.termin) byT[v.termin] = v; });
+  const vor = th.themen.filter(t => t.status === 'vorschlag');
+  const rest = th.themen.filter(t => ['freigegeben', 'in_arbeit', 'fertig'].includes(t.status));
+  const TS = { freigegeben: 'geplant', in_arbeit: 'in Arbeit', fertig: 'fertig' };
+  const zeile = t => `<div class="slot" style="align-items:flex-start;gap:10px">
+      <span style="min-width:0"><b>${t.nr}.</b> ${t.bibel ? '📖 ' : ''}${esc(t.thema)}<br><span class="hint" style="margin:0">${esc(t.titel)}</span></span>
+      <span class="hint" style="margin:0;white-space:nowrap">${TS[t.status] || ''}</span></div>`;
   main.innerHTML = `
+    ${vor.length ? `<div class="card" style="border-color:var(--ocker)">
+      <p class="label" style="margin:0 0 6px">Neuer Themenplan – bitte prüfen</p>
+      <p class="hint" style="margin:0 0 10px">Lehnst du ein Thema ab, schlägt Claude dafür ein neues vor. Du kannst dazu einen Wunsch angeben.</p>
+      <div class="slots">${vor.map(t => `<div class="slot" style="flex-direction:column;align-items:stretch;gap:6px">
+        <span><b>${t.nr}.</b> ${t.bibel ? '📖 ' : ''}${esc(t.thema)}</span>
+        <span class="hint" style="margin:0">${esc(t.titel)} · ${esc(t.schulstoff || '')}</span>
+        <span class="hint" style="margin:0">${esc(t.hauptfrage || '')}</span>
+        <button class="btn danger" data-ab="${t.nr}" style="min-height:38px;padding:6px 12px;align-self:flex-start">Ablehnen</button></div>`).join('')}</div>
+      <button class="btn primary block" id="thfrei" style="margin-top:12px">Alle übrigen freigeben</button></div>` : ''}
+    <p class="label" style="margin:4px 2px 10px">Themenplan${th.status.nachschubNoetig ? ' · Claude schlägt beim nächsten Arbeitsstart neue Themen vor' : ''}</p>
+    <details class="card"><summary>${rest.length} Themen (${th.status.anzahl.freigegeben} geplant, ${th.status.anzahl.in_arbeit} in Arbeit, ${th.status.anzahl.fertig} fertig)</summary>
+      <div class="slots" style="margin-top:10px">${rest.map(zeile).join('')}</div></details>
     <div class="card">
       <p class="label" style="margin:0 0 10px">Veröffentlichungstage</p>
       <div class="days">${TAGE.map((t, i) => `<label><input type="checkbox" value="${i}" ${p.plan.tage.includes(i) ? 'checked' : ''}><span>${t}</span></label>`).join('')}</div>
@@ -231,6 +249,14 @@ async function planView() {
     <div class="slots">${p.termine.map(t => { const v = byT[t.termin]; return `
       <div class="slot ${v ? 'belegt' : ''}"><span>${fmtTermin(t.termin)}</span>
       ${v ? `<a href="#v=${encodeURIComponent(v.id)}">${esc(v.titel)}</a>` : '<span class="hint" style="margin:0">frei</span>'}</div>`; }).join('')}</div>`;
+  main.querySelectorAll('[data-ab]').forEach(btn => btn.onclick = async () => {
+    const wunsch = prompt('Thema ablehnen. Wunsch für den Ersatz (optional):', '');
+    if (wunsch === null) return;
+    try { await api('/api/themen', { method: 'POST', body: { aktion: 'ablehnen', nr: +btn.dataset.ab, wunsch } }); toast('Abgelehnt – Claude schlägt Ersatz vor'); planView(); } catch (e) { toast(e.message); }
+  });
+  if ($('#thfrei')) $('#thfrei').onclick = async () => {
+    try { await api('/api/themen', { method: 'POST', body: { aktion: 'freigeben', nrs: 'alle' } }); toast('Themenplan freigegeben'); planView(); } catch (e) { toast(e.message); }
+  };
   $('#psave').onclick = async () => {
     const tage = [...main.querySelectorAll('.days input:checked')].map(x => +x.value);
     await api('/api/plan', { method: 'POST', body: { tage, uhrzeit: $('#uhr').value } }); toast('Plan gespeichert'); planView();
