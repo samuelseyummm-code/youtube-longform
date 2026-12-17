@@ -1,0 +1,56 @@
+name: Video bauen
+# Baut ein Video ohne den Mac und legt es zur Prüfung in die Studio-App. Lädt nichts zu YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Videoordner, z. B. 02_rom"
+        required: true
+      test:
+        description: "Nur Testlauf (nicht in die App legen)"
+        type: boolean
+        default: false
+  push:
+    branches: [cloud-bau]   # Testlauf vor dem Zusammenführen: baut Video 1 nur als Datei
+    paths: [cloud/bauen.py, .github/workflows/video-bauen.yml]
+permissions:
+  contents: write
+concurrency:
+  group: bauen-${{ inputs.id || 'test' }}
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      VIDEO_ID: ${{ inputs.id || '01_pyramide' }}
+      TEST: ${{ github.event_name == 'push' || inputs.test }}
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: cloud/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/torch
+          key: wav2vec2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r cloud/requirements.txt
+      - name: Git einrichten
+        run: |
+          gh auth setup-git
+          git config --global user.name "studio-bot"
+          git config --global user.email "actions@users.noreply.github.com"
+      - run: python cloud/bauen.py "$VIDEO_ID" $([ "$TEST" = "true" ] && echo --test)
+      - name: Testergebnis ablegen
+        if: env.TEST == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-test
+          path: |
+            produktion/${{ env.VIDEO_ID }}/video.mp4
+            produktion/${{ env.VIDEO_ID }}/vorschaubild.jpg
+          retention-days: 3
