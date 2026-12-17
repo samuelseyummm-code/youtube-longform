@@ -317,7 +317,7 @@ class H(BaseHTTPRequestHandler):
                 cl = d.get('checkliste', {})
                 if not all(cl.get(k) for k in ('angesehen', 'fakten', 'texte', 'ton')):
                     return self.send(400, {'fehler': 'Erst alle Punkte der Prüfliste abhaken.'})
-                if d.get('fuerKinder') is None: return self.send(400, {'fehler': 'Bitte „Für Kinder gemacht?“ beantworten.'})
+                d['fuerKinder'] = False   # Entscheidung Nutzer 17.12.2026: Kanal ist nicht für Kinder gemacht
                 if not YT.status()['verbunden']: return self.send(400, {'fehler': 'Erst mit YouTube verbinden.'})
                 if d.get('status') in ('hochladen', 'hochgeladen'): return self.send(409, {'fehler': 'Läuft bereits / schon hochgeladen.'})
                 if d.get('status') == 'cloud': return self.send(409, {'fehler': 'Liegt in der Cloud – bitte dort freigeben.'})

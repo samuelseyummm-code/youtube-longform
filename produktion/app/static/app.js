@@ -118,13 +118,6 @@ async function detail(id) {
           <option value="__eigen">Eigener Termin …</option>
         </select>
         <input type="datetime-local" id="eigen" hidden style="margin-top:8px">
-        <label class="f label">Für Kinder gemacht? (Pflichtangabe)</label>
-        <select id="kinder" ${gesperrt ? 'disabled' : ''}>
-          <option value="" ${v.fuerKinder == null ? 'selected' : ''}>Bitte wählen …</option>
-          <option value="nein" ${v.fuerKinder === false ? 'selected' : ''}>Nein, nicht speziell für Kinder</option>
-          <option value="ja" ${v.fuerKinder === true ? 'selected' : ''}>Ja, für Kinder gemacht</option>
-        </select>
-        <p class="hint">Deine Entscheidung als Kanalinhaber. „Ja“ schaltet u. a. Kommentare und personalisierte Werbung ab.</p>
         <label class="check"><input type="checkbox" id="synth" ${v.synthetisch ? 'checked' : ''} ${gesperrt ? 'disabled' : ''}>
           <span>Als „veränderte oder synthetische Inhalte“ kennzeichnen<br><span class="hint">Nur nötig bei realistisch wirkenden KI-Inhalten.</span></span></label>
         ${gesperrt ? '' : '<button class="btn block" style="margin-top:12px">Speichern</button>'}
@@ -149,9 +142,8 @@ async function detail(id) {
   const formDaten = () => {
     let termin = sel.value;
     if (termin === '__eigen') termin = eig.value ? new Date(eig.value).toISOString() : '';
-    const k = $('#kinder').value;
     return { titel: T.value.trim(), beschreibung: B.value, tags: $('#tags').value.split(',').map(s => s.trim()).filter(Boolean),
-      termin: termin || null, fuerKinder: k === '' ? null : k === 'ja', synthetisch: $('#synth').checked };
+      termin: termin || null, fuerKinder: false, synthetisch: $('#synth').checked };
   };
   if (!gesperrt) {
     $('#meta').onsubmit = async e => { e.preventDefault();
@@ -164,13 +156,12 @@ async function detail(id) {
       const alle = [...main.querySelectorAll('[data-k]')].every(x => x.checked);
       const d = formDaten(); const fehlt = [];
       if (!alle) fehlt.push('Prüfliste abhaken');
-      if (d.fuerKinder === null) fehlt.push('„Für Kinder“ wählen');
       if (!yt.verbunden) fehlt.push('YouTube verbinden (Einstellungen)');
       if (!v.hatVideo) fehlt.push('Video-Datei fehlt');
       $('#frei').disabled = fehlt.length > 0;
       $('#freihint').textContent = fehlt.length ? 'Noch offen: ' + fehlt.join(' · ') : 'Wird als privat hochgeladen' + (d.termin ? ' und am ' + fmtTermin(d.termin) + ' automatisch veröffentlicht.' : '.');
     };
-    sel.addEventListener('change', updFrei); $('#kinder').addEventListener('change', updFrei); eig.addEventListener('change', updFrei);
+    sel.addEventListener('change', updFrei); eig.addEventListener('change', updFrei);
     updFrei();
     $('#frei').onclick = () => bestaetigen(id, formDaten());
   }
@@ -195,8 +186,7 @@ function bestaetigen(id, d) {
   m.innerHTML = `<div class="sheet">
     <h2 style="font-size:22px;margin-bottom:10px">Jetzt hochladen?</h2>
     <p><b>${esc(d.titel)}</b></p>
-    <p class="hint">Wird als <b>privat</b> zu YouTube hochgeladen. ${d.termin ? 'Veröffentlichung: <b>' + fmtTermin(d.termin) + '</b>.' : 'Ohne Termin bleibt es privat.'}
-    Für Kinder: <b>${d.fuerKinder ? 'Ja' : 'Nein'}</b>.</p>
+    <p class="hint">Wird als <b>privat</b> zu YouTube hochgeladen. ${d.termin ? 'Veröffentlichung: <b>' + fmtTermin(d.termin) + '</b>.' : 'Ohne Termin bleibt es privat.'}</p>
     <div class="row" style="margin-top:16px"><button class="btn" id="nein" style="flex:1">Abbrechen</button>
     <button class="btn primary" id="ja" style="flex:1">Hochladen</button></div></div>`;
   document.body.append(m);

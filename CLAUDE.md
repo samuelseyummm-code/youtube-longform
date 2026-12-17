@@ -80,6 +80,7 @@ Prüfung pro Skript:
 - Nicht beantwortete Fragen werden gestrichen oder beantwortet, bevor gerendert wird.
 
 ## Veröffentlichen
+- „Für Kinder gemacht?“ ist für alle Videos **Nein** (vom Nutzer am 17.12.2026 festgelegt). Die Apps fragen nicht mehr danach.
 - Fertige Videos in der Studio-App anmelden (`produktion/<name>/video.json`, Status "pruefen"), siehe `produktion/app/ANLEITUNG.md`.
 - Claude lädt nie selbst hoch. Hochgeladen wird nur über die Freigabe des Nutzers in der App.
 
