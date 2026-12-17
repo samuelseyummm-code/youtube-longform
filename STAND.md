@@ -1,4 +1,4 @@
-# Stand (14.12.2026)
+# Stand (16.12.2026)
 - Kanal @SchwarzeEpochen angelegt: Name, Banner, Profilbild, Beschreibung.
 - Skills installiert: yt-* und story-loop unter `.claude/skills/`.
 - Videosprache jetzt **Englisch** (in CLAUDE.md festgehalten). Stimme: Gemini TTS **"Algenib"** (nach Hörprobe gewählt). Soundeffekte: selbst synthetisiert (vom Nutzer bestätigt).
@@ -33,3 +33,20 @@
 - **16.12.: 4-Wochen-Plan** (12 Videos) als Entwurf in `produktion/plan_4_wochen.md`; Video 1–4 vom Nutzer vorgegeben (Ägypten, Rom, Franz. Revolution, David gegen Goliat), 5–12 Vorschläge. Wartet auf Freigabe.
 - „Für Kinder gemacht?“: Tendenz des Nutzers **Nein** (Klasse 5–13, Fokus Ältere). Endgültig entscheidet er beim ersten Upload.
 - Hinweis Nutzer: Repo `social-autopilot` (Kanal „Besser Jeden Tag“) enthält fertigen Code für YouTube-Upload, ntfy und eine Cloud-App (GitHub Actions + Dashboard auf Cloudflare Pages). Nur ansehen und wiederverwenden, nichts daran ändern.
+
+## Video 1 „How Did They Build the Great Pyramid?“ (16.12.2026, Ordner `produktion/01_pyramide/`)
+- Ganzer Ablauf durchlaufen: Recherche, Hook (8 Varianten, beste Formel „The Question“), Skript mit Loop-Prüfung (`skript.md`), Stimme Algenib, Bild, Ton, Titel/Vorschaubild, Beschreibung mit Quellen, 8 Kapitel, englische Untertitel (`untertitel_en.srt`).
+- `video.mp4`: **6:51 min** (nicht ca. 8 min: Algenib spricht 969 Wörter schneller, trotz Tempo 0.93). Für die nächsten Videos ca. 1.150 Wörter einplanen.
+- In der Studio-App mit Status „Zur Prüfung“. Themenplan: Video 1 `fertig`. Nicht hochgeladen.
+- Neuer Baukasten `produktion/kit/` (Anleitung `kit/ANLEITUNG.md`): Stimme schneiden/Wortzeiten, Bild-Bauteile, Ägypten-Karte, Ton (Musikbetten, synthetisierte Geräusche, Mischung 17 dB unter Stimme, -14 LUFS). Rendern dauert ca. 1 h.
+- Gemini heute 2 Anfragen (ganzes Skript + Satz 62 neu).
+
+## YouTube-Verbindung ohne Wochen-Ablauf (16.12.2026)
+- Neuer OAuth-Client „Studio-App Schwarze Epochen“ im Google-Projekt „My Project 14225“ (gleiches Projekt wie social-autopilot, Status „In Produktion“). Client in der Studio-App, alter Client gesichert als `app/daten/client_secret_alt_schwarze-epochen-studio.json`. social-autopilot unverändert.
+- 16.12.: Nutzer hat neu verbunden, App zeigt Kanal „Schwarze Epochen“. Feste 7-Tage-Grenze in der App entfernt (`TESTMODUS_TAGE = None`); Push kommt nur noch, wenn Google den Zugang wirklich entzieht. Ältere Hinweise auf „gültig bis 23.12.“ sind überholt.
+
+## Cloud-Version der Studio-App (17.12.2026, gebaut, noch NICHT in Betrieb)
+- `cloud/web/` (Webseite, `?demo` = Beispieldaten), `cloud/upload.py` + `.github/workflows/youtube-upload.yml` (Upload in GitHub Actions, nur per Freigabe-Knopf), `cloud/hochladen_in_cloud.py <ordner>` (Video vom Mac in die Cloud), `cloud/secrets_setzen.sh` (führt der Nutzer aus).
+- Getestet: Sperren vor dem Upload, Webseite mit Beispieldaten in Handygröße. Nicht getestet: echter GitHub-Ablauf.
+- Offen: commit/push und PR #1 mergen (Workflow muss auf main liegen), Webseite veröffentlichen (Cloudflare Pages), Secrets setzen, Schlüssel am Handy, Pyramiden-Video in die Cloud.
+- Videoplan-Freigabe und Wochenplan sind in der Cloud-App noch nicht enthalten.

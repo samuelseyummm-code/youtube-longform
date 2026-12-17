@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E0E0F">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Studio">
+<link rel="apple-touch-icon" href="icon180.png">
+<link rel="stylesheet" href="style.css">
+<title>Schwarze Epochen · Studio</title>
+</head>
+<body>
+<header class="top">
+  <button class="back" id="back" hidden>‹ Zurück</button>
+  <h1>Schwarze <span>Epochen</span></h1>
+</header>
+<main id="main"></main>
+<script>
+const REPO = 'samuelseyummm-code/youtube-longform';
+const DEMO = new URLSearchParams(location.search).has('demo');
+const KEY = 'studio_schluessel';
+const STATUS = { pruefen: 'Zur Prüfung', freigegeben: 'Freigegeben', hochladen: 'Lädt hoch', hochgeladen: 'Hochgeladen', fehler: 'Fehler' };
+const CHECKS = [['angesehen', 'Ich habe das ganze Video angesehen und angehört'], ['fakten', 'Fakten und Jahreszahlen stimmen (Quellen im Skript)'],
+  ['texte', 'Keine abgeschnittenen oder überlappenden Texte'], ['ton', 'Stimme gut verständlich, Musik nicht zu laut']];
+const $ = (s, r = document) => r.querySelector(s);
+const main = $('#main');
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtT = t => new Date(t).toLocaleString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+const fmtD = s => s ? Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') + ' min' : '';
+let nav = 0, poll = null;
+
+function toast(t) { const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 4000); }
+
+// ---------- GitHub ----------
+async function gh(pfad, opt = {}) {
+  const r = await fetch('https://api.github.com/repos/' + REPO + pfad, { ...opt, cache: 'no-store', headers: {
+    Authorization: 'Bearer ' + localStorage.getItem(KEY), Accept: opt.roh ? 'application/vnd.github.raw+json' : 'application/vnd.github+json',
+    'X-GitHub-Api-Version': '2022-11-28' } });
+  if (r.status === 401) throw new Error('Schlüssel ungültig oder abgelaufen.');
+  if (r.status === 409) throw new Error('Inzwischen geändert – bitte neu laden.');
+  if (!r.ok) { const e = new Error('GitHub-Fehler ' + r.status); e.status = r.status; throw e; }
+  if (opt.roh) return r.blob();
+  return r.status === 204 ? null : r.json();
+}
+const b64 = s => { let b = ''; new TextEncoder().encode(s).forEach(x => b += String.fromCharCode(x)); return btoa(b); };
+const unb64 = s => new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g, '')), c => c.charCodeAt(0)));
+
+const demo = { '01_pyramide': { titel: 'Beispiel: How Did They Build the Great Pyramid?', beschreibung: 'Beispieltext', tags: ['history'], termin: null,
+  fuerKinder: null, synthetisch: false, status: 'pruefen', checkliste: {}, upload: {}, dauer: 411, vorschauMB: 60 } };
+
+async function liste() {
+  if (DEMO) return Object.keys(demo);
+  try { return (await gh('/contents/videos?ref=studio')).filter(x => x.type === 'dir').map(x => x.name); }
+  catch (e) { if (e.status === 404) return []; throw e; }
+}
+async function lesen(id) {
+  if (DEMO) return { id, ...structuredClone(demo[id]) };
+  const f = await gh(`/contents/videos/${id}/meta.json?ref=studio`);
+  return { id, sha: f.sha, ...JSON.parse(unb64(f.content)) };
+}
+async function speichern(v, neu) {
+  const { id, sha, ...meta } = { ...v, ...neu };
+  if (DEMO) { demo[id] = meta; return { id, ...meta }; }
+  const r = await gh(`/contents/videos/${id}/meta.json`, { method: 'PUT', body: JSON.stringify({
+    message: `${id}: ${meta.status}`, branch: 'studio', sha, content: b64(JSON.stringify(meta, null, 1)) }) });
+  return { id, sha: r.content.sha, ...meta };
+}
+const datei = (id, name) => DEMO ? Promise.reject(new Error('Im Beispiel gibt es keine Dateien.')) : gh(`/contents/videos/${id}/${name}?ref=studio`, { roh: true });
+
+// Nächste freie Termine: Mo, Mi, Fr 16:00 (Ortszeit)
+function termine(belegt) {
+  const res = [], d = new Date(); d.setHours(16, 0, 0, 0);
+  while (res.length < 12) { d.setDate(d.getDate() + 1); if ([1, 3, 5].includes(d.getDay()) && !belegt.has(d.getTime())) res.push(d.toISOString()); }
+  return res;
+}
+
+// ---------- Ansichten ----------
+function anmelden(fehler) {
+  const url = 'https://github.com/settings/personal-access-tokens/new?name=Studio+App&description=Studio-App+Schwarze+Epochen&target_name=samuelseyummm-code&contents=write&actions=write';
+  main.innerHTML = `<div class="card"><h3>Einmal verbinden</h3><ol class="steps">
+    <li><a href="${url}" target="_blank" rel="noopener">Schlüssel bei GitHub erstellen</a></li>
+    <li>Bei „Repository access“ nur <b>youtube-longform</b> auswählen.</li>
+    <li>Rechte prüfen: „Contents“ und „Actions“ auf „Read and write“.</li>
+    <li>„Generate token“, kopieren und hier einfügen.</li></ol>
+    <label class="f label" for="tok">Schlüssel</label><input type="password" id="tok" autocomplete="off" placeholder="github_pat_…">
+    <p class="hint" style="color:var(--rot)">${esc(fehler || '')}</p>
+    <button class="btn primary block" id="ok">Verbinden</button></div>`;
+  $('#ok').onclick = () => { localStorage.setItem(KEY, $('#tok').value.trim()); start(); };
+}
+
+async function uebersicht(n) {
+  const vs = await Promise.all((await liste()).map(lesen));
+  if (n !== nav) return;
+  main.innerHTML = `<div class="vlist">${vs.length ? vs.map(v => `
+    <div class="vitem" data-id="${esc(v.id)}"><div class="thumb"></div><div style="min-width:0">
+      <div class="t">${esc(v.titel)}</div>
+      <div class="m"><span class="badge b-${esc(v.status)}">${esc(STATUS[v.status] || v.status)}</span> ${fmtD(v.dauer)}${v.termin ? ' · ' + fmtT(v.termin) : ''}</div>
+    </div></div>`).join('') : '<p class="empty">Noch keine Videos in der Cloud.</p>'}</div>
+    ${DEMO ? '' : '<button class="btn block" id="ab" style="margin-top:18px">Schlüssel von diesem Gerät löschen</button>'}`;
+  main.querySelectorAll('.vitem').forEach(el => {
+    el.onclick = () => { location.hash = el.dataset.id; };
+    datei(el.dataset.id, 'thumb.jpg').then(b => { $('.thumb', el).style.backgroundImage = `url(${URL.createObjectURL(b)})`; }).catch(() => {});
+  });
+  const ab = $('#ab'); if (ab) ab.onclick = () => { if (confirm('Schlüssel löschen?')) { localStorage.removeItem(KEY); start(); } };
+}
+
+async function detail(id, n) {
+  const [v0, ids] = await Promise.all([lesen(id), liste()]);
+  const andere = await Promise.all(ids.filter(x => x !== id).map(lesen));
+  if (n !== nav) return;
+  let v = v0;
+  const zu = ['freigegeben', 'hochladen', 'hochgeladen'].includes(v.status);
+  const dis = zu ? 'disabled' : '';
+  const frei = termine(new Set(andere.filter(a => a.termin).map(a => new Date(a.termin).getTime())));
+  if (v.termin && !frei.includes(v.termin)) frei.unshift(v.termin);
+  const u = v.upload || {};
+  const meldung = v.status === 'hochgeladen' ? `<div class="card">✅ Hochgeladen (privat)${v.termin ? ', geht am <b>' + fmtT(v.termin) + '</b> online' : ''}.<br>
+      <a href="https://studio.youtube.com/video/${esc(u.youtubeId)}/edit" target="_blank" rel="noopener">In YouTube Studio öffnen</a></div>`
+    : v.status === 'freigegeben' || v.status === 'hochladen' ? '<div class="card">⏳ Wird zu YouTube hochgeladen. Du kannst die App schließen, am Ende kommt eine Nachricht.</div>'
+    : v.status === 'fehler' ? `<div class="card" style="border-color:var(--rot)">⚠️ ${esc(u.fehler)}</div>` : '';
+
+  main.innerHTML = `<div class="detail"><div>
+      ${v.status === 'hochgeladen' ? '<div id="player" hidden>' : '<div class="card" id="player">'}<button class="btn block" id="laden">▶︎ Video laden (${esc(v.vorschauMB)} MB)</button>
+        <p class="hint">Kleinere Vorschau. Am besten im WLAN.</p></div>
+      ${meldung}
+      <details class="card" id="skript"><summary>Skript und Quellen</summary><pre class="skript">Lade …</pre></details>
+    </div><div>
+      <div class="card">
+        <label class="f label" for="titel">Titel</label><input type="text" id="titel" maxlength="100" value="${esc(v.titel)}" ${dis}>
+        <label class="f label" for="beschr">Beschreibung</label><textarea id="beschr" maxlength="5000" ${dis}>${esc(v.beschreibung)}</textarea>
+        <label class="f label" for="tags">Tags (mit Komma getrennt)</label><input type="text" id="tags" value="${esc((v.tags || []).join(', '))}" ${dis}>
+        <label class="f label" for="termin">Veröffentlichung</label>
+        <select id="termin" ${dis}><option value="">Kein Termin (bleibt privat)</option>
+          ${frei.map(t => `<option value="${esc(t)}" ${t === v.termin ? 'selected' : ''}>${fmtT(t)}</option>`).join('')}</select>
+        <label class="f label" for="kinder">Für Kinder gemacht? (Pflichtangabe)</label>
+        <select id="kinder" ${dis}><option value="">Bitte wählen …</option>
+          <option value="nein" ${v.fuerKinder === false ? 'selected' : ''}>Nein, nicht speziell für Kinder</option>
+          <option value="ja" ${v.fuerKinder === true ? 'selected' : ''}>Ja, für Kinder gemacht</option></select>
+        <label class="check"><input type="checkbox" id="synth" ${v.synthetisch ? 'checked' : ''} ${dis}><span>Als „veränderte oder synthetische Inhalte“ kennzeichnen</span></label>
+        ${zu ? '' : '<button class="btn block" id="sichern" style="margin-top:12px">Speichern</button>'}
+      </div>
+      ${v.status === 'hochgeladen' ? '' : `<div class="card"><p class="label">Prüfliste vor der Freigabe</p>
+        ${CHECKS.map(([k, t]) => `<label class="check"><input type="checkbox" data-k="${k}" ${(v.checkliste || {})[k] ? 'checked' : ''}><span>${t}</span></label>`).join('')}
+        <button class="btn primary block" id="frei" style="margin-top:14px">${zu ? 'Upload erneut anstoßen' : 'Freigeben &amp; hochladen'}</button>
+        <p class="hint" id="hint"></p></div>`}
+    </div></div>`;
+
+  $('#laden').onclick = async e => {
+    e.target.disabled = true; e.target.textContent = 'Lade …';
+    try { const b = await datei(id, 'preview.mp4'); $('#player').innerHTML = `<video controls playsinline src="${URL.createObjectURL(new Blob([b], { type: 'video/mp4' }))}"></video>`; }
+    catch (err) { toast(err.message); e.target.disabled = false; e.target.textContent = 'Erneut versuchen'; }
+  };
+  $('#skript').ontoggle = async e => { if (!e.target.open) return;
+    try { $('pre', e.target).textContent = await (await datei(id, 'skript.md')).text(); } catch (err) { $('pre', e.target).textContent = err.message; } };
+
+  const form = () => ({ titel: $('#titel').value.trim(), beschreibung: $('#beschr').value,
+    tags: $('#tags').value.split(',').map(s => s.trim()).filter(Boolean), termin: $('#termin').value || null,
+    fuerKinder: $('#kinder').value === '' ? null : $('#kinder').value === 'ja', synthetisch: $('#synth').checked,
+    checkliste: Object.fromEntries([...main.querySelectorAll('[data-k]')].map(x => [x.dataset.k, x.checked])) });
+  const s = $('#sichern');
+  if (s) s.onclick = async () => { try { v = await speichern(v, form()); toast('Gespeichert'); } catch (e) { toast(e.message); } };
+  const knopf = $('#frei'); if (!knopf) return;
+  const upd = () => {
+    const d = form(), fehlt = [];
+    if (!Object.values(d.checkliste).every(Boolean)) fehlt.push('Prüfliste abhaken');
+    if (d.fuerKinder === null) fehlt.push('„Für Kinder“ wählen');
+    if (!d.titel) fehlt.push('Titel');
+    knopf.disabled = fehlt.length > 0;
+    $('#hint').textContent = fehlt.length ? 'Noch offen: ' + fehlt.join(' · ') : 'Wird als privat hochgeladen' + (d.termin ? ' und am ' + fmtT(d.termin) + ' veröffentlicht.' : '.');
+  };
+  main.querySelectorAll('input, select').forEach(x => x.addEventListener('change', upd)); upd();
+  knopf.onclick = async () => {
+    const d = form();
+    if (!confirm(`Jetzt zu YouTube hochladen?\n\n${d.titel}\n${d.termin ? 'Veröffentlichung: ' + fmtT(d.termin) : 'Ohne Termin, bleibt privat'}\nFür Kinder: ${d.fuerKinder ? 'Ja' : 'Nein'}`)) return;
+    knopf.disabled = true;
+    try {
+      v = await speichern(v, { ...d, status: 'freigegeben', upload: {} });
+      if (!DEMO) {
+        const repo = await gh('');
+        await gh('/actions/workflows/youtube-upload.yml/dispatches', { method: 'POST', body: JSON.stringify({ ref: repo.default_branch, inputs: { id } }) });
+      }
+      toast(DEMO ? 'Beispiel: nichts hochgeladen' : 'Upload angestoßen'); start();
+    } catch (e) {
+      try { v = await speichern(v, { status: 'fehler', upload: { fehler: 'Upload nicht gestartet: ' + e.message } }); } catch (_) {}
+      toast(e.message); start();
+    }
+  };
+}
+
+async function start() {
+  const n = ++nav; clearTimeout(poll);
+  const id = location.hash.slice(1);
+  $('#back').hidden = !id;
+  if (!DEMO && !localStorage.getItem(KEY)) return anmelden();
+  main.innerHTML = '<p class="empty">Lade …</p>';
+  try { await (/^[\w-]+$/.test(id) ? detail(id, n) : uebersicht(n)); }
+  catch (e) { if (n === nav) { if (e.message.startsWith('Schlüssel')) anmelden(e.message); else main.innerHTML = `<p class="empty">${esc(e.message)}</p>`; } }
+}
+$('#back').onclick = () => { location.hash = ''; };
+window.onhashchange = start;
+start();
+</script>
+</body>
+</html>

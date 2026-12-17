@@ -55,7 +55,7 @@ Kanalprofil für alle yt-Skills: `.claude/youtube/voice.md` im Projekt. Die Skil
 | 3. Hook | `yt-script` (Hook-Varianten mit Bewertung, beste wählen) | Hook in `skript.md` |
 | 4. Skript | `yt-script` für den Aufbau, dann `story-loop` für die Schleifen | `skript.md` mit Beat-Markierung pro Satz |
 | 5. Loop-Prüfung | `story-loop` (Audit) | Prüfvermerk in `skript.md` |
-| 6. Stimme, Bild, Ton | `gemini_tts.py`, Renderer, `audio.py` | `video.mp4`, Standbilder in `check/` |
+| 6. Stimme, Bild, Ton | `gemini_tts.py`, Baukasten `produktion/kit/` (`stimme.py`, `bild.py`, `karte.py`, `ton.py`), Videoskripte `render.py`, `ton.py` | `video.mp4`, Standbilder in `check/` |
 | 7. Titel und Vorschaubild | `yt-package` | `video.json` (titel), `vorschaubild.jpg` |
 | 8. Beschreibung und Tags | `yt-seo` (Quellen in die Beschreibung) | `video.json` (beschreibung, tags) |
 | 9. Kapitel | `yt-chapters` (aus den echten Zeitmarken) | Kapitel am Anfang der Beschreibung |

@@ -64,10 +64,11 @@ def notify(titel, text, vid=None, prio='default', tags='film_frames'):
 def youtube_erinnern():
     """7-Tage-Grenze im Testmodus: einen Tag vorher erinnern, beim Ablauf noch einmal."""
     import time
+    if not YT.client() or not os.path.exists(YT.TOKEN): return
     ab = YT.ablauf()
-    if not ab: return
-    rest = ab - time.time()
-    wann = dt.datetime.fromtimestamp(ab).strftime('%a %d.%m. %H:%M')
+    if not ab and not YT.merker('abgelaufen'): return   # ohne Ablaufdatum nur echte Abbrüche (invalid_grant) melden
+    rest = (ab - time.time()) if ab else 0
+    wann = dt.datetime.fromtimestamp(ab).strftime('%a %d.%m. %H:%M') if ab else ''
     if rest <= 0 or YT.merker('abgelaufen'):
         if not YT.merker('gemeldetAbgelaufen') and notify('YouTube neu verbinden ⚠️',
                 'Die Verbindung ist abgelaufen. Uploads gehen erst wieder nach dem Neu-Verbinden. Am Mac: Studio → Einstellungen → „Neu verbinden“.',
@@ -319,6 +320,7 @@ class H(BaseHTTPRequestHandler):
                 if d.get('fuerKinder') is None: return self.send(400, {'fehler': 'Bitte „Für Kinder gemacht?“ beantworten.'})
                 if not YT.status()['verbunden']: return self.send(400, {'fehler': 'Erst mit YouTube verbinden.'})
                 if d.get('status') in ('hochladen', 'hochgeladen'): return self.send(409, {'fehler': 'Läuft bereits / schon hochgeladen.'})
+                if d.get('status') == 'cloud': return self.send(409, {'fehler': 'Liegt in der Cloud – bitte dort freigeben.'})
                 d['status'] = 'hochladen'; d['upload'] = {'fortschritt': 0, 'fehler': None}; d['freigegeben'] = dt.datetime.now().isoformat(timespec='seconds')
                 save(vid, d)
                 threading.Thread(target=upload_job, args=(vid,), daemon=True).start()

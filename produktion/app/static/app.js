@@ -2,7 +2,7 @@
 const $ = (s, el = document) => el.querySelector(s);
 const main = $('#main');
 const TAGE = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
-const STATUS = { entwurf: 'Entwurf', pruefen: 'Zur Prüfung', hochladen: 'Lädt hoch', hochgeladen: 'Hochgeladen', fehler: 'Fehler' };
+const STATUS = { entwurf: 'Entwurf', pruefen: 'Zur Prüfung', hochladen: 'Lädt hoch', hochgeladen: 'Hochgeladen', fehler: 'Fehler', cloud: 'In der Cloud' };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 let poll = null;
 let navId = 0;            // verhindert, dass eine langsame Ansicht eine neuere überschreibt
@@ -86,7 +86,7 @@ async function detail(id) {
   let v = await api('/api/videos/' + encodeURIComponent(id));
   const [plan, yt] = await Promise.all([api('/api/plan'), api('/api/youtube')]);
   if (!aktuell(n)) return;
-  const gesperrt = ['hochladen', 'hochgeladen'].includes(v.status);
+  const gesperrt = ['hochladen', 'hochgeladen', 'cloud'].includes(v.status);
   const cl = v.checkliste || {};
   const freie = plan.termine.filter(t => t.frei || t.termin === v.termin);
   const eigen = v.termin && !plan.termine.some(t => t.termin === v.termin);
@@ -276,7 +276,7 @@ async function einstView() {
     ${yt.abgelaufen ? `<p style="color:var(--rot)">⚠️ ${esc(yt.fehler)}</p>
       ${e.lokal ? '<button class="btn primary" id="verb">Neu verbinden</button>' : '<p class="hint">Am Mac neu verbinden.</p>'}` :
     yt.verbunden ? `<p>✅ Verbunden${yt.kanal ? ' mit <b>' + esc(yt.kanal) + '</b>' : ''}.</p>${yt.fehler ? `<p class="hint" style="color:var(--rot)">${esc(yt.fehler)}</p>` : ''}
-      ${yt.ablauf ? `<p class="hint">Gültig bis <b>${fmtTermin(new Date(yt.ablauf * 1000).toISOString())}</b>. Google erlaubt im Testmodus nur 7 Tage; einen Tag vorher kommt eine Erinnerung aufs Handy.</p>` : ''}
+      ${yt.ablauf ? `<p class="hint">Gültig bis <b>${fmtTermin(new Date(yt.ablauf * 1000).toISOString())}</b>. Google erlaubt im Testmodus nur 7 Tage; einen Tag vorher kommt eine Erinnerung aufs Handy.</p>` : '<p class="hint">Läuft nicht ab. Nur wenn Google den Zugang entzieht, kommt eine Nachricht aufs Handy.</p>'}
       ${e.lokal ? '<div class="row"><button class="btn primary" id="verb">Neu verbinden</button><button class="btn danger" id="trennen">Trennen</button></div>' : ''}` : e.lokal ? `
       <ol class="steps">
         <li>In der <a href="https://console.cloud.google.com/" target="_blank">Google Cloud Console</a> ein Projekt anlegen.</li>

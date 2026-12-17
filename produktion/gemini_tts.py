@@ -20,7 +20,7 @@ def tts(text, voice='Charon', out='out.wav', model='gemini-3.8-flash-tts', stil=
     for versuch in range(4):
         req = urllib.request.Request(url, json.dumps(body).encode(), {'Content-Type': 'application/json', 'x-goog-api-key': key()})
         try:
-            d = json.load(urllib.request.urlopen(req, timeout=120)); break
+            d = json.load(urllib.request.urlopen(req, timeout=900)); break
         except urllib.error.HTTPError as e:
             msg = e.read()[:300]
             if e.code in (429, 500, 503) and versuch < 3: time.sleep(25 * (versuch + 1)); continue

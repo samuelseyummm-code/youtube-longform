@@ -9,3 +9,4 @@ __pycache__/
 app/daten/
 */vorschaubild.jpg
 sounds/pixabay/*.mp3
+*.log

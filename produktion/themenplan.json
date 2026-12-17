@@ -8,8 +8,10 @@
    "hauptfrage": "Wie bauten Menschen ohne Maschinen das höchste Bauwerk der Welt, und wer waren die Arbeiter wirklich?",
    "schulstoff": "Kl. 5/6 Antike",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "01_pyramide",
+   "geaendert": "2026-12-16T20:33:58"
   },
   {
    "nr": 2,

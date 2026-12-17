@@ -50,7 +50,7 @@ def finish_auth(code, state):
     _save(tok)
 
 
-TESTMODUS_TAGE = 7
+TESTMODUS_TAGE = None   # Client liegt seit 16.12.2026 in einem Projekt "In Produktion": keine 7-Tage-Grenze mehr. Bei Testmodus wieder 7 setzen.
 
 
 class Abgelaufen(RuntimeError):
@@ -71,7 +71,7 @@ def _load():
 
 def ablauf():
     """Zeitpunkt (Unix), an dem die Verbindung im Testmodus abläuft, oder None."""
-    if not os.path.exists(TOKEN): return None
+    if not TESTMODUS_TAGE or not os.path.exists(TOKEN): return None
     return _load()['verbunden_am'] + TESTMODUS_TAGE * 86400
 
 

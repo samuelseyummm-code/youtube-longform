@@ -14,10 +14,21 @@
  "datei": "napoleon_testszene.mp4",
  "vorschaubild": "vorschaubild.jpg",
  "termin": null,
- "fuerKinder": null,
+ "fuerKinder": false,
  "synthetisch": false,
- "status": "pruefen",
- "checkliste": {},
- "upload": {},
- "gemeldetPruefen": true
+ "status": "hochgeladen",
+ "checkliste": {
+  "angesehen": true,
+  "fakten": true,
+  "texte": true,
+  "ton": true
+ },
+ "upload": {
+  "youtubeId": "pxaPEBMgwb8",
+  "fortschritt": 1,
+  "zeit": "2026-12-16T20:58:32",
+  "fehler": null
+ },
+ "gemeldetPruefen": true,
+ "freigegeben": "2026-12-16T20:43:43"
 }

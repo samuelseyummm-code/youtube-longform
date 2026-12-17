@@ -1,6 +1,27 @@
 {
-  "version": "0.0.1",
-  "configurations": [
-    {"name": "studio", "runtimeExecutable": "python3", "runtimeArgs": ["produktion/app/server.py"], "port": 8765}
-  ]
+ "version": "0.0.1",
+ "configurations": [
+  {
+   "name": "studio",
+   "runtimeExecutable": "python3",
+   "runtimeArgs": [
+    "produktion/app/server.py"
+   ],
+   "port": 8765
+  },
+  {
+   "name": "cloud-web",
+   "runtimeExecutable": "python3",
+   "runtimeArgs": [
+    "-m",
+    "http.server",
+    "8799",
+    "--bind",
+    "127.0.0.1",
+    "--directory",
+    "cloud/web"
+   ],
+   "port": 8799
+  }
+ ]
 }

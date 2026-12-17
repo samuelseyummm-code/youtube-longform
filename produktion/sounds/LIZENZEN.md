@@ -34,3 +34,6 @@ Dateien (MP3, 256 kbit/s; Lautheit gemessen, vor dem Mischen angleichen):
 - `smccleery-the-ancient-forest-314814.mp3` – 19:47, -21.1 LUFS
 **Vom Nutzer am 16.12.2026 nach Hörprobe freigegeben: alle fünf.** Zuordnung: Carls Valley = Einstieg/Hook, Mists in the Elven Lands = Spannung, Gothic melody 1 = Antike/Bibel, The Ancient Forest = ruhiger Teppich für Erklärteile, old story remains = traurige Momente/Schluss.
 In der Videobeschreibung freiwillig nennen: „Music: <Titel> by <Künstler> (Pixabay)“.
+
+### Nutzung
+- Video 1 (Pyramide), 16.12.2026: alle fünf Titel vor der Nutzung erneut auf Pixabay geprüft: weiterhin „Free for use under the Pixabay Content License“, ohne Content ID, ohne KI-Kennzeichnung. Abschnitte und Zuordnung in `produktion/01_pyramide/ton.py`.

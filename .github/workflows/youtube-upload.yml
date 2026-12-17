@@ -1,0 +1,31 @@
+name: YouTube-Upload
+# Startet NUR per Hand: der Knopf "Freigeben & hochladen" in der Studio-App ruft diesen Workflow auf.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Videoordner, z. B. 01_pyramide"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: upload-${{ inputs.id }}
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python cloud/upload.py "$VIDEO_ID"
+        env:
+          VIDEO_ID: ${{ inputs.id }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
