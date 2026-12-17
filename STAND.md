@@ -65,3 +65,9 @@
 - Entscheidungen: Kanalsprache, "Für Kinder gemacht?".
 ## Zu prüfen
 - Ob Uploads öffentlich gehen, hängt vom YouTube-API-Audit des verwendeten Google-Cloud-Projekts ab. Nicht annehmen: früh mit einem Test-Upload prüfen. Bleibt es privat, Veröffentlichung zunächst per Hand oder Audit beantragen.
+
+### Stand 17.12. abends
+- Video 1 ist auf YouTube (ID `gDiO8JIdZ8Q`), privat, geplant Fr 18.12. 16:00. Nach dem Termin prüfen, ob es wirklich öffentlich ist (API-Audit).
+- Cloud-App online: https://schwarze-epochen-studio.pages.dev (Cloudflare Pages). PR #1 gemergt, Workflow auf main, Secrets gesetzt. Noch kein Video in der Cloud, Ablauf dort nie echt durchlaufen.
+- Erstes Video für die Cloud: Video 2 (`python3 cloud/hochladen_in_cloud.py <ordner>`).
+- Offen: Handy-Schlüssel einrichten; „Vollautomatik ohne Freigabe“ mit dem Nutzer klären.
