@@ -1,0 +1,12 @@
+# Erzeugte Dateien (aus Skripten reproduzierbar, zu groß für Git)
+*.mp4
+*.wav
+*/frames/
+*/ebenen/
+*/check/
+*/audio/woerter/
+__pycache__/
+app/daten/
+*/vorschaubild.jpg
+sounds/pixabay/*.mp3
+*.log

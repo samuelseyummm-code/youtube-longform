@@ -1,0 +1,127 @@
+{
+ "hinweis": "Gepflegt von Claude und der Studio-App. Status: vorschlag, freigegeben, in_arbeit, fertig, abgelehnt.",
+ "themen": [
+  {
+   "nr": 1,
+   "thema": "Ägypten, Pyramiden",
+   "titel": "How Did They Build the Great Pyramid?",
+   "hauptfrage": "Wie bauten Menschen ohne Maschinen das höchste Bauwerk der Welt, und wer waren die Arbeiter wirklich?",
+   "schulstoff": "Kl. 5/6 Antike",
+   "bibel": false,
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "01_pyramide",
+   "geaendert": "2026-12-16T20:33:58"
+  },
+  {
+   "nr": 2,
+   "thema": "Römisches Reich",
+   "titel": "How Rome Ruled the World",
+   "hauptfrage": "Wie wurde ein Dorf am Tiber zum größten Reich seiner Zeit, und warum zerfiel es?",
+   "schulstoff": "Kl. 6 Antike",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 3,
+   "thema": "Französische Revolution",
+   "titel": "The Year France Lost Its King",
+   "hauptfrage": "Wie konnte ein ganzes Volk in wenigen Jahren seinen König stürzen?",
+   "schulstoff": "Kl. 8",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 4,
+   "thema": "Bibel: David gegen Goliat",
+   "titel": "David and Goliath: What Really Happened?",
+   "hauptfrage": "Was erzählt die Bibel, und was wissen Historiker über die Philister?",
+   "schulstoff": "Religion",
+   "bibel": true,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 5,
+   "thema": "Napoleons Rückzug 1812",
+   "titel": "Napoleon's Retreat: It Wasn't the Winter",
+   "hauptfrage": "Was zerstörte Napoleons Armee, bevor der Winter kam?",
+   "schulstoff": "Kl. 8",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 6,
+   "thema": "Die Pest 1347",
+   "titel": "The Black Death: How a Plague Changed Europe",
+   "hauptfrage": "Wie kam die Pest nach Europa, und warum änderte sie danach so viel?",
+   "schulstoff": "Kl. 7 Mittelalter",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 7,
+   "thema": "Fall von Konstantinopel 1453",
+   "titel": "The Day Constantinople Fell",
+   "hauptfrage": "Wie fiel die Stadt, die 1000 Jahre jedem Angriff standhielt?",
+   "schulstoff": "Kl. 7",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 8,
+   "thema": "Bibel: Mose und der Auszug aus Ägypten",
+   "titel": "Moses and the Exodus: What Do Historians Know?",
+   "hauptfrage": "Was erzählt die Bibel, und was sagen Funde aus Ägypten dazu?",
+   "schulstoff": "Religion",
+   "bibel": true,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 9,
+   "thema": "Sarajevo 1914",
+   "titel": "One Wrong Turn: How World War I Began",
+   "hauptfrage": "Wie konnte ein falsch abgebogenes Auto einen Weltkrieg auslösen?",
+   "schulstoff": "Kl. 9",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 10,
+   "thema": "Pompeji 79 n. Chr.",
+   "titel": "Pompeii: The City Frozen in Time",
+   "hauptfrage": "Warum flohen so viele nicht rechtzeitig, und woher wissen wir das heute?",
+   "schulstoff": "Kl. 6",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 11,
+   "thema": "Mauerfall 1989",
+   "titel": "The Night the Berlin Wall Fell",
+   "hauptfrage": "Wie fiel die Mauer in einer Nacht, und warum durch einen Versprecher?",
+   "schulstoff": "Kl. 10",
+   "bibel": false,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 12,
+   "thema": "Bibel: Die Mauern von Jericho",
+   "titel": "The Walls of Jericho: Myth or History?",
+   "hauptfrage": "Was erzählt die Bibel, und was fanden Archäologen in Jericho?",
+   "schulstoff": "Religion",
+   "bibel": true,
+   "status": "freigegeben",
+   "plan": "Plan 1 (16.12.2026)"
+  }
+ ]
+}

@@ -1,0 +1,6349 @@
+{
+ "dauer": 410.986,
+ "stimme": "Gemini Algenib",
+ "tempo": 0.93,
+ "kapitelStart": [
+  4,
+  12,
+  23,
+  39,
+  45,
+  61,
+  76,
+  84
+ ],
+ "saetze": [
+  {
+   "nr": 0,
+   "text": "How do you lift a stone heavier than a car, one hundred and forty-six metres into the sky, without cranes or engines?",
+   "start": 1.121,
+   "end": 10.731
+  },
+  {
+   "nr": 1,
+   "text": "The ancient Egyptians did it about two million times.",
+   "start": 12.272,
+   "end": 16.216
+  },
+  {
+   "nr": 2,
+   "text": "And for thousands of years, the people who did the work were forgotten.",
+   "start": 17.697,
+   "end": 21.762
+  },
+  {
+   "nr": 3,
+   "text": "This is the story of how the Great Pyramid was built, and of who really built it.",
+   "start": 23.663,
+   "end": 29.029
+  },
+  {
+   "nr": 4,
+   "text": "Egypt, around 2560 BC.",
+   "start": 32.172,
+   "end": 34.694
+  },
+  {
+   "nr": 5,
+   "text": "A king named Khufu has one goal: a tomb that will carry him into eternity.",
+   "start": 36.316,
+   "end": 42.062
+  },
+  {
+   "nr": 6,
+   "text": "His builders have about twenty years.",
+   "start": 43.883,
+   "end": 45.945
+  },
+  {
+   "nr": 7,
+   "text": "If the tomb is not finished when he dies, his journey to the afterlife is in danger.",
+   "start": 47.187,
+   "end": 52.172
+  },
+  {
+   "nr": 8,
+   "text": "The plan is enormous.",
+   "start": 54.053,
+   "end": 55.575
+  },
+  {
+   "nr": 9,
+   "text": "A pyramid of about two point three million stone blocks.",
+   "start": 56.756,
+   "end": 60.42
+  },
+  {
+   "nr": 10,
+   "text": "When it is finished, it will be the tallest building on Earth.",
+   "start": 61.721,
+   "end": 65.265
+  },
+  {
+   "nr": 11,
+   "text": "So how do you even start?",
+   "start": 67.246,
+   "end": 69.008
+  },
+  {
+   "nr": 12,
+   "text": "Everyone imagines the same scene: huge stones dragged across endless desert sand.",
+   "start": 72.171,
+   "end": 78.418
+  },
+  {
+   "nr": 13,
+   "text": "But most of the stone never had to travel far.",
+   "start": 80.299,
+   "end": 82.642
+  },
+  {
+   "nr": 14,
+   "text": "The core of the pyramid came from a quarry right next to the building site, at Giza.",
+   "start": 83.943,
+   "end": 88.467
+  },
+  {
+   "nr": 15,
+   "text": "Workers cut the limestone with copper chisels, wooden wedges and stone hammers.",
+   "start": 90.329,
+   "end": 94.834
+  },
+  {
+   "nr": 16,
+   "text": "That solves the bulk of the problem.",
+   "start": 96.676,
+   "end": 98.557
+  },
+  {
+   "nr": 17,
+   "text": "But not all of it.",
+   "start": 99.578,
+   "end": 100.379
+  },
+  {
+   "nr": 18,
+   "text": "The pyramid was covered in a shining shell of fine white limestone.",
+   "start": 102.221,
+   "end": 106.585
+  },
+  {
+   "nr": 19,
+   "text": "That stone came from Tura, on the other side of the Nile.",
+   "start": 107.747,
+   "end": 110.87
+  },
+  {
+   "nr": 20,
+   "text": "And the granite for the king's burial chamber came from Aswan, hundreds of kilometres to the south.",
+   "start": 112.011,
+   "end": 117.376
+  },
+  {
+   "nr": 21,
+   "text": "Blocks weighing several tonnes, on the wrong side of a river.",
+   "start": 119.258,
+   "end": 122.821
+  },
+  {
+   "nr": 22,
+   "text": "How did they get them across?",
+   "start": 124.063,
+   "end": 125.304
+  },
+  {
+   "nr": 23,
+   "text": "For a long time, nobody could say for sure.",
+   "start": 128.347,
+   "end": 130.569
+  },
+  {
+   "nr": 24,
+   "text": "Then, in 2013, archaeologists found something in a cave by the Red Sea.",
+   "start": 132.471,
+   "end": 137.296
+  },
+  {
+   "nr": 25,
+   "text": "A team led by the French Egyptologist Pierre Tallet discovered a hidden collection of papyri.",
+   "start": 138.637,
+   "end": 144.323
+  },
+  {
+   "nr": 26,
+   "text": "They are the oldest inscribed papyri ever found.",
+   "start": 145.724,
+   "end": 149.027
+  },
+  {
+   "nr": 27,
+   "text": "And one of them is a diary.",
+   "start": 150.168,
+   "end": 151.51
+  },
+  {
+   "nr": 28,
+   "text": "It was written by an inspector named Merer.",
+   "start": 153.412,
+   "end": 155.634
+  },
+  {
+   "nr": 29,
+   "text": "Merer led a team of about two hundred men.",
+   "start": 156.895,
+   "end": 159.478
+  },
+  {
+   "nr": 30,
+   "text": "His job was to move white limestone from Tura to the pyramid.",
+   "start": 160.659,
+   "end": 164.122
+  },
+  {
+   "nr": 31,
+   "text": "And he wrote down how they did it.",
+   "start": 165.203,
+   "end": 166.765
+  },
+  {
+   "nr": 32,
+   "text": "Not with sledges across the desert, but by boat.",
+   "start": 168.707,
+   "end": 171.63
+  },
+  {
+   "nr": 33,
+   "text": "The crew loaded the blocks onto boats, sailed down the Nile, and floated them close to the building site through canals and a harbour.",
+   "start": 173.371,
+   "end": 180.538
+  },
+  {
+   "nr": 34,
+   "text": "A round trip took only a few days.",
+   "start": 182.4,
+   "end": 184.322
+  },
+  {
+   "nr": 35,
+   "text": "That leaves one more puzzle.",
+   "start": 185.804,
+   "end": 187.345
+  },
+  {
+   "nr": 36,
+   "text": "Today, the Nile is several kilometres away from the pyramids.",
+   "start": 189.187,
+   "end": 192.59
+  },
+  {
+   "nr": 37,
+   "text": "How could boats reach Giza?",
+   "start": 193.551,
+   "end": 195.053
+  },
+  {
+   "nr": 38,
+   "text": "In 2024, a team led by the geologist Eman Ghoneim found the answer, hidden under farmland and desert.",
+   "start": 196.915,
+   "end": 204.002
+  },
+  {
+   "nr": 39,
+   "text": "Using satellite images and soil samples, they traced a lost branch of the Nile.",
+   "start": 207.065,
+   "end": 211.589
+  },
+  {
+   "nr": 40,
+   "text": "It once flowed right past the pyramid fields.",
+   "start": 212.71,
+   "end": 215.053
+  },
+  {
+   "nr": 41,
+   "text": "Scientists call it the Ahramat Branch, from the Arabic word for pyramids.",
+   "start": 216.174,
+   "end": 219.977
+  },
+  {
+   "nr": 42,
+   "text": "So the stones came by water.",
+   "start": 221.919,
+   "end": 223.481
+  },
+  {
+   "nr": 43,
+   "text": "But that only brings them to the foot of the pyramid.",
+   "start": 224.542,
+   "end": 226.844
+  },
+  {
+   "nr": 44,
+   "text": "The hardest part was still ahead: lifting them up.",
+   "start": 227.885,
+   "end": 230.428
+  },
+  {
+   "nr": 45,
+   "text": "Here, the honest answer is that nobody knows every detail.",
+   "start": 233.431,
+   "end": 236.454
+  },
+  {
+   "nr": 46,
+   "text": "Egyptologists agree that the builders used ramps made of mud brick, rubble and earth.",
+   "start": 238.195,
+   "end": 242.52
+  },
+  {
+   "nr": 47,
+   "text": "But what shape were they?",
+   "start": 243.661,
+   "end": 244.562
+  },
+  {
+   "nr": 48,
+   "text": "One long straight ramp?",
+   "start": 245.743,
+   "end": 246.884
+  },
+  {
+   "nr": 49,
+   "text": "A ramp that wrapped around the pyramid?",
+   "start": 247.885,
+   "end": 249.527
+  },
+  {
+   "nr": 50,
+   "text": "Or a ramp hidden inside it?",
+   "start": 250.548,
+   "end": 251.829
+  },
+  {
+   "nr": 51,
+   "text": "Each theory has supporters, and each has problems.",
+   "start": 253.731,
+   "end": 256.133
+  },
+  {
+   "nr": 52,
+   "text": "In 2018, a clue appeared in an old alabaster quarry called Hatnub.",
+   "start": 257.835,
+   "end": 261.699
+  },
+  {
+   "nr": 53,
+   "text": "Archaeologists found a steep ramp with stairs on both sides and rows of post holes.",
+   "start": 263.46,
+   "end": 267.484
+  },
+  {
+   "nr": 54,
+   "text": "Ropes wrapped around the posts may have helped workers haul heavy blocks up the slope.",
+   "start": 268.786,
+   "end": 272.309
+  },
+  {
+   "nr": 55,
+   "text": "Inscriptions there carry Khufu's name, so the system is at least as old as his reign.",
+   "start": 274.031,
+   "end": 277.694
+  },
+  {
+   "nr": 56,
+   "text": "Was the same trick used at Giza?",
+   "start": 278.876,
+   "end": 280.257
+  },
+  {
+   "nr": 57,
+   "text": "We do not know yet.",
+   "start": 281.398,
+   "end": 282.099
+  },
+  {
+   "nr": 58,
+   "text": "But it shows that Khufu's engineers had more tools than just muscle.",
+   "start": 283.1,
+   "end": 286.143
+  },
+  {
+   "nr": 59,
+   "text": "And whatever the method, it needed one thing more than any other: people.",
+   "start": 287.344,
+   "end": 290.607
+  },
+  {
+   "nr": 60,
+   "text": "So who were they?",
+   "start": 292.449,
+   "end": 293.07
+  },
+  {
+   "nr": 61,
+   "text": "For centuries, the answer seemed obvious.",
+   "start": 295.392,
+   "end": 297.114
+  },
+  {
+   "nr": 62,
+   "text": "The Greek writer Herodotus, who visited Egypt about two thousand years later, wrote that a hundred thousand men worked on the pyramid.",
+   "start": 297.975,
+   "end": 307.824
+  },
+  {
+   "nr": 63,
+   "text": "Films and cartoons turned them into slaves under the whip.",
+   "start": 308.825,
+   "end": 311.288
+  },
+  {
+   "nr": 64,
+   "text": "But the builders left their own story behind.",
+   "start": 312.509,
+   "end": 314.291
+  },
+  {
+   "nr": 65,
+   "text": "Near the pyramids, the archaeologists Mark Lehner and Zahi Hawass uncovered a whole town for the workers.",
+   "start": 315.632,
+   "end": 320.557
+  },
+  {
+   "nr": 66,
+   "text": "There were bakeries, storerooms and houses.",
+   "start": 321.738,
+   "end": 323.6
+  },
+  {
+   "nr": 67,
+   "text": "The workers were given bread and beer, and they even ate meat.",
+   "start": 324.781,
+   "end": 327.183
+  },
+  {
+   "nr": 68,
+   "text": "And when they died, many were buried in their own tombs, close to the king's pyramid.",
+   "start": 328.305,
+   "end": 331.708
+  },
+  {
+   "nr": 69,
+   "text": "Slaves would not have been given that honour.",
+   "start": 333.009,
+   "end": 334.511
+  },
+  {
+   "nr": 70,
+   "text": "Today, experts estimate that about twenty to thirty thousand people worked on the pyramid at any one time.",
+   "start": 335.752,
+   "end": 340.176
+  },
+  {
+   "nr": 71,
+   "text": "Many were skilled builders who worked all year.",
+   "start": 341.377,
+   "end": 343.099
+  },
+  {
+   "nr": 72,
+   "text": "Others were farmers who came in shifts, perhaps as a kind of duty to the king.",
+   "start": 344.16,
+   "end": 347.243
+  },
+  {
+   "nr": 73,
+   "text": "And they were proud of their work.",
+   "start": 348.424,
+   "end": 349.465
+  },
+  {
+   "nr": 74,
+   "text": "Inside the pyramid, in rooms that were never meant to be seen, crews painted their team names on the stones.",
+   "start": 350.687,
+   "end": 355.311
+  },
+  {
+   "nr": 75,
+   "text": "One of them reads: the Companions of Khufu.",
+   "start": 356.312,
+   "end": 358.214
+  },
+  {
+   "nr": 76,
+   "text": "So how did they build the Great Pyramid?",
+   "start": 361.237,
+   "end": 362.678
+  },
+  {
+   "nr": 77,
+   "text": "They cut most of the stone right on site.",
+   "start": 364.28,
+   "end": 366.022
+  },
+  {
+   "nr": 78,
+   "text": "They brought the finest stone by boat, along a branch of the Nile that has now disappeared.",
+   "start": 366.923,
+   "end": 370.626
+  },
+  {
+   "nr": 79,
+   "text": "They pulled the blocks up ramps with ropes, sledges and clever engineering.",
+   "start": 371.727,
+   "end": 374.971
+  },
+  {
+   "nr": 80,
+   "text": "And they did it with thousands of organised, fed and skilled workers, not an army of slaves.",
+   "start": 375.932,
+   "end": 380.336
+  },
+  {
+   "nr": 81,
+   "text": "Their pyramid stayed the tallest building on Earth for about three thousand eight hundred years, until a cathedral in England finally passed it.",
+   "start": 381.577,
+   "end": 387.343
+  },
+  {
+   "nr": 82,
+   "text": "We still know surprisingly little about the king they built it for.",
+   "start": 388.604,
+   "end": 391.127
+  },
+  {
+   "nr": 83,
+   "text": "But the workers, thanks to a diary and a few painted names, are finally coming back into the light.",
+   "start": 392.128,
+   "end": 396.612
+  },
+  {
+   "nr": 84,
+   "text": "Next, we travel to a small village on a river in Italy, and ask how it came to rule the known world.",
+   "start": 399.074,
+   "end": 403.799
+  },
+  {
+   "nr": 85,
+   "text": "If you want to see that story, subscribe to Schwarze Epochen.",
+   "start": 405.0,
+   "end": 407.683
+  }
+ ],
+ "woerter": [
+  {
+   "word": "How",
+   "start": 1.121,
+   "end": 1.361,
+   "satz": 0
+  },
+  {
+   "word": "do",
+   "start": 1.501,
+   "end": 1.582,
+   "satz": 0
+  },
+  {
+   "word": "you",
+   "start": 1.642,
+   "end": 1.762,
+   "satz": 0
+  },
+  {
+   "word": "lift",
+   "start": 1.882,
+   "end": 2.122,
+   "satz": 0
+  },
+  {
+   "word": "a",
+   "start": 2.262,
+   "end": 2.282,
+   "satz": 0
+  },
+  {
+   "word": "stone",
+   "start": 2.422,
+   "end": 2.863,
+   "satz": 0
+  },
+  {
+   "word": "heavier",
+   "start": 3.263,
+   "end": 3.744,
+   "satz": 0
+  },
+  {
+   "word": "than",
+   "start": 3.824,
+   "end": 3.944,
+   "satz": 0
+  },
+  {
+   "word": "a",
+   "start": 4.044,
+   "end": 4.064,
+   "satz": 0
+  },
+  {
+   "word": "car,",
+   "start": 4.144,
+   "end": 4.504,
+   "satz": 0
+  },
+  {
+   "word": "one",
+   "start": 5.385,
+   "end": 5.505,
+   "satz": 0
+  },
+  {
+   "word": "hundred",
+   "start": 5.626,
+   "end": 5.946,
+   "satz": 0
+  },
+  {
+   "word": "and",
+   "start": 6.046,
+   "end": 6.126,
+   "satz": 0
+  },
+  {
+   "word": "forty-six",
+   "start": 6.286,
+   "end": 6.887,
+   "satz": 0
+  },
+  {
+   "word": "metres",
+   "start": 7.167,
+   "end": 7.547,
+   "satz": 0
+  },
+  {
+   "word": "into",
+   "start": 7.728,
+   "end": 7.908,
+   "satz": 0
+  },
+  {
+   "word": "the",
+   "start": 7.968,
+   "end": 8.048,
+   "satz": 0
+  },
+  {
+   "word": "sky,",
+   "start": 8.108,
+   "end": 8.448,
+   "satz": 0
+  },
+  {
+   "word": "without",
+   "start": 8.969,
+   "end": 9.329,
+   "satz": 0
+  },
+  {
+   "word": "cranes",
+   "start": 9.449,
+   "end": 9.89,
+   "satz": 0
+  },
+  {
+   "word": "or",
+   "start": 10.15,
+   "end": 10.23,
+   "satz": 0
+  },
+  {
+   "word": "engines?",
+   "start": 10.37,
+   "end": 10.731,
+   "satz": 0
+  },
+  {
+   "word": "The",
+   "start": 12.272,
+   "end": 12.392,
+   "satz": 1
+  },
+  {
+   "word": "ancient",
+   "start": 12.592,
+   "end": 12.913,
+   "satz": 1
+  },
+  {
+   "word": "Egyptians",
+   "start": 13.073,
+   "end": 13.593,
+   "satz": 1
+  },
+  {
+   "word": "did",
+   "start": 13.674,
+   "end": 13.814,
+   "satz": 1
+  },
+  {
+   "word": "it",
+   "start": 13.914,
+   "end": 13.954,
+   "satz": 1
+  },
+  {
+   "word": "about",
+   "start": 14.234,
+   "end": 14.474,
+   "satz": 1
+  },
+  {
+   "word": "two",
+   "start": 14.654,
+   "end": 14.875,
+   "satz": 1
+  },
+  {
+   "word": "million",
+   "start": 15.195,
+   "end": 15.615,
+   "satz": 1
+  },
+  {
+   "word": "times.",
+   "start": 15.756,
+   "end": 16.216,
+   "satz": 1
+  },
+  {
+   "word": "And",
+   "start": 17.697,
+   "end": 17.778,
+   "satz": 2
+  },
+  {
+   "word": "for",
+   "start": 17.858,
+   "end": 17.958,
+   "satz": 2
+  },
+  {
+   "word": "thousands",
+   "start": 18.098,
+   "end": 18.618,
+   "satz": 2
+  },
+  {
+   "word": "of",
+   "start": 18.678,
+   "end": 18.719,
+   "satz": 2
+  },
+  {
+   "word": "years,",
+   "start": 18.799,
+   "end": 19.139,
+   "satz": 2
+  },
+  {
+   "word": "the",
+   "start": 19.519,
+   "end": 19.619,
+   "satz": 2
+  },
+  {
+   "word": "people",
+   "start": 19.679,
+   "end": 19.98,
+   "satz": 2
+  },
+  {
+   "word": "who",
+   "start": 20.04,
+   "end": 20.14,
+   "satz": 2
+  },
+  {
+   "word": "did",
+   "start": 20.22,
+   "end": 20.34,
+   "satz": 2
+  },
+  {
+   "word": "the",
+   "start": 20.4,
+   "end": 20.46,
+   "satz": 2
+  },
+  {
+   "word": "work",
+   "start": 20.54,
+   "end": 20.761,
+   "satz": 2
+  },
+  {
+   "word": "were",
+   "start": 21.101,
+   "end": 21.241,
+   "satz": 2
+  },
+  {
+   "word": "forgotten.",
+   "start": 21.301,
+   "end": 21.762,
+   "satz": 2
+  },
+  {
+   "word": "This",
+   "start": 23.663,
+   "end": 23.844,
+   "satz": 3
+  },
+  {
+   "word": "is",
+   "start": 24.004,
+   "end": 24.064,
+   "satz": 3
+  },
+  {
+   "word": "the",
+   "start": 24.144,
+   "end": 24.244,
+   "satz": 3
+  },
+  {
+   "word": "story",
+   "start": 24.324,
+   "end": 24.684,
+   "satz": 3
+  },
+  {
+   "word": "of",
+   "start": 24.805,
+   "end": 24.845,
+   "satz": 3
+  },
+  {
+   "word": "how",
+   "start": 24.985,
+   "end": 25.245,
+   "satz": 3
+  },
+  {
+   "word": "the",
+   "start": 25.385,
+   "end": 25.465,
+   "satz": 3
+  },
+  {
+   "word": "Great",
+   "start": 25.565,
+   "end": 25.806,
+   "satz": 3
+  },
+  {
+   "word": "Pyramid",
+   "start": 25.946,
+   "end": 26.386,
+   "satz": 3
+  },
+  {
+   "word": "was",
+   "start": 26.446,
+   "end": 26.546,
+   "satz": 3
+  },
+  {
+   "word": "built,",
+   "start": 26.626,
+   "end": 26.867,
+   "satz": 3
+  },
+  {
+   "word": "and",
+   "start": 27.387,
+   "end": 27.467,
+   "satz": 3
+  },
+  {
+   "word": "of",
+   "start": 27.547,
+   "end": 27.587,
+   "satz": 3
+  },
+  {
+   "word": "who",
+   "start": 27.707,
+   "end": 27.908,
+   "satz": 3
+  },
+  {
+   "word": "really",
+   "start": 28.288,
+   "end": 28.608,
+   "satz": 3
+  },
+  {
+   "word": "built",
+   "start": 28.668,
+   "end": 28.869,
+   "satz": 3
+  },
+  {
+   "word": "it.",
+   "start": 28.989,
+   "end": 29.029,
+   "satz": 3
+  },
+  {
+   "word": "Egypt,",
+   "start": 32.172,
+   "end": 32.472,
+   "satz": 4
+  },
+  {
+   "word": "around",
+   "start": 32.852,
+   "end": 33.113,
+   "satz": 4
+  },
+  {
+   "word": "2560",
+   "start": 33.233,
+   "end": 34.374,
+   "satz": 4
+  },
+  {
+   "word": "BC.",
+   "start": 34.454,
+   "end": 34.694,
+   "satz": 4
+  },
+  {
+   "word": "A",
+   "start": 36.316,
+   "end": 36.336,
+   "satz": 5
+  },
+  {
+   "word": "king",
+   "start": 36.416,
+   "end": 36.656,
+   "satz": 5
+  },
+  {
+   "word": "named",
+   "start": 36.796,
+   "end": 37.037,
+   "satz": 5
+  },
+  {
+   "word": "Khufu",
+   "start": 37.117,
+   "end": 37.537,
+   "satz": 5
+  },
+  {
+   "word": "has",
+   "start": 37.737,
+   "end": 37.877,
+   "satz": 5
+  },
+  {
+   "word": "one",
+   "start": 38.178,
+   "end": 38.298,
+   "satz": 5
+  },
+  {
+   "word": "goal:",
+   "start": 38.398,
+   "end": 38.638,
+   "satz": 5
+  },
+  {
+   "word": "a",
+   "start": 39.339,
+   "end": 39.359,
+   "satz": 5
+  },
+  {
+   "word": "tomb",
+   "start": 39.479,
+   "end": 39.799,
+   "satz": 5
+  },
+  {
+   "word": "that",
+   "start": 39.959,
+   "end": 40.06,
+   "satz": 5
+  },
+  {
+   "word": "will",
+   "start": 40.1,
+   "end": 40.24,
+   "satz": 5
+  },
+  {
+   "word": "carry",
+   "start": 40.3,
+   "end": 40.58,
+   "satz": 5
+  },
+  {
+   "word": "him",
+   "start": 40.68,
+   "end": 40.8,
+   "satz": 5
+  },
+  {
+   "word": "into",
+   "start": 41.021,
+   "end": 41.301,
+   "satz": 5
+  },
+  {
+   "word": "eternity.",
+   "start": 41.461,
+   "end": 42.062,
+   "satz": 5
+  },
+  {
+   "word": "His",
+   "start": 43.883,
+   "end": 44.024,
+   "satz": 6
+  },
+  {
+   "word": "builders",
+   "start": 44.104,
+   "end": 44.504,
+   "satz": 6
+  },
+  {
+   "word": "have",
+   "start": 44.584,
+   "end": 44.744,
+   "satz": 6
+  },
+  {
+   "word": "about",
+   "start": 44.804,
+   "end": 45.004,
+   "satz": 6
+  },
+  {
+   "word": "twenty",
+   "start": 45.145,
+   "end": 45.525,
+   "satz": 6
+  },
+  {
+   "word": "years.",
+   "start": 45.625,
+   "end": 45.945,
+   "satz": 6
+  },
+  {
+   "word": "If",
+   "start": 47.187,
+   "end": 47.227,
+   "satz": 7
+  },
+  {
+   "word": "the",
+   "start": 47.307,
+   "end": 47.387,
+   "satz": 7
+  },
+  {
+   "word": "tomb",
+   "start": 47.467,
+   "end": 47.727,
+   "satz": 7
+  },
+  {
+   "word": "is",
+   "start": 47.867,
+   "end": 47.927,
+   "satz": 7
+  },
+  {
+   "word": "not",
+   "start": 48.027,
+   "end": 48.208,
+   "satz": 7
+  },
+  {
+   "word": "finished",
+   "start": 48.308,
+   "end": 48.668,
+   "satz": 7
+  },
+  {
+   "word": "when",
+   "start": 48.708,
+   "end": 48.828,
+   "satz": 7
+  },
+  {
+   "word": "he",
+   "start": 48.888,
+   "end": 48.968,
+   "satz": 7
+  },
+  {
+   "word": "dies,",
+   "start": 49.028,
+   "end": 49.369,
+   "satz": 7
+  },
+  {
+   "word": "his",
+   "start": 49.849,
+   "end": 49.989,
+   "satz": 7
+  },
+  {
+   "word": "journey",
+   "start": 50.09,
+   "end": 50.43,
+   "satz": 7
+  },
+  {
+   "word": "to",
+   "start": 50.53,
+   "end": 50.59,
+   "satz": 7
+  },
+  {
+   "word": "the",
+   "start": 50.65,
+   "end": 50.73,
+   "satz": 7
+  },
+  {
+   "word": "afterlife",
+   "start": 50.91,
+   "end": 51.391,
+   "satz": 7
+  },
+  {
+   "word": "is",
+   "start": 51.591,
+   "end": 51.651,
+   "satz": 7
+  },
+  {
+   "word": "in",
+   "start": 51.731,
+   "end": 51.771,
+   "satz": 7
+  },
+  {
+   "word": "danger.",
+   "start": 51.831,
+   "end": 52.172,
+   "satz": 7
+  },
+  {
+   "word": "The",
+   "start": 54.053,
+   "end": 54.134,
+   "satz": 8
+  },
+  {
+   "word": "plan",
+   "start": 54.194,
+   "end": 54.474,
+   "satz": 8
+  },
+  {
+   "word": "is",
+   "start": 54.674,
+   "end": 54.754,
+   "satz": 8
+  },
+  {
+   "word": "enormous.",
+   "start": 54.974,
+   "end": 55.575,
+   "satz": 8
+  },
+  {
+   "word": "A",
+   "start": 56.756,
+   "end": 56.776,
+   "satz": 9
+  },
+  {
+   "word": "pyramid",
+   "start": 56.856,
+   "end": 57.297,
+   "satz": 9
+  },
+  {
+   "word": "of",
+   "start": 57.417,
+   "end": 57.457,
+   "satz": 9
+  },
+  {
+   "word": "about",
+   "start": 57.557,
+   "end": 57.757,
+   "satz": 9
+  },
+  {
+   "word": "two",
+   "start": 57.917,
+   "end": 58.077,
+   "satz": 9
+  },
+  {
+   "word": "point",
+   "start": 58.218,
+   "end": 58.478,
+   "satz": 9
+  },
+  {
+   "word": "three",
+   "start": 58.618,
+   "end": 58.878,
+   "satz": 9
+  },
+  {
+   "word": "million",
+   "start": 59.098,
+   "end": 59.519,
+   "satz": 9
+  },
+  {
+   "word": "stone",
+   "start": 59.699,
+   "end": 59.959,
+   "satz": 9
+  },
+  {
+   "word": "blocks.",
+   "start": 60.059,
+   "end": 60.42,
+   "satz": 9
+  },
+  {
+   "word": "When",
+   "start": 61.721,
+   "end": 61.861,
+   "satz": 10
+  },
+  {
+   "word": "it",
+   "start": 61.921,
+   "end": 61.981,
+   "satz": 10
+  },
+  {
+   "word": "is",
+   "start": 62.081,
+   "end": 62.121,
+   "satz": 10
+  },
+  {
+   "word": "finished,",
+   "start": 62.201,
+   "end": 62.562,
+   "satz": 10
+  },
+  {
+   "word": "it",
+   "start": 62.962,
+   "end": 63.002,
+   "satz": 10
+  },
+  {
+   "word": "will",
+   "start": 63.062,
+   "end": 63.202,
+   "satz": 10
+  },
+  {
+   "word": "be",
+   "start": 63.243,
+   "end": 63.303,
+   "satz": 10
+  },
+  {
+   "word": "the",
+   "start": 63.363,
+   "end": 63.443,
+   "satz": 10
+  },
+  {
+   "word": "tallest",
+   "start": 63.543,
+   "end": 64.083,
+   "satz": 10
+  },
+  {
+   "word": "building",
+   "start": 64.183,
+   "end": 64.504,
+   "satz": 10
+  },
+  {
+   "word": "on",
+   "start": 64.744,
+   "end": 64.784,
+   "satz": 10
+  },
+  {
+   "word": "Earth.",
+   "start": 65.024,
+   "end": 65.265,
+   "satz": 10
+  },
+  {
+   "word": "So",
+   "start": 67.246,
+   "end": 67.387,
+   "satz": 11
+  },
+  {
+   "word": "how",
+   "start": 67.767,
+   "end": 67.967,
+   "satz": 11
+  },
+  {
+   "word": "do",
+   "start": 68.027,
+   "end": 68.087,
+   "satz": 11
+  },
+  {
+   "word": "you",
+   "start": 68.147,
+   "end": 68.247,
+   "satz": 11
+  },
+  {
+   "word": "even",
+   "start": 68.408,
+   "end": 68.608,
+   "satz": 11
+  },
+  {
+   "word": "start?",
+   "start": 68.708,
+   "end": 69.008,
+   "satz": 11
+  },
+  {
+   "word": "Everyone",
+   "start": 72.171,
+   "end": 72.592,
+   "satz": 12
+  },
+  {
+   "word": "imagines",
+   "start": 72.692,
+   "end": 73.152,
+   "satz": 12
+  },
+  {
+   "word": "the",
+   "start": 73.252,
+   "end": 73.353,
+   "satz": 12
+  },
+  {
+   "word": "same",
+   "start": 73.453,
+   "end": 73.733,
+   "satz": 12
+  },
+  {
+   "word": "scene:",
+   "start": 73.853,
+   "end": 74.153,
+   "satz": 12
+  },
+  {
+   "word": "huge",
+   "start": 74.814,
+   "end": 75.194,
+   "satz": 12
+  },
+  {
+   "word": "stones",
+   "start": 75.314,
+   "end": 75.755,
+   "satz": 12
+  },
+  {
+   "word": "dragged",
+   "start": 75.935,
+   "end": 76.355,
+   "satz": 12
+  },
+  {
+   "word": "across",
+   "start": 76.456,
+   "end": 76.816,
+   "satz": 12
+  },
+  {
+   "word": "endless",
+   "start": 77.116,
+   "end": 77.517,
+   "satz": 12
+  },
+  {
+   "word": "desert",
+   "start": 77.637,
+   "end": 77.957,
+   "satz": 12
+  },
+  {
+   "word": "sand.",
+   "start": 78.077,
+   "end": 78.418,
+   "satz": 12
+  },
+  {
+   "word": "But",
+   "start": 80.299,
+   "end": 80.419,
+   "satz": 13
+  },
+  {
+   "word": "most",
+   "start": 80.56,
+   "end": 80.8,
+   "satz": 13
+  },
+  {
+   "word": "of",
+   "start": 80.86,
+   "end": 80.92,
+   "satz": 13
+  },
+  {
+   "word": "the",
+   "start": 80.98,
+   "end": 81.06,
+   "satz": 13
+  },
+  {
+   "word": "stone",
+   "start": 81.1,
+   "end": 81.38,
+   "satz": 13
+  },
+  {
+   "word": "never",
+   "start": 81.501,
+   "end": 81.701,
+   "satz": 13
+  },
+  {
+   "word": "had",
+   "start": 81.781,
+   "end": 81.901,
+   "satz": 13
+  },
+  {
+   "word": "to",
+   "start": 81.961,
+   "end": 82.021,
+   "satz": 13
+  },
+  {
+   "word": "travel",
+   "start": 82.081,
+   "end": 82.381,
+   "satz": 13
+  },
+  {
+   "word": "far.",
+   "start": 82.462,
+   "end": 82.642,
+   "satz": 13
+  },
+  {
+   "word": "The",
+   "start": 83.943,
+   "end": 84.023,
+   "satz": 14
+  },
+  {
+   "word": "core",
+   "start": 84.123,
+   "end": 84.383,
+   "satz": 14
+  },
+  {
+   "word": "of",
+   "start": 84.443,
+   "end": 84.484,
+   "satz": 14
+  },
+  {
+   "word": "the",
+   "start": 84.544,
+   "end": 84.604,
+   "satz": 14
+  },
+  {
+   "word": "pyramid",
+   "start": 84.664,
+   "end": 85.024,
+   "satz": 14
+  },
+  {
+   "word": "came",
+   "start": 85.104,
+   "end": 85.324,
+   "satz": 14
+  },
+  {
+   "word": "from",
+   "start": 85.404,
+   "end": 85.525,
+   "satz": 14
+  },
+  {
+   "word": "a",
+   "start": 85.605,
+   "end": 85.625,
+   "satz": 14
+  },
+  {
+   "word": "quarry",
+   "start": 85.705,
+   "end": 86.045,
+   "satz": 14
+  },
+  {
+   "word": "right",
+   "start": 86.285,
+   "end": 86.506,
+   "satz": 14
+  },
+  {
+   "word": "next",
+   "start": 86.626,
+   "end": 86.846,
+   "satz": 14
+  },
+  {
+   "word": "to",
+   "start": 86.886,
+   "end": 86.946,
+   "satz": 14
+  },
+  {
+   "word": "the",
+   "start": 86.986,
+   "end": 87.066,
+   "satz": 14
+  },
+  {
+   "word": "building",
+   "start": 87.106,
+   "end": 87.386,
+   "satz": 14
+  },
+  {
+   "word": "site,",
+   "start": 87.446,
+   "end": 87.687,
+   "satz": 14
+  },
+  {
+   "word": "at",
+   "start": 88.027,
+   "end": 88.067,
+   "satz": 14
+  },
+  {
+   "word": "Giza.",
+   "start": 88.127,
+   "end": 88.467,
+   "satz": 14
+  },
+  {
+   "word": "Workers",
+   "start": 90.329,
+   "end": 90.71,
+   "satz": 15
+  },
+  {
+   "word": "cut",
+   "start": 90.79,
+   "end": 90.95,
+   "satz": 15
+  },
+  {
+   "word": "the",
+   "start": 91.01,
+   "end": 91.09,
+   "satz": 15
+  },
+  {
+   "word": "limestone",
+   "start": 91.15,
+   "end": 91.651,
+   "satz": 15
+  },
+  {
+   "word": "with",
+   "start": 91.711,
+   "end": 91.831,
+   "satz": 15
+  },
+  {
+   "word": "copper",
+   "start": 91.911,
+   "end": 92.211,
+   "satz": 15
+  },
+  {
+   "word": "chisels,",
+   "start": 92.271,
+   "end": 92.652,
+   "satz": 15
+  },
+  {
+   "word": "wooden",
+   "start": 93.072,
+   "end": 93.312,
+   "satz": 15
+  },
+  {
+   "word": "wedges",
+   "start": 93.352,
+   "end": 93.713,
+   "satz": 15
+  },
+  {
+   "word": "and",
+   "start": 93.973,
+   "end": 94.053,
+   "satz": 15
+  },
+  {
+   "word": "stone",
+   "start": 94.153,
+   "end": 94.413,
+   "satz": 15
+  },
+  {
+   "word": "hammers.",
+   "start": 94.493,
+   "end": 94.834,
+   "satz": 15
+  },
+  {
+   "word": "That",
+   "start": 96.676,
+   "end": 96.836,
+   "satz": 16
+  },
+  {
+   "word": "solves",
+   "start": 96.936,
+   "end": 97.256,
+   "satz": 16
+  },
+  {
+   "word": "the",
+   "start": 97.336,
+   "end": 97.416,
+   "satz": 16
+  },
+  {
+   "word": "bulk",
+   "start": 97.576,
+   "end": 97.797,
+   "satz": 16
+  },
+  {
+   "word": "of",
+   "start": 97.937,
+   "end": 97.977,
+   "satz": 16
+  },
+  {
+   "word": "the",
+   "start": 98.057,
+   "end": 98.117,
+   "satz": 16
+  },
+  {
+   "word": "problem.",
+   "start": 98.177,
+   "end": 98.557,
+   "satz": 16
+  },
+  {
+   "word": "But",
+   "start": 99.578,
+   "end": 99.679,
+   "satz": 17
+  },
+  {
+   "word": "not",
+   "start": 99.779,
+   "end": 99.939,
+   "satz": 17
+  },
+  {
+   "word": "all",
+   "start": 100.019,
+   "end": 100.139,
+   "satz": 17
+  },
+  {
+   "word": "of",
+   "start": 100.199,
+   "end": 100.239,
+   "satz": 17
+  },
+  {
+   "word": "it.",
+   "start": 100.339,
+   "end": 100.379,
+   "satz": 17
+  },
+  {
+   "word": "The",
+   "start": 102.221,
+   "end": 102.301,
+   "satz": 18
+  },
+  {
+   "word": "pyramid",
+   "start": 102.381,
+   "end": 102.762,
+   "satz": 18
+  },
+  {
+   "word": "was",
+   "start": 102.842,
+   "end": 102.942,
+   "satz": 18
+  },
+  {
+   "word": "covered",
+   "start": 103.022,
+   "end": 103.342,
+   "satz": 18
+  },
+  {
+   "word": "in",
+   "start": 103.462,
+   "end": 103.502,
+   "satz": 18
+  },
+  {
+   "word": "a",
+   "start": 103.582,
+   "end": 103.602,
+   "satz": 18
+  },
+  {
+   "word": "shining",
+   "start": 103.803,
+   "end": 104.243,
+   "satz": 18
+  },
+  {
+   "word": "shell",
+   "start": 104.403,
+   "end": 104.724,
+   "satz": 18
+  },
+  {
+   "word": "of",
+   "start": 104.904,
+   "end": 104.944,
+   "satz": 18
+  },
+  {
+   "word": "fine",
+   "start": 105.164,
+   "end": 105.524,
+   "satz": 18
+  },
+  {
+   "word": "white",
+   "start": 105.664,
+   "end": 105.905,
+   "satz": 18
+  },
+  {
+   "word": "limestone.",
+   "start": 106.005,
+   "end": 106.585,
+   "satz": 18
+  },
+  {
+   "word": "That",
+   "start": 107.747,
+   "end": 107.927,
+   "satz": 19
+  },
+  {
+   "word": "stone",
+   "start": 108.007,
+   "end": 108.307,
+   "satz": 19
+  },
+  {
+   "word": "came",
+   "start": 108.407,
+   "end": 108.587,
+   "satz": 19
+  },
+  {
+   "word": "from",
+   "start": 108.667,
+   "end": 108.768,
+   "satz": 19
+  },
+  {
+   "word": "Tura,",
+   "start": 108.868,
+   "end": 109.188,
+   "satz": 19
+  },
+  {
+   "word": "on",
+   "start": 109.568,
+   "end": 109.608,
+   "satz": 19
+  },
+  {
+   "word": "the",
+   "start": 109.668,
+   "end": 109.748,
+   "satz": 19
+  },
+  {
+   "word": "other",
+   "start": 109.869,
+   "end": 110.029,
+   "satz": 19
+  },
+  {
+   "word": "side",
+   "start": 110.109,
+   "end": 110.329,
+   "satz": 19
+  },
+  {
+   "word": "of",
+   "start": 110.369,
+   "end": 110.409,
+   "satz": 19
+  },
+  {
+   "word": "the",
+   "start": 110.469,
+   "end": 110.529,
+   "satz": 19
+  },
+  {
+   "word": "Nile.",
+   "start": 110.589,
+   "end": 110.87,
+   "satz": 19
+  },
+  {
+   "word": "And",
+   "start": 112.011,
+   "end": 112.091,
+   "satz": 20
+  },
+  {
+   "word": "the",
+   "start": 112.151,
+   "end": 112.211,
+   "satz": 20
+  },
+  {
+   "word": "granite",
+   "start": 112.291,
+   "end": 112.631,
+   "satz": 20
+  },
+  {
+   "word": "for",
+   "start": 112.711,
+   "end": 112.812,
+   "satz": 20
+  },
+  {
+   "word": "the",
+   "start": 112.872,
+   "end": 112.932,
+   "satz": 20
+  },
+  {
+   "word": "king's",
+   "start": 112.992,
+   "end": 113.252,
+   "satz": 20
+  },
+  {
+   "word": "burial",
+   "start": 113.312,
+   "end": 113.652,
+   "satz": 20
+  },
+  {
+   "word": "chamber",
+   "start": 113.732,
+   "end": 114.053,
+   "satz": 20
+  },
+  {
+   "word": "came",
+   "start": 114.193,
+   "end": 114.373,
+   "satz": 20
+  },
+  {
+   "word": "from",
+   "start": 114.433,
+   "end": 114.533,
+   "satz": 20
+  },
+  {
+   "word": "Aswan,",
+   "start": 114.733,
+   "end": 115.114,
+   "satz": 20
+  },
+  {
+   "word": "hundreds",
+   "start": 115.654,
+   "end": 116.055,
+   "satz": 20
+  },
+  {
+   "word": "of",
+   "start": 116.115,
+   "end": 116.155,
+   "satz": 20
+  },
+  {
+   "word": "kilometres",
+   "start": 116.255,
+   "end": 116.775,
+   "satz": 20
+  },
+  {
+   "word": "to",
+   "start": 116.835,
+   "end": 116.916,
+   "satz": 20
+  },
+  {
+   "word": "the",
+   "start": 116.976,
+   "end": 117.036,
+   "satz": 20
+  },
+  {
+   "word": "south.",
+   "start": 117.096,
+   "end": 117.376,
+   "satz": 20
+  },
+  {
+   "word": "Blocks",
+   "start": 119.258,
+   "end": 119.618,
+   "satz": 21
+  },
+  {
+   "word": "weighing",
+   "start": 119.698,
+   "end": 119.999,
+   "satz": 21
+  },
+  {
+   "word": "several",
+   "start": 120.179,
+   "end": 120.579,
+   "satz": 21
+  },
+  {
+   "word": "tonnes,",
+   "start": 120.659,
+   "end": 121.06,
+   "satz": 21
+  },
+  {
+   "word": "on",
+   "start": 121.46,
+   "end": 121.5,
+   "satz": 21
+  },
+  {
+   "word": "the",
+   "start": 121.56,
+   "end": 121.64,
+   "satz": 21
+  },
+  {
+   "word": "wrong",
+   "start": 121.74,
+   "end": 122.001,
+   "satz": 21
+  },
+  {
+   "word": "side",
+   "start": 122.141,
+   "end": 122.401,
+   "satz": 21
+  },
+  {
+   "word": "of",
+   "start": 122.441,
+   "end": 122.481,
+   "satz": 21
+  },
+  {
+   "word": "a",
+   "start": 122.541,
+   "end": 122.561,
+   "satz": 21
+  },
+  {
+   "word": "river.",
+   "start": 122.621,
+   "end": 122.821,
+   "satz": 21
+  },
+  {
+   "word": "How",
+   "start": 124.063,
+   "end": 124.223,
+   "satz": 22
+  },
+  {
+   "word": "did",
+   "start": 124.283,
+   "end": 124.383,
+   "satz": 22
+  },
+  {
+   "word": "they",
+   "start": 124.423,
+   "end": 124.543,
+   "satz": 22
+  },
+  {
+   "word": "get",
+   "start": 124.583,
+   "end": 124.723,
+   "satz": 22
+  },
+  {
+   "word": "them",
+   "start": 124.763,
+   "end": 124.863,
+   "satz": 22
+  },
+  {
+   "word": "across?",
+   "start": 124.944,
+   "end": 125.304,
+   "satz": 22
+  },
+  {
+   "word": "For",
+   "start": 128.347,
+   "end": 128.467,
+   "satz": 23
+  },
+  {
+   "word": "a",
+   "start": 128.527,
+   "end": 128.547,
+   "satz": 23
+  },
+  {
+   "word": "long",
+   "start": 128.607,
+   "end": 128.787,
+   "satz": 23
+  },
+  {
+   "word": "time,",
+   "start": 128.887,
+   "end": 129.148,
+   "satz": 23
+  },
+  {
+   "word": "nobody",
+   "start": 129.268,
+   "end": 129.608,
+   "satz": 23
+  },
+  {
+   "word": "could",
+   "start": 129.648,
+   "end": 129.788,
+   "satz": 23
+  },
+  {
+   "word": "say",
+   "start": 129.868,
+   "end": 130.049,
+   "satz": 23
+  },
+  {
+   "word": "for",
+   "start": 130.109,
+   "end": 130.229,
+   "satz": 23
+  },
+  {
+   "word": "sure.",
+   "start": 130.309,
+   "end": 130.569,
+   "satz": 23
+  },
+  {
+   "word": "Then,",
+   "start": 132.471,
+   "end": 132.671,
+   "satz": 24
+  },
+  {
+   "word": "in",
+   "start": 132.911,
+   "end": 132.951,
+   "satz": 24
+  },
+  {
+   "word": "2013,",
+   "start": 133.072,
+   "end": 133.832,
+   "satz": 24
+  },
+  {
+   "word": "archaeologists",
+   "start": 134.393,
+   "end": 135.154,
+   "satz": 24
+  },
+  {
+   "word": "found",
+   "start": 135.234,
+   "end": 135.494,
+   "satz": 24
+  },
+  {
+   "word": "something",
+   "start": 135.594,
+   "end": 135.934,
+   "satz": 24
+  },
+  {
+   "word": "in",
+   "start": 136.014,
+   "end": 136.054,
+   "satz": 24
+  },
+  {
+   "word": "a",
+   "start": 136.115,
+   "end": 136.135,
+   "satz": 24
+  },
+  {
+   "word": "cave",
+   "start": 136.215,
+   "end": 136.535,
+   "satz": 24
+  },
+  {
+   "word": "by",
+   "start": 136.615,
+   "end": 136.715,
+   "satz": 24
+  },
+  {
+   "word": "the",
+   "start": 136.755,
+   "end": 136.835,
+   "satz": 24
+  },
+  {
+   "word": "Red",
+   "start": 136.875,
+   "end": 137.035,
+   "satz": 24
+  },
+  {
+   "word": "Sea.",
+   "start": 137.116,
+   "end": 137.296,
+   "satz": 24
+  },
+  {
+   "word": "A",
+   "start": 138.637,
+   "end": 138.677,
+   "satz": 25
+  },
+  {
+   "word": "team",
+   "start": 138.757,
+   "end": 138.997,
+   "satz": 25
+  },
+  {
+   "word": "led",
+   "start": 139.097,
+   "end": 139.278,
+   "satz": 25
+  },
+  {
+   "word": "by",
+   "start": 139.358,
+   "end": 139.458,
+   "satz": 25
+  },
+  {
+   "word": "the",
+   "start": 139.518,
+   "end": 139.598,
+   "satz": 25
+  },
+  {
+   "word": "French",
+   "start": 139.678,
+   "end": 139.938,
+   "satz": 25
+  },
+  {
+   "word": "Egyptologist",
+   "start": 140.058,
+   "end": 140.799,
+   "satz": 25
+  },
+  {
+   "word": "Pierre",
+   "start": 140.939,
+   "end": 141.28,
+   "satz": 25
+  },
+  {
+   "word": "Tallet",
+   "start": 141.34,
+   "end": 141.72,
+   "satz": 25
+  },
+  {
+   "word": "discovered",
+   "start": 142.04,
+   "end": 142.521,
+   "satz": 25
+  },
+  {
+   "word": "a",
+   "start": 142.641,
+   "end": 142.661,
+   "satz": 25
+  },
+  {
+   "word": "hidden",
+   "start": 142.781,
+   "end": 143.061,
+   "satz": 25
+  },
+  {
+   "word": "collection",
+   "start": 143.162,
+   "end": 143.602,
+   "satz": 25
+  },
+  {
+   "word": "of",
+   "start": 143.722,
+   "end": 143.762,
+   "satz": 25
+  },
+  {
+   "word": "papyri.",
+   "start": 143.842,
+   "end": 144.323,
+   "satz": 25
+  },
+  {
+   "word": "They",
+   "start": 145.724,
+   "end": 145.864,
+   "satz": 26
+  },
+  {
+   "word": "are",
+   "start": 145.984,
+   "end": 146.064,
+   "satz": 26
+  },
+  {
+   "word": "the",
+   "start": 146.104,
+   "end": 146.205,
+   "satz": 26
+  },
+  {
+   "word": "oldest",
+   "start": 146.485,
+   "end": 146.825,
+   "satz": 26
+  },
+  {
+   "word": "inscribed",
+   "start": 146.965,
+   "end": 147.486,
+   "satz": 26
+  },
+  {
+   "word": "papyri",
+   "start": 147.546,
+   "end": 148.026,
+   "satz": 26
+  },
+  {
+   "word": "ever",
+   "start": 148.427,
+   "end": 148.587,
+   "satz": 26
+  },
+  {
+   "word": "found.",
+   "start": 148.707,
+   "end": 149.027,
+   "satz": 26
+  },
+  {
+   "word": "And",
+   "start": 150.168,
+   "end": 150.249,
+   "satz": 27
+  },
+  {
+   "word": "one",
+   "start": 150.389,
+   "end": 150.469,
+   "satz": 27
+  },
+  {
+   "word": "of",
+   "start": 150.529,
+   "end": 150.569,
+   "satz": 27
+  },
+  {
+   "word": "them",
+   "start": 150.609,
+   "end": 150.749,
+   "satz": 27
+  },
+  {
+   "word": "is",
+   "start": 150.949,
+   "end": 151.009,
+   "satz": 27
+  },
+  {
+   "word": "a",
+   "start": 151.089,
+   "end": 151.109,
+   "satz": 27
+  },
+  {
+   "word": "diary.",
+   "start": 151.149,
+   "end": 151.51,
+   "satz": 27
+  },
+  {
+   "word": "It",
+   "start": 153.412,
+   "end": 153.472,
+   "satz": 28
+  },
+  {
+   "word": "was",
+   "start": 153.532,
+   "end": 153.632,
+   "satz": 28
+  },
+  {
+   "word": "written",
+   "start": 153.692,
+   "end": 153.932,
+   "satz": 28
+  },
+  {
+   "word": "by",
+   "start": 154.032,
+   "end": 154.172,
+   "satz": 28
+  },
+  {
+   "word": "an",
+   "start": 154.252,
+   "end": 154.293,
+   "satz": 28
+  },
+  {
+   "word": "inspector",
+   "start": 154.373,
+   "end": 154.873,
+   "satz": 28
+  },
+  {
+   "word": "named",
+   "start": 154.953,
+   "end": 155.193,
+   "satz": 28
+  },
+  {
+   "word": "Merer.",
+   "start": 155.334,
+   "end": 155.634,
+   "satz": 28
+  },
+  {
+   "word": "Merer",
+   "start": 156.895,
+   "end": 157.215,
+   "satz": 29
+  },
+  {
+   "word": "led",
+   "start": 157.396,
+   "end": 157.556,
+   "satz": 29
+  },
+  {
+   "word": "a",
+   "start": 157.616,
+   "end": 157.636,
+   "satz": 29
+  },
+  {
+   "word": "team",
+   "start": 157.716,
+   "end": 157.956,
+   "satz": 29
+  },
+  {
+   "word": "of",
+   "start": 158.076,
+   "end": 158.116,
+   "satz": 29
+  },
+  {
+   "word": "about",
+   "start": 158.196,
+   "end": 158.397,
+   "satz": 29
+  },
+  {
+   "word": "two",
+   "start": 158.517,
+   "end": 158.717,
+   "satz": 29
+  },
+  {
+   "word": "hundred",
+   "start": 158.897,
+   "end": 159.217,
+   "satz": 29
+  },
+  {
+   "word": "men.",
+   "start": 159.297,
+   "end": 159.478,
+   "satz": 29
+  },
+  {
+   "word": "His",
+   "start": 160.659,
+   "end": 160.819,
+   "satz": 30
+  },
+  {
+   "word": "job",
+   "start": 160.919,
+   "end": 161.159,
+   "satz": 30
+  },
+  {
+   "word": "was",
+   "start": 161.239,
+   "end": 161.359,
+   "satz": 30
+  },
+  {
+   "word": "to",
+   "start": 161.42,
+   "end": 161.48,
+   "satz": 30
+  },
+  {
+   "word": "move",
+   "start": 161.56,
+   "end": 161.74,
+   "satz": 30
+  },
+  {
+   "word": "white",
+   "start": 161.86,
+   "end": 162.08,
+   "satz": 30
+  },
+  {
+   "word": "limestone",
+   "start": 162.16,
+   "end": 162.721,
+   "satz": 30
+  },
+  {
+   "word": "from",
+   "start": 162.801,
+   "end": 162.921,
+   "satz": 30
+  },
+  {
+   "word": "Tura",
+   "start": 163.041,
+   "end": 163.321,
+   "satz": 30
+  },
+  {
+   "word": "to",
+   "start": 163.522,
+   "end": 163.602,
+   "satz": 30
+  },
+  {
+   "word": "the",
+   "start": 163.662,
+   "end": 163.722,
+   "satz": 30
+  },
+  {
+   "word": "pyramid.",
+   "start": 163.762,
+   "end": 164.122,
+   "satz": 30
+  },
+  {
+   "word": "And",
+   "start": 165.203,
+   "end": 165.283,
+   "satz": 31
+  },
+  {
+   "word": "he",
+   "start": 165.343,
+   "end": 165.424,
+   "satz": 31
+  },
+  {
+   "word": "wrote",
+   "start": 165.504,
+   "end": 165.724,
+   "satz": 31
+  },
+  {
+   "word": "down",
+   "start": 165.804,
+   "end": 166.004,
+   "satz": 31
+  },
+  {
+   "word": "how",
+   "start": 166.124,
+   "end": 166.264,
+   "satz": 31
+  },
+  {
+   "word": "they",
+   "start": 166.344,
+   "end": 166.445,
+   "satz": 31
+  },
+  {
+   "word": "did",
+   "start": 166.505,
+   "end": 166.645,
+   "satz": 31
+  },
+  {
+   "word": "it.",
+   "start": 166.725,
+   "end": 166.765,
+   "satz": 31
+  },
+  {
+   "word": "Not",
+   "start": 168.707,
+   "end": 168.907,
+   "satz": 32
+  },
+  {
+   "word": "with",
+   "start": 168.967,
+   "end": 169.087,
+   "satz": 32
+  },
+  {
+   "word": "sledges",
+   "start": 169.207,
+   "end": 169.628,
+   "satz": 32
+  },
+  {
+   "word": "across",
+   "start": 169.728,
+   "end": 169.988,
+   "satz": 32
+  },
+  {
+   "word": "the",
+   "start": 170.048,
+   "end": 170.128,
+   "satz": 32
+  },
+  {
+   "word": "desert,",
+   "start": 170.188,
+   "end": 170.489,
+   "satz": 32
+  },
+  {
+   "word": "but",
+   "start": 170.849,
+   "end": 170.969,
+   "satz": 32
+  },
+  {
+   "word": "by",
+   "start": 171.069,
+   "end": 171.169,
+   "satz": 32
+  },
+  {
+   "word": "boat.",
+   "start": 171.349,
+   "end": 171.63,
+   "satz": 32
+  },
+  {
+   "word": "The",
+   "start": 173.371,
+   "end": 173.451,
+   "satz": 33
+  },
+  {
+   "word": "crew",
+   "start": 173.532,
+   "end": 173.772,
+   "satz": 33
+  },
+  {
+   "word": "loaded",
+   "start": 173.912,
+   "end": 174.192,
+   "satz": 33
+  },
+  {
+   "word": "the",
+   "start": 174.252,
+   "end": 174.332,
+   "satz": 33
+  },
+  {
+   "word": "blocks",
+   "start": 174.372,
+   "end": 174.673,
+   "satz": 33
+  },
+  {
+   "word": "onto",
+   "start": 174.773,
+   "end": 174.953,
+   "satz": 33
+  },
+  {
+   "word": "boats,",
+   "start": 175.013,
+   "end": 175.313,
+   "satz": 33
+  },
+  {
+   "word": "sailed",
+   "start": 175.754,
+   "end": 176.094,
+   "satz": 33
+  },
+  {
+   "word": "down",
+   "start": 176.154,
+   "end": 176.314,
+   "satz": 33
+  },
+  {
+   "word": "the",
+   "start": 176.394,
+   "end": 176.454,
+   "satz": 33
+  },
+  {
+   "word": "Nile,",
+   "start": 176.514,
+   "end": 176.795,
+   "satz": 33
+  },
+  {
+   "word": "and",
+   "start": 177.215,
+   "end": 177.315,
+   "satz": 33
+  },
+  {
+   "word": "floated",
+   "start": 177.415,
+   "end": 177.756,
+   "satz": 33
+  },
+  {
+   "word": "them",
+   "start": 177.816,
+   "end": 177.916,
+   "satz": 33
+  },
+  {
+   "word": "close",
+   "start": 178.056,
+   "end": 178.336,
+   "satz": 33
+  },
+  {
+   "word": "to",
+   "start": 178.376,
+   "end": 178.436,
+   "satz": 33
+  },
+  {
+   "word": "the",
+   "start": 178.496,
+   "end": 178.577,
+   "satz": 33
+  },
+  {
+   "word": "building",
+   "start": 178.617,
+   "end": 178.897,
+   "satz": 33
+  },
+  {
+   "word": "site",
+   "start": 178.957,
+   "end": 179.177,
+   "satz": 33
+  },
+  {
+   "word": "through",
+   "start": 179.277,
+   "end": 179.497,
+   "satz": 33
+  },
+  {
+   "word": "canals",
+   "start": 179.557,
+   "end": 179.978,
+   "satz": 33
+  },
+  {
+   "word": "and",
+   "start": 180.038,
+   "end": 180.118,
+   "satz": 33
+  },
+  {
+   "word": "a",
+   "start": 180.158,
+   "end": 180.178,
+   "satz": 33
+  },
+  {
+   "word": "harbour.",
+   "start": 180.218,
+   "end": 180.538,
+   "satz": 33
+  },
+  {
+   "word": "A",
+   "start": 182.4,
+   "end": 182.42,
+   "satz": 34
+  },
+  {
+   "word": "round",
+   "start": 182.5,
+   "end": 182.741,
+   "satz": 34
+  },
+  {
+   "word": "trip",
+   "start": 182.821,
+   "end": 183.041,
+   "satz": 34
+  },
+  {
+   "word": "took",
+   "start": 183.141,
+   "end": 183.301,
+   "satz": 34
+  },
+  {
+   "word": "only",
+   "start": 183.441,
+   "end": 183.662,
+   "satz": 34
+  },
+  {
+   "word": "a",
+   "start": 183.742,
+   "end": 183.762,
+   "satz": 34
+  },
+  {
+   "word": "few",
+   "start": 183.822,
+   "end": 183.982,
+   "satz": 34
+  },
+  {
+   "word": "days.",
+   "start": 184.022,
+   "end": 184.322,
+   "satz": 34
+  },
+  {
+   "word": "That",
+   "start": 185.804,
+   "end": 185.964,
+   "satz": 35
+  },
+  {
+   "word": "leaves",
+   "start": 186.044,
+   "end": 186.264,
+   "satz": 35
+  },
+  {
+   "word": "one",
+   "start": 186.524,
+   "end": 186.644,
+   "satz": 35
+  },
+  {
+   "word": "more",
+   "start": 186.745,
+   "end": 186.945,
+   "satz": 35
+  },
+  {
+   "word": "puzzle.",
+   "start": 187.025,
+   "end": 187.345,
+   "satz": 35
+  },
+  {
+   "word": "Today,",
+   "start": 189.187,
+   "end": 189.527,
+   "satz": 36
+  },
+  {
+   "word": "the",
+   "start": 189.888,
+   "end": 189.968,
+   "satz": 36
+  },
+  {
+   "word": "Nile",
+   "start": 190.048,
+   "end": 190.348,
+   "satz": 36
+  },
+  {
+   "word": "is",
+   "start": 190.468,
+   "end": 190.528,
+   "satz": 36
+  },
+  {
+   "word": "several",
+   "start": 190.628,
+   "end": 190.929,
+   "satz": 36
+  },
+  {
+   "word": "kilometres",
+   "start": 190.989,
+   "end": 191.489,
+   "satz": 36
+  },
+  {
+   "word": "away",
+   "start": 191.589,
+   "end": 191.79,
+   "satz": 36
+  },
+  {
+   "word": "from",
+   "start": 191.89,
+   "end": 191.99,
+   "satz": 36
+  },
+  {
+   "word": "the",
+   "start": 192.05,
+   "end": 192.11,
+   "satz": 36
+  },
+  {
+   "word": "pyramids.",
+   "start": 192.15,
+   "end": 192.59,
+   "satz": 36
+  },
+  {
+   "word": "How",
+   "start": 193.551,
+   "end": 193.691,
+   "satz": 37
+  },
+  {
+   "word": "could",
+   "start": 193.792,
+   "end": 193.952,
+   "satz": 37
+  },
+  {
+   "word": "boats",
+   "start": 194.052,
+   "end": 194.352,
+   "satz": 37
+  },
+  {
+   "word": "reach",
+   "start": 194.472,
+   "end": 194.652,
+   "satz": 37
+  },
+  {
+   "word": "Giza?",
+   "start": 194.712,
+   "end": 195.053,
+   "satz": 37
+  },
+  {
+   "word": "In",
+   "start": 196.915,
+   "end": 196.955,
+   "satz": 38
+  },
+  {
+   "word": "2024,",
+   "start": 197.055,
+   "end": 197.876,
+   "satz": 38
+  },
+  {
+   "word": "a",
+   "start": 198.276,
+   "end": 198.296,
+   "satz": 38
+  },
+  {
+   "word": "team",
+   "start": 198.396,
+   "end": 198.636,
+   "satz": 38
+  },
+  {
+   "word": "led",
+   "start": 198.756,
+   "end": 198.937,
+   "satz": 38
+  },
+  {
+   "word": "by",
+   "start": 198.997,
+   "end": 199.097,
+   "satz": 38
+  },
+  {
+   "word": "the",
+   "start": 199.157,
+   "end": 199.237,
+   "satz": 38
+  },
+  {
+   "word": "geologist",
+   "start": 199.277,
+   "end": 199.898,
+   "satz": 38
+  },
+  {
+   "word": "Eman",
+   "start": 200.078,
+   "end": 200.378,
+   "satz": 38
+  },
+  {
+   "word": "Ghoneim",
+   "start": 200.458,
+   "end": 200.859,
+   "satz": 38
+  },
+  {
+   "word": "found",
+   "start": 201.079,
+   "end": 201.279,
+   "satz": 38
+  },
+  {
+   "word": "the",
+   "start": 201.339,
+   "end": 201.419,
+   "satz": 38
+  },
+  {
+   "word": "answer,",
+   "start": 201.519,
+   "end": 201.779,
+   "satz": 38
+  },
+  {
+   "word": "hidden",
+   "start": 202.2,
+   "end": 202.48,
+   "satz": 38
+  },
+  {
+   "word": "under",
+   "start": 202.62,
+   "end": 202.8,
+   "satz": 38
+  },
+  {
+   "word": "farmland",
+   "start": 202.901,
+   "end": 203.401,
+   "satz": 38
+  },
+  {
+   "word": "and",
+   "start": 203.521,
+   "end": 203.601,
+   "satz": 38
+  },
+  {
+   "word": "desert.",
+   "start": 203.681,
+   "end": 204.002,
+   "satz": 38
+  },
+  {
+   "word": "Using",
+   "start": 207.065,
+   "end": 207.285,
+   "satz": 39
+  },
+  {
+   "word": "satellite",
+   "start": 207.365,
+   "end": 207.845,
+   "satz": 39
+  },
+  {
+   "word": "images",
+   "start": 207.906,
+   "end": 208.246,
+   "satz": 39
+  },
+  {
+   "word": "and",
+   "start": 208.366,
+   "end": 208.446,
+   "satz": 39
+  },
+  {
+   "word": "soil",
+   "start": 208.506,
+   "end": 208.746,
+   "satz": 39
+  },
+  {
+   "word": "samples,",
+   "start": 208.826,
+   "end": 209.207,
+   "satz": 39
+  },
+  {
+   "word": "they",
+   "start": 209.587,
+   "end": 209.687,
+   "satz": 39
+  },
+  {
+   "word": "traced",
+   "start": 209.807,
+   "end": 210.108,
+   "satz": 39
+  },
+  {
+   "word": "a",
+   "start": 210.248,
+   "end": 210.268,
+   "satz": 39
+  },
+  {
+   "word": "lost",
+   "start": 210.368,
+   "end": 210.668,
+   "satz": 39
+  },
+  {
+   "word": "branch",
+   "start": 210.788,
+   "end": 211.069,
+   "satz": 39
+  },
+  {
+   "word": "of",
+   "start": 211.109,
+   "end": 211.149,
+   "satz": 39
+  },
+  {
+   "word": "the",
+   "start": 211.209,
+   "end": 211.269,
+   "satz": 39
+  },
+  {
+   "word": "Nile.",
+   "start": 211.329,
+   "end": 211.589,
+   "satz": 39
+  },
+  {
+   "word": "It",
+   "start": 212.71,
+   "end": 212.75,
+   "satz": 40
+  },
+  {
+   "word": "once",
+   "start": 212.91,
+   "end": 213.031,
+   "satz": 40
+  },
+  {
+   "word": "flowed",
+   "start": 213.131,
+   "end": 213.411,
+   "satz": 40
+  },
+  {
+   "word": "right",
+   "start": 213.551,
+   "end": 213.771,
+   "satz": 40
+  },
+  {
+   "word": "past",
+   "start": 213.871,
+   "end": 214.172,
+   "satz": 40
+  },
+  {
+   "word": "the",
+   "start": 214.232,
+   "end": 214.312,
+   "satz": 40
+  },
+  {
+   "word": "pyramid",
+   "start": 214.352,
+   "end": 214.692,
+   "satz": 40
+  },
+  {
+   "word": "fields.",
+   "start": 214.732,
+   "end": 215.053,
+   "satz": 40
+  },
+  {
+   "word": "Scientists",
+   "start": 216.174,
+   "end": 216.734,
+   "satz": 41
+  },
+  {
+   "word": "call",
+   "start": 216.814,
+   "end": 217.015,
+   "satz": 41
+  },
+  {
+   "word": "it",
+   "start": 217.075,
+   "end": 217.135,
+   "satz": 41
+  },
+  {
+   "word": "the",
+   "start": 217.175,
+   "end": 217.275,
+   "satz": 41
+  },
+  {
+   "word": "Ahramat",
+   "start": 217.455,
+   "end": 217.855,
+   "satz": 41
+  },
+  {
+   "word": "Branch,",
+   "start": 217.935,
+   "end": 218.236,
+   "satz": 41
+  },
+  {
+   "word": "from",
+   "start": 218.496,
+   "end": 218.616,
+   "satz": 41
+  },
+  {
+   "word": "the",
+   "start": 218.676,
+   "end": 218.756,
+   "satz": 41
+  },
+  {
+   "word": "Arabic",
+   "start": 218.876,
+   "end": 219.137,
+   "satz": 41
+  },
+  {
+   "word": "word",
+   "start": 219.197,
+   "end": 219.377,
+   "satz": 41
+  },
+  {
+   "word": "for",
+   "start": 219.457,
+   "end": 219.557,
+   "satz": 41
+  },
+  {
+   "word": "pyramids.",
+   "start": 219.617,
+   "end": 219.977,
+   "satz": 41
+  },
+  {
+   "word": "So",
+   "start": 221.919,
+   "end": 221.999,
+   "satz": 42
+  },
+  {
+   "word": "the",
+   "start": 222.08,
+   "end": 222.16,
+   "satz": 42
+  },
+  {
+   "word": "stones",
+   "start": 222.22,
+   "end": 222.66,
+   "satz": 42
+  },
+  {
+   "word": "came",
+   "start": 222.74,
+   "end": 222.96,
+   "satz": 42
+  },
+  {
+   "word": "by",
+   "start": 223.02,
+   "end": 223.121,
+   "satz": 42
+  },
+  {
+   "word": "water.",
+   "start": 223.221,
+   "end": 223.481,
+   "satz": 42
+  },
+  {
+   "word": "But",
+   "start": 224.542,
+   "end": 224.642,
+   "satz": 43
+  },
+  {
+   "word": "that",
+   "start": 224.682,
+   "end": 224.842,
+   "satz": 43
+  },
+  {
+   "word": "only",
+   "start": 224.982,
+   "end": 225.163,
+   "satz": 43
+  },
+  {
+   "word": "brings",
+   "start": 225.243,
+   "end": 225.443,
+   "satz": 43
+  },
+  {
+   "word": "them",
+   "start": 225.503,
+   "end": 225.603,
+   "satz": 43
+  },
+  {
+   "word": "to",
+   "start": 225.663,
+   "end": 225.723,
+   "satz": 43
+  },
+  {
+   "word": "the",
+   "start": 225.783,
+   "end": 225.843,
+   "satz": 43
+  },
+  {
+   "word": "foot",
+   "start": 225.963,
+   "end": 226.164,
+   "satz": 43
+  },
+  {
+   "word": "of",
+   "start": 226.264,
+   "end": 226.304,
+   "satz": 43
+  },
+  {
+   "word": "the",
+   "start": 226.364,
+   "end": 226.444,
+   "satz": 43
+  },
+  {
+   "word": "pyramid.",
+   "start": 226.484,
+   "end": 226.844,
+   "satz": 43
+  },
+  {
+   "word": "The",
+   "start": 227.885,
+   "end": 227.965,
+   "satz": 44
+  },
+  {
+   "word": "hardest",
+   "start": 228.085,
+   "end": 228.426,
+   "satz": 44
+  },
+  {
+   "word": "part",
+   "start": 228.506,
+   "end": 228.666,
+   "satz": 44
+  },
+  {
+   "word": "was",
+   "start": 228.726,
+   "end": 228.826,
+   "satz": 44
+  },
+  {
+   "word": "still",
+   "start": 228.866,
+   "end": 229.066,
+   "satz": 44
+  },
+  {
+   "word": "ahead:",
+   "start": 229.126,
+   "end": 229.347,
+   "satz": 44
+  },
+  {
+   "word": "lifting",
+   "start": 229.807,
+   "end": 230.107,
+   "satz": 44
+  },
+  {
+   "word": "them",
+   "start": 230.147,
+   "end": 230.248,
+   "satz": 44
+  },
+  {
+   "word": "up.",
+   "start": 230.368,
+   "end": 230.428,
+   "satz": 44
+  },
+  {
+   "word": "Here,",
+   "start": 233.431,
+   "end": 233.651,
+   "satz": 45
+  },
+  {
+   "word": "the",
+   "start": 233.751,
+   "end": 233.851,
+   "satz": 45
+  },
+  {
+   "word": "honest",
+   "start": 233.931,
+   "end": 234.232,
+   "satz": 45
+  },
+  {
+   "word": "answer",
+   "start": 234.352,
+   "end": 234.592,
+   "satz": 45
+  },
+  {
+   "word": "is",
+   "start": 234.712,
+   "end": 234.752,
+   "satz": 45
+  },
+  {
+   "word": "that",
+   "start": 234.812,
+   "end": 234.932,
+   "satz": 45
+  },
+  {
+   "word": "nobody",
+   "start": 235.052,
+   "end": 235.373,
+   "satz": 45
+  },
+  {
+   "word": "knows",
+   "start": 235.413,
+   "end": 235.653,
+   "satz": 45
+  },
+  {
+   "word": "every",
+   "start": 235.833,
+   "end": 236.013,
+   "satz": 45
+  },
+  {
+   "word": "detail.",
+   "start": 236.073,
+   "end": 236.454,
+   "satz": 45
+  },
+  {
+   "word": "Egyptologists",
+   "start": 238.195,
+   "end": 238.956,
+   "satz": 46
+  },
+  {
+   "word": "agree",
+   "start": 239.096,
+   "end": 239.337,
+   "satz": 46
+  },
+  {
+   "word": "that",
+   "start": 239.437,
+   "end": 239.537,
+   "satz": 46
+  },
+  {
+   "word": "the",
+   "start": 239.557,
+   "end": 239.637,
+   "satz": 46
+  },
+  {
+   "word": "builders",
+   "start": 239.677,
+   "end": 239.997,
+   "satz": 46
+  },
+  {
+   "word": "used",
+   "start": 240.097,
+   "end": 240.237,
+   "satz": 46
+  },
+  {
+   "word": "ramps",
+   "start": 240.318,
+   "end": 240.618,
+   "satz": 46
+  },
+  {
+   "word": "made",
+   "start": 240.718,
+   "end": 240.878,
+   "satz": 46
+  },
+  {
+   "word": "of",
+   "start": 240.918,
+   "end": 240.958,
+   "satz": 46
+  },
+  {
+   "word": "mud",
+   "start": 241.078,
+   "end": 241.238,
+   "satz": 46
+  },
+  {
+   "word": "brick,",
+   "start": 241.299,
+   "end": 241.479,
+   "satz": 46
+  },
+  {
+   "word": "rubble",
+   "start": 241.759,
+   "end": 242.019,
+   "satz": 46
+  },
+  {
+   "word": "and",
+   "start": 242.159,
+   "end": 242.239,
+   "satz": 46
+  },
+  {
+   "word": "earth.",
+   "start": 242.32,
+   "end": 242.52,
+   "satz": 46
+  },
+  {
+   "word": "But",
+   "start": 243.661,
+   "end": 243.781,
+   "satz": 47
+  },
+  {
+   "word": "what",
+   "start": 243.841,
+   "end": 243.961,
+   "satz": 47
+  },
+  {
+   "word": "shape",
+   "start": 244.041,
+   "end": 244.261,
+   "satz": 47
+  },
+  {
+   "word": "were",
+   "start": 244.301,
+   "end": 244.402,
+   "satz": 47
+  },
+  {
+   "word": "they?",
+   "start": 244.442,
+   "end": 244.562,
+   "satz": 47
+  },
+  {
+   "word": "One",
+   "start": 245.743,
+   "end": 245.843,
+   "satz": 48
+  },
+  {
+   "word": "long",
+   "start": 245.963,
+   "end": 246.223,
+   "satz": 48
+  },
+  {
+   "word": "straight",
+   "start": 246.323,
+   "end": 246.604,
+   "satz": 48
+  },
+  {
+   "word": "ramp?",
+   "start": 246.664,
+   "end": 246.884,
+   "satz": 48
+  },
+  {
+   "word": "A",
+   "start": 247.885,
+   "end": 247.905,
+   "satz": 49
+  },
+  {
+   "word": "ramp",
+   "start": 247.985,
+   "end": 248.165,
+   "satz": 49
+  },
+  {
+   "word": "that",
+   "start": 248.225,
+   "end": 248.345,
+   "satz": 49
+  },
+  {
+   "word": "wrapped",
+   "start": 248.466,
+   "end": 248.726,
+   "satz": 49
+  },
+  {
+   "word": "around",
+   "start": 248.786,
+   "end": 249.026,
+   "satz": 49
+  },
+  {
+   "word": "the",
+   "start": 249.086,
+   "end": 249.146,
+   "satz": 49
+  },
+  {
+   "word": "pyramid?",
+   "start": 249.186,
+   "end": 249.527,
+   "satz": 49
+  },
+  {
+   "word": "Or",
+   "start": 250.548,
+   "end": 250.608,
+   "satz": 50
+  },
+  {
+   "word": "a",
+   "start": 250.668,
+   "end": 250.688,
+   "satz": 50
+  },
+  {
+   "word": "ramp",
+   "start": 250.768,
+   "end": 250.968,
+   "satz": 50
+  },
+  {
+   "word": "hidden",
+   "start": 251.088,
+   "end": 251.328,
+   "satz": 50
+  },
+  {
+   "word": "inside",
+   "start": 251.388,
+   "end": 251.729,
+   "satz": 50
+  },
+  {
+   "word": "it?",
+   "start": 251.769,
+   "end": 251.829,
+   "satz": 50
+  },
+  {
+   "word": "Each",
+   "start": 253.731,
+   "end": 253.871,
+   "satz": 51
+  },
+  {
+   "word": "theory",
+   "start": 253.971,
+   "end": 254.231,
+   "satz": 51
+  },
+  {
+   "word": "has",
+   "start": 254.291,
+   "end": 254.411,
+   "satz": 51
+  },
+  {
+   "word": "supporters,",
+   "start": 254.492,
+   "end": 254.952,
+   "satz": 51
+  },
+  {
+   "word": "and",
+   "start": 255.192,
+   "end": 255.272,
+   "satz": 51
+  },
+  {
+   "word": "each",
+   "start": 255.352,
+   "end": 255.493,
+   "satz": 51
+  },
+  {
+   "word": "has",
+   "start": 255.553,
+   "end": 255.673,
+   "satz": 51
+  },
+  {
+   "word": "problems.",
+   "start": 255.753,
+   "end": 256.133,
+   "satz": 51
+  },
+  {
+   "word": "In",
+   "start": 257.835,
+   "end": 257.875,
+   "satz": 52
+  },
+  {
+   "word": "2018,",
+   "start": 257.935,
+   "end": 258.576,
+   "satz": 52
+  },
+  {
+   "word": "a",
+   "start": 258.916,
+   "end": 258.936,
+   "satz": 52
+  },
+  {
+   "word": "clue",
+   "start": 258.976,
+   "end": 259.176,
+   "satz": 52
+  },
+  {
+   "word": "appeared",
+   "start": 259.236,
+   "end": 259.537,
+   "satz": 52
+  },
+  {
+   "word": "in",
+   "start": 259.617,
+   "end": 259.657,
+   "satz": 52
+  },
+  {
+   "word": "an",
+   "start": 259.737,
+   "end": 259.777,
+   "satz": 52
+  },
+  {
+   "word": "old",
+   "start": 259.957,
+   "end": 260.077,
+   "satz": 52
+  },
+  {
+   "word": "alabaster",
+   "start": 260.197,
+   "end": 260.678,
+   "satz": 52
+  },
+  {
+   "word": "quarry",
+   "start": 260.738,
+   "end": 260.978,
+   "satz": 52
+  },
+  {
+   "word": "called",
+   "start": 261.058,
+   "end": 261.258,
+   "satz": 52
+  },
+  {
+   "word": "Hatnub.",
+   "start": 261.298,
+   "end": 261.699,
+   "satz": 52
+  },
+  {
+   "word": "Archaeologists",
+   "start": 263.46,
+   "end": 264.101,
+   "satz": 53
+  },
+  {
+   "word": "found",
+   "start": 264.181,
+   "end": 264.361,
+   "satz": 53
+  },
+  {
+   "word": "a",
+   "start": 264.421,
+   "end": 264.441,
+   "satz": 53
+  },
+  {
+   "word": "steep",
+   "start": 264.521,
+   "end": 264.742,
+   "satz": 53
+  },
+  {
+   "word": "ramp",
+   "start": 264.842,
+   "end": 265.022,
+   "satz": 53
+  },
+  {
+   "word": "with",
+   "start": 265.102,
+   "end": 265.222,
+   "satz": 53
+  },
+  {
+   "word": "stairs",
+   "start": 265.282,
+   "end": 265.623,
+   "satz": 53
+  },
+  {
+   "word": "on",
+   "start": 265.703,
+   "end": 265.743,
+   "satz": 53
+  },
+  {
+   "word": "both",
+   "start": 265.803,
+   "end": 265.983,
+   "satz": 53
+  },
+  {
+   "word": "sides",
+   "start": 266.043,
+   "end": 266.363,
+   "satz": 53
+  },
+  {
+   "word": "and",
+   "start": 266.523,
+   "end": 266.604,
+   "satz": 53
+  },
+  {
+   "word": "rows",
+   "start": 266.664,
+   "end": 266.864,
+   "satz": 53
+  },
+  {
+   "word": "of",
+   "start": 266.924,
+   "end": 266.964,
+   "satz": 53
+  },
+  {
+   "word": "post",
+   "start": 267.044,
+   "end": 267.224,
+   "satz": 53
+  },
+  {
+   "word": "holes.",
+   "start": 267.284,
+   "end": 267.484,
+   "satz": 53
+  },
+  {
+   "word": "Ropes",
+   "start": 268.786,
+   "end": 269.026,
+   "satz": 54
+  },
+  {
+   "word": "wrapped",
+   "start": 269.086,
+   "end": 269.326,
+   "satz": 54
+  },
+  {
+   "word": "around",
+   "start": 269.366,
+   "end": 269.566,
+   "satz": 54
+  },
+  {
+   "word": "the",
+   "start": 269.586,
+   "end": 269.647,
+   "satz": 54
+  },
+  {
+   "word": "posts",
+   "start": 269.707,
+   "end": 269.967,
+   "satz": 54
+  },
+  {
+   "word": "may",
+   "start": 270.087,
+   "end": 270.207,
+   "satz": 54
+  },
+  {
+   "word": "have",
+   "start": 270.267,
+   "end": 270.367,
+   "satz": 54
+  },
+  {
+   "word": "helped",
+   "start": 270.407,
+   "end": 270.587,
+   "satz": 54
+  },
+  {
+   "word": "workers",
+   "start": 270.648,
+   "end": 270.968,
+   "satz": 54
+  },
+  {
+   "word": "haul",
+   "start": 271.008,
+   "end": 271.188,
+   "satz": 54
+  },
+  {
+   "word": "heavy",
+   "start": 271.288,
+   "end": 271.488,
+   "satz": 54
+  },
+  {
+   "word": "blocks",
+   "start": 271.548,
+   "end": 271.789,
+   "satz": 54
+  },
+  {
+   "word": "up",
+   "start": 271.869,
+   "end": 271.929,
+   "satz": 54
+  },
+  {
+   "word": "the",
+   "start": 271.969,
+   "end": 272.029,
+   "satz": 54
+  },
+  {
+   "word": "slope.",
+   "start": 272.069,
+   "end": 272.309,
+   "satz": 54
+  },
+  {
+   "word": "Inscriptions",
+   "start": 274.031,
+   "end": 274.491,
+   "satz": 55
+  },
+  {
+   "word": "there",
+   "start": 274.531,
+   "end": 274.712,
+   "satz": 55
+  },
+  {
+   "word": "carry",
+   "start": 274.792,
+   "end": 274.992,
+   "satz": 55
+  },
+  {
+   "word": "Khufu's",
+   "start": 275.052,
+   "end": 275.392,
+   "satz": 55
+  },
+  {
+   "word": "name,",
+   "start": 275.432,
+   "end": 275.612,
+   "satz": 55
+  },
+  {
+   "word": "so",
+   "start": 275.953,
+   "end": 276.013,
+   "satz": 55
+  },
+  {
+   "word": "the",
+   "start": 276.093,
+   "end": 276.173,
+   "satz": 55
+  },
+  {
+   "word": "system",
+   "start": 276.213,
+   "end": 276.473,
+   "satz": 55
+  },
+  {
+   "word": "is",
+   "start": 276.533,
+   "end": 276.593,
+   "satz": 55
+  },
+  {
+   "word": "at",
+   "start": 276.653,
+   "end": 276.694,
+   "satz": 55
+  },
+  {
+   "word": "least",
+   "start": 276.734,
+   "end": 276.914,
+   "satz": 55
+  },
+  {
+   "word": "as",
+   "start": 276.994,
+   "end": 277.054,
+   "satz": 55
+  },
+  {
+   "word": "old",
+   "start": 277.114,
+   "end": 277.214,
+   "satz": 55
+  },
+  {
+   "word": "as",
+   "start": 277.274,
+   "end": 277.314,
+   "satz": 55
+  },
+  {
+   "word": "his",
+   "start": 277.374,
+   "end": 277.474,
+   "satz": 55
+  },
+  {
+   "word": "reign.",
+   "start": 277.514,
+   "end": 277.694,
+   "satz": 55
+  },
+  {
+   "word": "Was",
+   "start": 278.876,
+   "end": 278.996,
+   "satz": 56
+  },
+  {
+   "word": "the",
+   "start": 279.056,
+   "end": 279.136,
+   "satz": 56
+  },
+  {
+   "word": "same",
+   "start": 279.176,
+   "end": 279.356,
+   "satz": 56
+  },
+  {
+   "word": "trick",
+   "start": 279.436,
+   "end": 279.616,
+   "satz": 56
+  },
+  {
+   "word": "used",
+   "start": 279.757,
+   "end": 279.877,
+   "satz": 56
+  },
+  {
+   "word": "at",
+   "start": 279.937,
+   "end": 279.977,
+   "satz": 56
+  },
+  {
+   "word": "Giza?",
+   "start": 279.997,
+   "end": 280.257,
+   "satz": 56
+  },
+  {
+   "word": "We",
+   "start": 281.398,
+   "end": 281.478,
+   "satz": 57
+  },
+  {
+   "word": "do",
+   "start": 281.538,
+   "end": 281.578,
+   "satz": 57
+  },
+  {
+   "word": "not",
+   "start": 281.658,
+   "end": 281.759,
+   "satz": 57
+  },
+  {
+   "word": "know",
+   "start": 281.799,
+   "end": 281.899,
+   "satz": 57
+  },
+  {
+   "word": "yet.",
+   "start": 281.959,
+   "end": 282.099,
+   "satz": 57
+  },
+  {
+   "word": "But",
+   "start": 283.1,
+   "end": 283.18,
+   "satz": 58
+  },
+  {
+   "word": "it",
+   "start": 283.24,
+   "end": 283.28,
+   "satz": 58
+  },
+  {
+   "word": "shows",
+   "start": 283.36,
+   "end": 283.56,
+   "satz": 58
+  },
+  {
+   "word": "that",
+   "start": 283.62,
+   "end": 283.72,
+   "satz": 58
+  },
+  {
+   "word": "Khufu's",
+   "start": 283.801,
+   "end": 284.161,
+   "satz": 58
+  },
+  {
+   "word": "engineers",
+   "start": 284.221,
+   "end": 284.641,
+   "satz": 58
+  },
+  {
+   "word": "had",
+   "start": 284.721,
+   "end": 284.822,
+   "satz": 58
+  },
+  {
+   "word": "more",
+   "start": 284.922,
+   "end": 285.082,
+   "satz": 58
+  },
+  {
+   "word": "tools",
+   "start": 285.142,
+   "end": 285.442,
+   "satz": 58
+  },
+  {
+   "word": "than",
+   "start": 285.482,
+   "end": 285.602,
+   "satz": 58
+  },
+  {
+   "word": "just",
+   "start": 285.662,
+   "end": 285.823,
+   "satz": 58
+  },
+  {
+   "word": "muscle.",
+   "start": 285.883,
+   "end": 286.143,
+   "satz": 58
+  },
+  {
+   "word": "And",
+   "start": 287.344,
+   "end": 287.424,
+   "satz": 59
+  },
+  {
+   "word": "whatever",
+   "start": 287.464,
+   "end": 287.744,
+   "satz": 59
+  },
+  {
+   "word": "the",
+   "start": 287.784,
+   "end": 287.845,
+   "satz": 59
+  },
+  {
+   "word": "method,",
+   "start": 287.885,
+   "end": 288.125,
+   "satz": 59
+  },
+  {
+   "word": "it",
+   "start": 288.245,
+   "end": 288.285,
+   "satz": 59
+  },
+  {
+   "word": "needed",
+   "start": 288.325,
+   "end": 288.545,
+   "satz": 59
+  },
+  {
+   "word": "one",
+   "start": 288.685,
+   "end": 288.785,
+   "satz": 59
+  },
+  {
+   "word": "thing",
+   "start": 288.846,
+   "end": 289.006,
+   "satz": 59
+  },
+  {
+   "word": "more",
+   "start": 289.106,
+   "end": 289.246,
+   "satz": 59
+  },
+  {
+   "word": "than",
+   "start": 289.286,
+   "end": 289.386,
+   "satz": 59
+  },
+  {
+   "word": "any",
+   "start": 289.446,
+   "end": 289.566,
+   "satz": 59
+  },
+  {
+   "word": "other:",
+   "start": 289.646,
+   "end": 289.786,
+   "satz": 59
+  },
+  {
+   "word": "people.",
+   "start": 290.347,
+   "end": 290.607,
+   "satz": 59
+  },
+  {
+   "word": "So",
+   "start": 292.449,
+   "end": 292.549,
+   "satz": 60
+  },
+  {
+   "word": "who",
+   "start": 292.609,
+   "end": 292.709,
+   "satz": 60
+  },
+  {
+   "word": "were",
+   "start": 292.769,
+   "end": 292.91,
+   "satz": 60
+  },
+  {
+   "word": "they?",
+   "start": 292.95,
+   "end": 293.07,
+   "satz": 60
+  },
+  {
+   "word": "For",
+   "start": 295.392,
+   "end": 295.492,
+   "satz": 61
+  },
+  {
+   "word": "centuries,",
+   "start": 295.572,
+   "end": 295.993,
+   "satz": 61
+  },
+  {
+   "word": "the",
+   "start": 296.033,
+   "end": 296.133,
+   "satz": 61
+  },
+  {
+   "word": "answer",
+   "start": 296.213,
+   "end": 296.433,
+   "satz": 61
+  },
+  {
+   "word": "seemed",
+   "start": 296.493,
+   "end": 296.673,
+   "satz": 61
+  },
+  {
+   "word": "obvious.",
+   "start": 296.793,
+   "end": 297.114,
+   "satz": 61
+  },
+  {
+   "word": "The",
+   "start": 297.975,
+   "end": 298.055,
+   "satz": 62
+  },
+  {
+   "word": "Greek",
+   "start": 298.155,
+   "end": 298.395,
+   "satz": 62
+  },
+  {
+   "word": "writer",
+   "start": 298.535,
+   "end": 298.875,
+   "satz": 62
+  },
+  {
+   "word": "Herodotus,",
+   "start": 299.036,
+   "end": 299.776,
+   "satz": 62
+  },
+  {
+   "word": "who",
+   "start": 300.277,
+   "end": 300.377,
+   "satz": 62
+  },
+  {
+   "word": "visited",
+   "start": 300.497,
+   "end": 300.877,
+   "satz": 62
+  },
+  {
+   "word": "Egypt",
+   "start": 301.098,
+   "end": 301.398,
+   "satz": 62
+  },
+  {
+   "word": "about",
+   "start": 301.498,
+   "end": 301.758,
+   "satz": 62
+  },
+  {
+   "word": "two",
+   "start": 301.898,
+   "end": 302.079,
+   "satz": 62
+  },
+  {
+   "word": "thousand",
+   "start": 302.299,
+   "end": 302.799,
+   "satz": 62
+  },
+  {
+   "word": "years",
+   "start": 302.899,
+   "end": 303.14,
+   "satz": 62
+  },
+  {
+   "word": "later,",
+   "start": 303.22,
+   "end": 303.52,
+   "satz": 62
+  },
+  {
+   "word": "wrote",
+   "start": 304.241,
+   "end": 304.481,
+   "satz": 62
+  },
+  {
+   "word": "that",
+   "start": 304.581,
+   "end": 304.741,
+   "satz": 62
+  },
+  {
+   "word": "a",
+   "start": 304.801,
+   "end": 304.821,
+   "satz": 62
+  },
+  {
+   "word": "hundred",
+   "start": 304.941,
+   "end": 305.322,
+   "satz": 62
+  },
+  {
+   "word": "thousand",
+   "start": 305.482,
+   "end": 305.962,
+   "satz": 62
+  },
+  {
+   "word": "men",
+   "start": 306.123,
+   "end": 306.343,
+   "satz": 62
+  },
+  {
+   "word": "worked",
+   "start": 306.683,
+   "end": 307.003,
+   "satz": 62
+  },
+  {
+   "word": "on",
+   "start": 307.124,
+   "end": 307.164,
+   "satz": 62
+  },
+  {
+   "word": "the",
+   "start": 307.244,
+   "end": 307.304,
+   "satz": 62
+  },
+  {
+   "word": "pyramid.",
+   "start": 307.364,
+   "end": 307.824,
+   "satz": 62
+  },
+  {
+   "word": "Films",
+   "start": 308.825,
+   "end": 309.126,
+   "satz": 63
+  },
+  {
+   "word": "and",
+   "start": 309.166,
+   "end": 309.246,
+   "satz": 63
+  },
+  {
+   "word": "cartoons",
+   "start": 309.306,
+   "end": 309.786,
+   "satz": 63
+  },
+  {
+   "word": "turned",
+   "start": 309.846,
+   "end": 310.066,
+   "satz": 63
+  },
+  {
+   "word": "them",
+   "start": 310.107,
+   "end": 310.187,
+   "satz": 63
+  },
+  {
+   "word": "into",
+   "start": 310.247,
+   "end": 310.407,
+   "satz": 63
+  },
+  {
+   "word": "slaves",
+   "start": 310.487,
+   "end": 310.807,
+   "satz": 63
+  },
+  {
+   "word": "under",
+   "start": 310.867,
+   "end": 311.007,
+   "satz": 63
+  },
+  {
+   "word": "the",
+   "start": 311.027,
+   "end": 311.088,
+   "satz": 63
+  },
+  {
+   "word": "whip.",
+   "start": 311.128,
+   "end": 311.288,
+   "satz": 63
+  },
+  {
+   "word": "But",
+   "start": 312.509,
+   "end": 312.609,
+   "satz": 64
+  },
+  {
+   "word": "the",
+   "start": 312.649,
+   "end": 312.729,
+   "satz": 64
+  },
+  {
+   "word": "builders",
+   "start": 312.769,
+   "end": 313.089,
+   "satz": 64
+  },
+  {
+   "word": "left",
+   "start": 313.15,
+   "end": 313.29,
+   "satz": 64
+  },
+  {
+   "word": "their",
+   "start": 313.33,
+   "end": 313.45,
+   "satz": 64
+  },
+  {
+   "word": "own",
+   "start": 313.53,
+   "end": 313.63,
+   "satz": 64
+  },
+  {
+   "word": "story",
+   "start": 313.69,
+   "end": 313.93,
+   "satz": 64
+  },
+  {
+   "word": "behind.",
+   "start": 313.99,
+   "end": 314.291,
+   "satz": 64
+  },
+  {
+   "word": "Near",
+   "start": 315.632,
+   "end": 315.772,
+   "satz": 65
+  },
+  {
+   "word": "the",
+   "start": 315.832,
+   "end": 315.892,
+   "satz": 65
+  },
+  {
+   "word": "pyramids,",
+   "start": 315.932,
+   "end": 316.353,
+   "satz": 65
+  },
+  {
+   "word": "the",
+   "start": 316.453,
+   "end": 316.533,
+   "satz": 65
+  },
+  {
+   "word": "archaeologists",
+   "start": 316.613,
+   "end": 317.234,
+   "satz": 65
+  },
+  {
+   "word": "Mark",
+   "start": 317.314,
+   "end": 317.494,
+   "satz": 65
+  },
+  {
+   "word": "Lehner",
+   "start": 317.574,
+   "end": 317.814,
+   "satz": 65
+  },
+  {
+   "word": "and",
+   "start": 317.914,
+   "end": 317.994,
+   "satz": 65
+  },
+  {
+   "word": "Zahi",
+   "start": 318.034,
+   "end": 318.295,
+   "satz": 65
+  },
+  {
+   "word": "Hawass",
+   "start": 318.355,
+   "end": 318.715,
+   "satz": 65
+  },
+  {
+   "word": "uncovered",
+   "start": 318.895,
+   "end": 319.276,
+   "satz": 65
+  },
+  {
+   "word": "a",
+   "start": 319.336,
+   "end": 319.356,
+   "satz": 65
+  },
+  {
+   "word": "whole",
+   "start": 319.456,
+   "end": 319.656,
+   "satz": 65
+  },
+  {
+   "word": "town",
+   "start": 319.716,
+   "end": 319.956,
+   "satz": 65
+  },
+  {
+   "word": "for",
+   "start": 320.036,
+   "end": 320.096,
+   "satz": 65
+  },
+  {
+   "word": "the",
+   "start": 320.136,
+   "end": 320.197,
+   "satz": 65
+  },
+  {
+   "word": "workers.",
+   "start": 320.257,
+   "end": 320.557,
+   "satz": 65
+  },
+  {
+   "word": "There",
+   "start": 321.738,
+   "end": 321.858,
+   "satz": 66
+  },
+  {
+   "word": "were",
+   "start": 321.898,
+   "end": 321.978,
+   "satz": 66
+  },
+  {
+   "word": "bakeries,",
+   "start": 322.018,
+   "end": 322.419,
+   "satz": 66
+  },
+  {
+   "word": "storerooms",
+   "start": 322.639,
+   "end": 323.099,
+   "satz": 66
+  },
+  {
+   "word": "and",
+   "start": 323.159,
+   "end": 323.24,
+   "satz": 66
+  },
+  {
+   "word": "houses.",
+   "start": 323.28,
+   "end": 323.6,
+   "satz": 66
+  },
+  {
+   "word": "The",
+   "start": 324.781,
+   "end": 324.861,
+   "satz": 67
+  },
+  {
+   "word": "workers",
+   "start": 324.941,
+   "end": 325.201,
+   "satz": 67
+  },
+  {
+   "word": "were",
+   "start": 325.241,
+   "end": 325.342,
+   "satz": 67
+  },
+  {
+   "word": "given",
+   "start": 325.362,
+   "end": 325.542,
+   "satz": 67
+  },
+  {
+   "word": "bread",
+   "start": 325.602,
+   "end": 325.802,
+   "satz": 67
+  },
+  {
+   "word": "and",
+   "start": 325.842,
+   "end": 325.922,
+   "satz": 67
+  },
+  {
+   "word": "beer,",
+   "start": 325.942,
+   "end": 326.142,
+   "satz": 67
+  },
+  {
+   "word": "and",
+   "start": 326.343,
+   "end": 326.423,
+   "satz": 67
+  },
+  {
+   "word": "they",
+   "start": 326.443,
+   "end": 326.543,
+   "satz": 67
+  },
+  {
+   "word": "even",
+   "start": 326.623,
+   "end": 326.783,
+   "satz": 67
+  },
+  {
+   "word": "ate",
+   "start": 326.843,
+   "end": 326.963,
+   "satz": 67
+  },
+  {
+   "word": "meat.",
+   "start": 327.003,
+   "end": 327.183,
+   "satz": 67
+  },
+  {
+   "word": "And",
+   "start": 328.305,
+   "end": 328.385,
+   "satz": 68
+  },
+  {
+   "word": "when",
+   "start": 328.425,
+   "end": 328.525,
+   "satz": 68
+  },
+  {
+   "word": "they",
+   "start": 328.565,
+   "end": 328.665,
+   "satz": 68
+  },
+  {
+   "word": "died,",
+   "start": 328.705,
+   "end": 328.965,
+   "satz": 68
+  },
+  {
+   "word": "many",
+   "start": 329.105,
+   "end": 329.285,
+   "satz": 68
+  },
+  {
+   "word": "were",
+   "start": 329.346,
+   "end": 329.446,
+   "satz": 68
+  },
+  {
+   "word": "buried",
+   "start": 329.486,
+   "end": 329.726,
+   "satz": 68
+  },
+  {
+   "word": "in",
+   "start": 329.766,
+   "end": 329.806,
+   "satz": 68
+  },
+  {
+   "word": "their",
+   "start": 329.846,
+   "end": 329.966,
+   "satz": 68
+  },
+  {
+   "word": "own",
+   "start": 330.046,
+   "end": 330.126,
+   "satz": 68
+  },
+  {
+   "word": "tombs,",
+   "start": 330.186,
+   "end": 330.447,
+   "satz": 68
+  },
+  {
+   "word": "close",
+   "start": 330.687,
+   "end": 330.907,
+   "satz": 68
+  },
+  {
+   "word": "to",
+   "start": 330.967,
+   "end": 331.007,
+   "satz": 68
+  },
+  {
+   "word": "the",
+   "start": 331.047,
+   "end": 331.127,
+   "satz": 68
+  },
+  {
+   "word": "king's",
+   "start": 331.147,
+   "end": 331.368,
+   "satz": 68
+  },
+  {
+   "word": "pyramid.",
+   "start": 331.408,
+   "end": 331.708,
+   "satz": 68
+  },
+  {
+   "word": "Slaves",
+   "start": 333.009,
+   "end": 333.329,
+   "satz": 69
+  },
+  {
+   "word": "would",
+   "start": 333.37,
+   "end": 333.49,
+   "satz": 69
+  },
+  {
+   "word": "not",
+   "start": 333.55,
+   "end": 333.61,
+   "satz": 69
+  },
+  {
+   "word": "have",
+   "start": 333.65,
+   "end": 333.73,
+   "satz": 69
+  },
+  {
+   "word": "been",
+   "start": 333.75,
+   "end": 333.87,
+   "satz": 69
+  },
+  {
+   "word": "given",
+   "start": 333.89,
+   "end": 334.09,
+   "satz": 69
+  },
+  {
+   "word": "that",
+   "start": 334.13,
+   "end": 334.25,
+   "satz": 69
+  },
+  {
+   "word": "honour.",
+   "start": 334.29,
+   "end": 334.511,
+   "satz": 69
+  },
+  {
+   "word": "Today,",
+   "start": 335.752,
+   "end": 335.992,
+   "satz": 70
+  },
+  {
+   "word": "experts",
+   "start": 336.192,
+   "end": 336.493,
+   "satz": 70
+  },
+  {
+   "word": "estimate",
+   "start": 336.573,
+   "end": 336.873,
+   "satz": 70
+  },
+  {
+   "word": "that",
+   "start": 336.913,
+   "end": 336.993,
+   "satz": 70
+  },
+  {
+   "word": "about",
+   "start": 337.033,
+   "end": 337.213,
+   "satz": 70
+  },
+  {
+   "word": "twenty",
+   "start": 337.293,
+   "end": 337.574,
+   "satz": 70
+  },
+  {
+   "word": "to",
+   "start": 337.654,
+   "end": 337.714,
+   "satz": 70
+  },
+  {
+   "word": "thirty",
+   "start": 337.794,
+   "end": 338.014,
+   "satz": 70
+  },
+  {
+   "word": "thousand",
+   "start": 338.074,
+   "end": 338.374,
+   "satz": 70
+  },
+  {
+   "word": "people",
+   "start": 338.435,
+   "end": 338.675,
+   "satz": 70
+  },
+  {
+   "word": "worked",
+   "start": 338.735,
+   "end": 338.935,
+   "satz": 70
+  },
+  {
+   "word": "on",
+   "start": 338.975,
+   "end": 339.015,
+   "satz": 70
+  },
+  {
+   "word": "the",
+   "start": 339.055,
+   "end": 339.135,
+   "satz": 70
+  },
+  {
+   "word": "pyramid",
+   "start": 339.175,
+   "end": 339.456,
+   "satz": 70
+  },
+  {
+   "word": "at",
+   "start": 339.536,
+   "end": 339.576,
+   "satz": 70
+  },
+  {
+   "word": "any",
+   "start": 339.656,
+   "end": 339.736,
+   "satz": 70
+  },
+  {
+   "word": "one",
+   "start": 339.836,
+   "end": 339.916,
+   "satz": 70
+  },
+  {
+   "word": "time.",
+   "start": 339.936,
+   "end": 340.176,
+   "satz": 70
+  },
+  {
+   "word": "Many",
+   "start": 341.377,
+   "end": 341.558,
+   "satz": 71
+  },
+  {
+   "word": "were",
+   "start": 341.598,
+   "end": 341.738,
+   "satz": 71
+  },
+  {
+   "word": "skilled",
+   "start": 341.778,
+   "end": 342.058,
+   "satz": 71
+  },
+  {
+   "word": "builders",
+   "start": 342.098,
+   "end": 342.378,
+   "satz": 71
+  },
+  {
+   "word": "who",
+   "start": 342.418,
+   "end": 342.499,
+   "satz": 71
+  },
+  {
+   "word": "worked",
+   "start": 342.559,
+   "end": 342.739,
+   "satz": 71
+  },
+  {
+   "word": "all",
+   "start": 342.759,
+   "end": 342.859,
+   "satz": 71
+  },
+  {
+   "word": "year.",
+   "start": 342.939,
+   "end": 343.099,
+   "satz": 71
+  },
+  {
+   "word": "Others",
+   "start": 344.16,
+   "end": 344.36,
+   "satz": 72
+  },
+  {
+   "word": "were",
+   "start": 344.38,
+   "end": 344.521,
+   "satz": 72
+  },
+  {
+   "word": "farmers",
+   "start": 344.561,
+   "end": 344.901,
+   "satz": 72
+  },
+  {
+   "word": "who",
+   "start": 344.941,
+   "end": 345.021,
+   "satz": 72
+  },
+  {
+   "word": "came",
+   "start": 345.061,
+   "end": 345.221,
+   "satz": 72
+  },
+  {
+   "word": "in",
+   "start": 345.261,
+   "end": 345.301,
+   "satz": 72
+  },
+  {
+   "word": "shifts,",
+   "start": 345.361,
+   "end": 345.642,
+   "satz": 72
+  },
+  {
+   "word": "perhaps",
+   "start": 345.862,
+   "end": 346.122,
+   "satz": 72
+  },
+  {
+   "word": "as",
+   "start": 346.142,
+   "end": 346.182,
+   "satz": 72
+  },
+  {
+   "word": "a",
+   "start": 346.202,
+   "end": 346.222,
+   "satz": 72
+  },
+  {
+   "word": "kind",
+   "start": 346.262,
+   "end": 346.422,
+   "satz": 72
+  },
+  {
+   "word": "of",
+   "start": 346.482,
+   "end": 346.523,
+   "satz": 72
+  },
+  {
+   "word": "duty",
+   "start": 346.583,
+   "end": 346.783,
+   "satz": 72
+  },
+  {
+   "word": "to",
+   "start": 346.843,
+   "end": 346.903,
+   "satz": 72
+  },
+  {
+   "word": "the",
+   "start": 346.943,
+   "end": 347.023,
+   "satz": 72
+  },
+  {
+   "word": "king.",
+   "start": 347.043,
+   "end": 347.243,
+   "satz": 72
+  },
+  {
+   "word": "And",
+   "start": 348.424,
+   "end": 348.484,
+   "satz": 73
+  },
+  {
+   "word": "they",
+   "start": 348.525,
+   "end": 348.625,
+   "satz": 73
+  },
+  {
+   "word": "were",
+   "start": 348.645,
+   "end": 348.765,
+   "satz": 73
+  },
+  {
+   "word": "proud",
+   "start": 348.825,
+   "end": 349.045,
+   "satz": 73
+  },
+  {
+   "word": "of",
+   "start": 349.085,
+   "end": 349.125,
+   "satz": 73
+  },
+  {
+   "word": "their",
+   "start": 349.165,
+   "end": 349.285,
+   "satz": 73
+  },
+  {
+   "word": "work.",
+   "start": 349.325,
+   "end": 349.465,
+   "satz": 73
+  },
+  {
+   "word": "Inside",
+   "start": 350.687,
+   "end": 351.007,
+   "satz": 74
+  },
+  {
+   "word": "the",
+   "start": 351.047,
+   "end": 351.107,
+   "satz": 74
+  },
+  {
+   "word": "pyramid,",
+   "start": 351.147,
+   "end": 351.447,
+   "satz": 74
+  },
+  {
+   "word": "in",
+   "start": 351.628,
+   "end": 351.668,
+   "satz": 74
+  },
+  {
+   "word": "rooms",
+   "start": 351.748,
+   "end": 351.948,
+   "satz": 74
+  },
+  {
+   "word": "that",
+   "start": 351.968,
+   "end": 352.068,
+   "satz": 74
+  },
+  {
+   "word": "were",
+   "start": 352.108,
+   "end": 352.208,
+   "satz": 74
+  },
+  {
+   "word": "never",
+   "start": 352.268,
+   "end": 352.448,
+   "satz": 74
+  },
+  {
+   "word": "meant",
+   "start": 352.488,
+   "end": 352.629,
+   "satz": 74
+  },
+  {
+   "word": "to",
+   "start": 352.669,
+   "end": 352.729,
+   "satz": 74
+  },
+  {
+   "word": "be",
+   "start": 352.749,
+   "end": 352.829,
+   "satz": 74
+  },
+  {
+   "word": "seen,",
+   "start": 352.889,
+   "end": 353.109,
+   "satz": 74
+  },
+  {
+   "word": "crews",
+   "start": 353.509,
+   "end": 353.77,
+   "satz": 74
+  },
+  {
+   "word": "painted",
+   "start": 353.83,
+   "end": 354.11,
+   "satz": 74
+  },
+  {
+   "word": "their",
+   "start": 354.15,
+   "end": 354.29,
+   "satz": 74
+  },
+  {
+   "word": "team",
+   "start": 354.31,
+   "end": 354.49,
+   "satz": 74
+  },
+  {
+   "word": "names",
+   "start": 354.55,
+   "end": 354.751,
+   "satz": 74
+  },
+  {
+   "word": "on",
+   "start": 354.811,
+   "end": 354.851,
+   "satz": 74
+  },
+  {
+   "word": "the",
+   "start": 354.911,
+   "end": 354.971,
+   "satz": 74
+  },
+  {
+   "word": "stones.",
+   "start": 355.011,
+   "end": 355.311,
+   "satz": 74
+  },
+  {
+   "word": "One",
+   "start": 356.312,
+   "end": 356.392,
+   "satz": 75
+  },
+  {
+   "word": "of",
+   "start": 356.412,
+   "end": 356.472,
+   "satz": 75
+  },
+  {
+   "word": "them",
+   "start": 356.492,
+   "end": 356.613,
+   "satz": 75
+  },
+  {
+   "word": "reads:",
+   "start": 356.653,
+   "end": 356.873,
+   "satz": 75
+  },
+  {
+   "word": "the",
+   "start": 357.113,
+   "end": 357.193,
+   "satz": 75
+  },
+  {
+   "word": "Companions",
+   "start": 357.233,
+   "end": 357.774,
+   "satz": 75
+  },
+  {
+   "word": "of",
+   "start": 357.814,
+   "end": 357.854,
+   "satz": 75
+  },
+  {
+   "word": "Khufu.",
+   "start": 357.914,
+   "end": 358.214,
+   "satz": 75
+  },
+  {
+   "word": "So",
+   "start": 361.237,
+   "end": 361.317,
+   "satz": 76
+  },
+  {
+   "word": "how",
+   "start": 361.397,
+   "end": 361.517,
+   "satz": 76
+  },
+  {
+   "word": "did",
+   "start": 361.577,
+   "end": 361.657,
+   "satz": 76
+  },
+  {
+   "word": "they",
+   "start": 361.698,
+   "end": 361.778,
+   "satz": 76
+  },
+  {
+   "word": "build",
+   "start": 361.818,
+   "end": 361.998,
+   "satz": 76
+  },
+  {
+   "word": "the",
+   "start": 362.038,
+   "end": 362.118,
+   "satz": 76
+  },
+  {
+   "word": "Great",
+   "start": 362.138,
+   "end": 362.298,
+   "satz": 76
+  },
+  {
+   "word": "Pyramid?",
+   "start": 362.358,
+   "end": 362.678,
+   "satz": 76
+  },
+  {
+   "word": "They",
+   "start": 364.28,
+   "end": 364.38,
+   "satz": 77
+  },
+  {
+   "word": "cut",
+   "start": 364.44,
+   "end": 364.6,
+   "satz": 77
+  },
+  {
+   "word": "most",
+   "start": 364.68,
+   "end": 364.881,
+   "satz": 77
+  },
+  {
+   "word": "of",
+   "start": 364.941,
+   "end": 364.981,
+   "satz": 77
+  },
+  {
+   "word": "the",
+   "start": 365.041,
+   "end": 365.101,
+   "satz": 77
+  },
+  {
+   "word": "stone",
+   "start": 365.141,
+   "end": 365.361,
+   "satz": 77
+  },
+  {
+   "word": "right",
+   "start": 365.421,
+   "end": 365.581,
+   "satz": 77
+  },
+  {
+   "word": "on",
+   "start": 365.661,
+   "end": 365.701,
+   "satz": 77
+  },
+  {
+   "word": "site.",
+   "start": 365.802,
+   "end": 366.022,
+   "satz": 77
+  },
+  {
+   "word": "They",
+   "start": 366.923,
+   "end": 367.023,
+   "satz": 78
+  },
+  {
+   "word": "brought",
+   "start": 367.043,
+   "end": 367.223,
+   "satz": 78
+  },
+  {
+   "word": "the",
+   "start": 367.243,
+   "end": 367.323,
+   "satz": 78
+  },
+  {
+   "word": "finest",
+   "start": 367.383,
+   "end": 367.703,
+   "satz": 78
+  },
+  {
+   "word": "stone",
+   "start": 367.744,
+   "end": 367.944,
+   "satz": 78
+  },
+  {
+   "word": "by",
+   "start": 368.004,
+   "end": 368.084,
+   "satz": 78
+  },
+  {
+   "word": "boat,",
+   "start": 368.164,
+   "end": 368.344,
+   "satz": 78
+  },
+  {
+   "word": "along",
+   "start": 368.684,
+   "end": 368.885,
+   "satz": 78
+  },
+  {
+   "word": "a",
+   "start": 368.925,
+   "end": 368.945,
+   "satz": 78
+  },
+  {
+   "word": "branch",
+   "start": 368.985,
+   "end": 369.225,
+   "satz": 78
+  },
+  {
+   "word": "of",
+   "start": 369.265,
+   "end": 369.305,
+   "satz": 78
+  },
+  {
+   "word": "the",
+   "start": 369.345,
+   "end": 369.405,
+   "satz": 78
+  },
+  {
+   "word": "Nile",
+   "start": 369.465,
+   "end": 369.705,
+   "satz": 78
+  },
+  {
+   "word": "that",
+   "start": 369.745,
+   "end": 369.846,
+   "satz": 78
+  },
+  {
+   "word": "has",
+   "start": 369.886,
+   "end": 369.966,
+   "satz": 78
+  },
+  {
+   "word": "now",
+   "start": 370.006,
+   "end": 370.106,
+   "satz": 78
+  },
+  {
+   "word": "disappeared.",
+   "start": 370.186,
+   "end": 370.626,
+   "satz": 78
+  },
+  {
+   "word": "They",
+   "start": 371.727,
+   "end": 371.848,
+   "satz": 79
+  },
+  {
+   "word": "pulled",
+   "start": 371.888,
+   "end": 372.088,
+   "satz": 79
+  },
+  {
+   "word": "the",
+   "start": 372.128,
+   "end": 372.188,
+   "satz": 79
+  },
+  {
+   "word": "blocks",
+   "start": 372.228,
+   "end": 372.468,
+   "satz": 79
+  },
+  {
+   "word": "up",
+   "start": 372.608,
+   "end": 372.668,
+   "satz": 79
+  },
+  {
+   "word": "ramps",
+   "start": 372.748,
+   "end": 372.969,
+   "satz": 79
+  },
+  {
+   "word": "with",
+   "start": 373.049,
+   "end": 373.169,
+   "satz": 79
+  },
+  {
+   "word": "ropes,",
+   "start": 373.249,
+   "end": 373.489,
+   "satz": 79
+  },
+  {
+   "word": "sledges",
+   "start": 373.709,
+   "end": 374.03,
+   "satz": 79
+  },
+  {
+   "word": "and",
+   "start": 374.13,
+   "end": 374.21,
+   "satz": 79
+  },
+  {
+   "word": "clever",
+   "start": 374.25,
+   "end": 374.49,
+   "satz": 79
+  },
+  {
+   "word": "engineering.",
+   "start": 374.55,
+   "end": 374.971,
+   "satz": 79
+  },
+  {
+   "word": "And",
+   "start": 375.932,
+   "end": 375.992,
+   "satz": 80
+  },
+  {
+   "word": "they",
+   "start": 376.032,
+   "end": 376.132,
+   "satz": 80
+  },
+  {
+   "word": "did",
+   "start": 376.172,
+   "end": 376.272,
+   "satz": 80
+  },
+  {
+   "word": "it",
+   "start": 376.332,
+   "end": 376.372,
+   "satz": 80
+  },
+  {
+   "word": "with",
+   "start": 376.412,
+   "end": 376.532,
+   "satz": 80
+  },
+  {
+   "word": "thousands",
+   "start": 376.592,
+   "end": 376.993,
+   "satz": 80
+  },
+  {
+   "word": "of",
+   "start": 377.053,
+   "end": 377.093,
+   "satz": 80
+  },
+  {
+   "word": "organised,",
+   "start": 377.193,
+   "end": 377.613,
+   "satz": 80
+  },
+  {
+   "word": "fed",
+   "start": 377.793,
+   "end": 377.994,
+   "satz": 80
+  },
+  {
+   "word": "and",
+   "start": 378.174,
+   "end": 378.254,
+   "satz": 80
+  },
+  {
+   "word": "skilled",
+   "start": 378.314,
+   "end": 378.594,
+   "satz": 80
+  },
+  {
+   "word": "workers,",
+   "start": 378.634,
+   "end": 378.935,
+   "satz": 80
+  },
+  {
+   "word": "not",
+   "start": 379.375,
+   "end": 379.535,
+   "satz": 80
+  },
+  {
+   "word": "an",
+   "start": 379.595,
+   "end": 379.635,
+   "satz": 80
+  },
+  {
+   "word": "army",
+   "start": 379.715,
+   "end": 379.896,
+   "satz": 80
+  },
+  {
+   "word": "of",
+   "start": 379.956,
+   "end": 379.996,
+   "satz": 80
+  },
+  {
+   "word": "slaves.",
+   "start": 380.036,
+   "end": 380.336,
+   "satz": 80
+  },
+  {
+   "word": "Their",
+   "start": 381.577,
+   "end": 381.717,
+   "satz": 81
+  },
+  {
+   "word": "pyramid",
+   "start": 381.797,
+   "end": 382.138,
+   "satz": 81
+  },
+  {
+   "word": "stayed",
+   "start": 382.218,
+   "end": 382.418,
+   "satz": 81
+  },
+  {
+   "word": "the",
+   "start": 382.438,
+   "end": 382.518,
+   "satz": 81
+  },
+  {
+   "word": "tallest",
+   "start": 382.578,
+   "end": 382.898,
+   "satz": 81
+  },
+  {
+   "word": "building",
+   "start": 382.959,
+   "end": 383.219,
+   "satz": 81
+  },
+  {
+   "word": "on",
+   "start": 383.279,
+   "end": 383.319,
+   "satz": 81
+  },
+  {
+   "word": "Earth",
+   "start": 383.399,
+   "end": 383.579,
+   "satz": 81
+  },
+  {
+   "word": "for",
+   "start": 383.659,
+   "end": 383.739,
+   "satz": 81
+  },
+  {
+   "word": "about",
+   "start": 383.799,
+   "end": 383.94,
+   "satz": 81
+  },
+  {
+   "word": "three",
+   "start": 383.96,
+   "end": 384.08,
+   "satz": 81
+  },
+  {
+   "word": "thousand",
+   "start": 384.1,
+   "end": 384.34,
+   "satz": 81
+  },
+  {
+   "word": "eight",
+   "start": 384.36,
+   "end": 384.5,
+   "satz": 81
+  },
+  {
+   "word": "hundred",
+   "start": 384.54,
+   "end": 384.76,
+   "satz": 81
+  },
+  {
+   "word": "years,",
+   "start": 384.8,
+   "end": 385.041,
+   "satz": 81
+  },
+  {
+   "word": "until",
+   "start": 385.401,
+   "end": 385.601,
+   "satz": 81
+  },
+  {
+   "word": "a",
+   "start": 385.661,
+   "end": 385.681,
+   "satz": 81
+  },
+  {
+   "word": "cathedral",
+   "start": 385.721,
+   "end": 386.102,
+   "satz": 81
+  },
+  {
+   "word": "in",
+   "start": 386.182,
+   "end": 386.222,
+   "satz": 81
+  },
+  {
+   "word": "England",
+   "start": 386.322,
+   "end": 386.562,
+   "satz": 81
+  },
+  {
+   "word": "finally",
+   "start": 386.622,
+   "end": 386.922,
+   "satz": 81
+  },
+  {
+   "word": "passed",
+   "start": 386.983,
+   "end": 387.223,
+   "satz": 81
+  },
+  {
+   "word": "it.",
+   "start": 387.283,
+   "end": 387.343,
+   "satz": 81
+  },
+  {
+   "word": "We",
+   "start": 388.604,
+   "end": 388.684,
+   "satz": 82
+  },
+  {
+   "word": "still",
+   "start": 388.744,
+   "end": 388.944,
+   "satz": 82
+  },
+  {
+   "word": "know",
+   "start": 388.985,
+   "end": 389.105,
+   "satz": 82
+  },
+  {
+   "word": "surprisingly",
+   "start": 389.185,
+   "end": 389.765,
+   "satz": 82
+  },
+  {
+   "word": "little",
+   "start": 389.825,
+   "end": 390.006,
+   "satz": 82
+  },
+  {
+   "word": "about",
+   "start": 390.066,
+   "end": 390.226,
+   "satz": 82
+  },
+  {
+   "word": "the",
+   "start": 390.266,
+   "end": 390.346,
+   "satz": 82
+  },
+  {
+   "word": "king",
+   "start": 390.366,
+   "end": 390.526,
+   "satz": 82
+  },
+  {
+   "word": "they",
+   "start": 390.566,
+   "end": 390.666,
+   "satz": 82
+  },
+  {
+   "word": "built",
+   "start": 390.706,
+   "end": 390.846,
+   "satz": 82
+  },
+  {
+   "word": "it",
+   "start": 390.926,
+   "end": 390.966,
+   "satz": 82
+  },
+  {
+   "word": "for.",
+   "start": 391.007,
+   "end": 391.127,
+   "satz": 82
+  },
+  {
+   "word": "But",
+   "start": 392.128,
+   "end": 392.228,
+   "satz": 83
+  },
+  {
+   "word": "the",
+   "start": 392.268,
+   "end": 392.348,
+   "satz": 83
+  },
+  {
+   "word": "workers,",
+   "start": 392.408,
+   "end": 392.728,
+   "satz": 83
+  },
+  {
+   "word": "thanks",
+   "start": 392.888,
+   "end": 393.089,
+   "satz": 83
+  },
+  {
+   "word": "to",
+   "start": 393.129,
+   "end": 393.189,
+   "satz": 83
+  },
+  {
+   "word": "a",
+   "start": 393.269,
+   "end": 393.289,
+   "satz": 83
+  },
+  {
+   "word": "diary",
+   "start": 393.349,
+   "end": 393.669,
+   "satz": 83
+  },
+  {
+   "word": "and",
+   "start": 393.789,
+   "end": 393.849,
+   "satz": 83
+  },
+  {
+   "word": "a",
+   "start": 393.889,
+   "end": 393.909,
+   "satz": 83
+  },
+  {
+   "word": "few",
+   "start": 393.989,
+   "end": 394.13,
+   "satz": 83
+  },
+  {
+   "word": "painted",
+   "start": 394.19,
+   "end": 394.47,
+   "satz": 83
+  },
+  {
+   "word": "names,",
+   "start": 394.53,
+   "end": 394.77,
+   "satz": 83
+  },
+  {
+   "word": "are",
+   "start": 395.071,
+   "end": 395.151,
+   "satz": 83
+  },
+  {
+   "word": "finally",
+   "start": 395.251,
+   "end": 395.591,
+   "satz": 83
+  },
+  {
+   "word": "coming",
+   "start": 395.651,
+   "end": 395.871,
+   "satz": 83
+  },
+  {
+   "word": "back",
+   "start": 395.911,
+   "end": 396.051,
+   "satz": 83
+  },
+  {
+   "word": "into",
+   "start": 396.112,
+   "end": 396.252,
+   "satz": 83
+  },
+  {
+   "word": "the",
+   "start": 396.312,
+   "end": 396.372,
+   "satz": 83
+  },
+  {
+   "word": "light.",
+   "start": 396.412,
+   "end": 396.612,
+   "satz": 83
+  },
+  {
+   "word": "Next,",
+   "start": 399.074,
+   "end": 399.315,
+   "satz": 84
+  },
+  {
+   "word": "we",
+   "start": 399.415,
+   "end": 399.495,
+   "satz": 84
+  },
+  {
+   "word": "travel",
+   "start": 399.555,
+   "end": 399.815,
+   "satz": 84
+  },
+  {
+   "word": "to",
+   "start": 399.875,
+   "end": 399.935,
+   "satz": 84
+  },
+  {
+   "word": "a",
+   "start": 399.995,
+   "end": 400.015,
+   "satz": 84
+  },
+  {
+   "word": "small",
+   "start": 400.075,
+   "end": 400.336,
+   "satz": 84
+  },
+  {
+   "word": "village",
+   "start": 400.376,
+   "end": 400.636,
+   "satz": 84
+  },
+  {
+   "word": "on",
+   "start": 400.736,
+   "end": 400.776,
+   "satz": 84
+  },
+  {
+   "word": "a",
+   "start": 400.836,
+   "end": 400.856,
+   "satz": 84
+  },
+  {
+   "word": "river",
+   "start": 400.916,
+   "end": 401.116,
+   "satz": 84
+  },
+  {
+   "word": "in",
+   "start": 401.177,
+   "end": 401.217,
+   "satz": 84
+  },
+  {
+   "word": "Italy,",
+   "start": 401.317,
+   "end": 401.557,
+   "satz": 84
+  },
+  {
+   "word": "and",
+   "start": 401.917,
+   "end": 401.997,
+   "satz": 84
+  },
+  {
+   "word": "ask",
+   "start": 402.077,
+   "end": 402.178,
+   "satz": 84
+  },
+  {
+   "word": "how",
+   "start": 402.298,
+   "end": 402.418,
+   "satz": 84
+  },
+  {
+   "word": "it",
+   "start": 402.478,
+   "end": 402.538,
+   "satz": 84
+  },
+  {
+   "word": "came",
+   "start": 402.578,
+   "end": 402.758,
+   "satz": 84
+  },
+  {
+   "word": "to",
+   "start": 402.818,
+   "end": 402.878,
+   "satz": 84
+  },
+  {
+   "word": "rule",
+   "start": 402.958,
+   "end": 403.159,
+   "satz": 84
+  },
+  {
+   "word": "the",
+   "start": 403.219,
+   "end": 403.299,
+   "satz": 84
+  },
+  {
+   "word": "known",
+   "start": 403.339,
+   "end": 403.499,
+   "satz": 84
+  },
+  {
+   "word": "world.",
+   "start": 403.559,
+   "end": 403.799,
+   "satz": 84
+  },
+  {
+   "word": "If",
+   "start": 405.0,
+   "end": 405.04,
+   "satz": 85
+  },
+  {
+   "word": "you",
+   "start": 405.1,
+   "end": 405.16,
+   "satz": 85
+  },
+  {
+   "word": "want",
+   "start": 405.221,
+   "end": 405.341,
+   "satz": 85
+  },
+  {
+   "word": "to",
+   "start": 405.381,
+   "end": 405.441,
+   "satz": 85
+  },
+  {
+   "word": "see",
+   "start": 405.481,
+   "end": 405.581,
+   "satz": 85
+  },
+  {
+   "word": "that",
+   "start": 405.641,
+   "end": 405.761,
+   "satz": 85
+  },
+  {
+   "word": "story,",
+   "start": 405.821,
+   "end": 406.101,
+   "satz": 85
+  },
+  {
+   "word": "subscribe",
+   "start": 406.322,
+   "end": 406.742,
+   "satz": 85
+  },
+  {
+   "word": "to",
+   "start": 406.802,
+   "end": 406.862,
+   "satz": 85
+  },
+  {
+   "word": "Schwarze",
+   "start": 406.902,
+   "end": 407.263,
+   "satz": 85
+  },
+  {
+   "word": "Epochen.",
+   "start": 407.323,
+   "end": 407.683,
+   "satz": 85
+  }
+ ]
+}
