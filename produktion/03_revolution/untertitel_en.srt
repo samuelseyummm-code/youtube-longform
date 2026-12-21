@@ -1,0 +1,376 @@
+1
+00:00:00,981 --> 00:00:06,547
+Imagine you are the king of France, and you have to sneak out of your own palace before dawn.
+
+2
+00:00:07,347 --> 00:00:11,251
+It is the night of the twentieth of June 1791.
+
+3
+00:00:11,992 --> 00:00:16,537
+You wear the plain clothes of a servant, and a carriage is waiting outside Paris.
+
+4
+00:00:17,317 --> 00:00:20,701
+If anyone recognises you on the road, it is over.
+
+5
+00:00:21,501 --> 00:00:23,423
+This man is Louis the Sixteenth.
+
+6
+00:00:24,204 --> 00:00:27,928
+2 years earlier, he was one of the most powerful kings in Europe.
+
+7
+00:00:28,949 --> 00:00:32,693
+Less than 2 years later, France would have no king at all.
+
+8
+00:00:33,433 --> 00:00:36,997
+How could a whole people bring down their king so fast?
+
+9
+00:00:37,778 --> 00:00:40,621
+It started with a bill nobody could pay.
+
+10
+00:00:42,522 --> 00:00:45,846
+In 1788, the kingdom of France was broke.
+
+11
+00:00:46,607 --> 00:00:52,212
+It had fought war after war, most recently helping the Americans win independence from Britain.
+
+12
+00:00:52,953 --> 00:00:58,358
+That war alone cost more than a billion livres, and almost all of it was borrowed.
+
+13
+00:00:59,159 --> 00:01:03,984
+Soon, about half of everything the state spent went to interest on its debts.
+
+14
+00:01:04,825 --> 00:01:09,650
+Many people blamed the queen, Marie Antoinette, and called her Madame Deficit.
+
+15
+00:01:10,370 --> 00:01:14,574
+But the whole royal court cost only about 6 out of every hundred livres.
+
+16
+00:01:15,375 --> 00:01:17,998
+The real problem was who paid the taxes.
+
+17
+00:01:18,819 --> 00:01:26,026
+French society was split into 3 groups, called estates: the clergy, the nobles, and everyone else.
+
+18
+00:01:26,807 --> 00:01:32,853
+The first 2 were only about 3 out of every hundred people, and paid hardly any of the main taxes.
+
+19
+00:01:33,573 --> 00:01:37,798
+The Third Estate, from rich merchants to poor farmers, carried the load.
+
+20
+00:01:38,558 --> 00:01:46,727
+The king needed their money, so he called the Estates-General, an assembly of all 3 estates that had not met since 1614.
+
+21
+00:01:47,487 --> 00:01:50,670
+But before it could meet, the sky turned against him.
+
+22
+00:01:52,973 --> 00:01:59,319
+On the thirteenth of July 1788, a huge hailstorm smashed the crops around Paris.
+
+23
+00:02:00,981 --> 00:02:05,285
+A freezing winter followed, and the price of bread climbed and climbed.
+
+24
+00:02:06,426 --> 00:02:12,572
+By the spring of 1789, a worker could spend more than half of his wages just on bread.
+
+25
+00:02:14,194 --> 00:02:19,259
+Hungry people began to ask why they should pay, when the nobles and the church did not.
+
+26
+00:02:20,040 --> 00:02:24,865
+Writers of the Enlightenment had given them the words: power should come from the people.
+
+27
+00:02:26,086 --> 00:02:31,872
+On the fifth of May 1789, the Estates-General opened at the palace of Versailles.
+
+28
+00:02:32,512 --> 00:02:37,858
+Each estate had just 1 vote, so the clergy and the nobles could always win, 2 to 1.
+
+29
+00:02:39,739 --> 00:02:41,081
+What could the Third Estate do?
+
+30
+00:02:42,402 --> 00:02:48,849
+On the seventeenth of June, its deputies declared themselves the National Assembly, the voice of the nation.
+
+31
+00:02:50,330 --> 00:02:55,235
+3 days later, they found their hall locked, so they crowded into an indoor tennis court.
+
+32
+00:02:56,436 --> 00:03:01,741
+There they swore not to go home until France had a constitution, a written set of rules.
+
+33
+00:03:02,903 --> 00:03:05,085
+Now everything depended on the king.
+
+34
+00:03:06,666 --> 00:03:10,470
+In early July, Louis brought thousands of soldiers close to Paris.
+
+35
+00:03:11,531 --> 00:03:13,333
+It looked as if the Assembly would be crushed.
+
+36
+00:03:14,374 --> 00:03:16,136
+But the people of Paris did not wait.
+
+37
+00:03:17,697 --> 00:03:20,480
+They needed weapons, and above all, gunpowder.
+
+38
+00:03:22,082 --> 00:03:28,768
+On the fourteenth of July 1789, a crowd marched to the Bastille, an old fortress and prison.
+
+39
+00:03:29,489 --> 00:03:33,593
+2 days before, two hundred and fifty barrels of gunpowder had been moved inside.
+
+40
+00:03:34,334 --> 00:03:36,936
+After hours of fighting, the fortress surrendered.
+
+41
+00:03:37,677 --> 00:03:40,320
+Inside, the crowd found only 7 prisoners.
+
+42
+00:03:41,041 --> 00:03:45,085
+But the Bastille was a symbol of the king's power, and now it had fallen.
+
+43
+00:03:45,825 --> 00:03:48,868
+The king pulled his soldiers back, but he was still on his throne.
+
+44
+00:03:49,609 --> 00:03:51,391
+So was this the end of the monarchy?
+
+45
+00:03:52,172 --> 00:03:52,932
+Not even close.
+
+46
+00:03:54,974 --> 00:03:58,938
+Most people still wanted a king, but one who had to follow the law.
+
+47
+00:03:59,699 --> 00:04:03,323
+In August, the Assembly ended the privileges of the nobles and the church.
+
+48
+00:04:04,104 --> 00:04:06,746
+Then it published the Declaration of the Rights of Man.
+
+49
+00:04:07,587 --> 00:04:12,112
+Its first article says that men are born and remain free and equal in rights.
+
+50
+00:04:12,872 --> 00:04:14,934
+But words did not fill empty stomachs.
+
+51
+00:04:15,755 --> 00:04:23,383
+On the fifth of October 1789, thousands of market women walked about 20 kilometres in the rain, from Paris to Versailles.
+
+52
+00:04:24,064 --> 00:04:28,608
+They demanded bread, and the next day, the king and his family had to go with them to Paris.
+
+53
+00:04:29,449 --> 00:04:33,993
+On the road, the crowd sang that they were bringing home the baker, the baker's wife and the baker's boy.
+
+54
+00:04:34,794 --> 00:04:38,878
+From now on, the king lived in the Tuileries palace in Paris, watched by the people.
+
+55
+00:04:39,719 --> 00:04:41,981
+He was still king, but he felt like a prisoner.
+
+56
+00:04:42,742 --> 00:04:45,105
+And a prisoner starts to think about escape.
+
+57
+00:04:47,066 --> 00:04:50,210
+Which brings us back to that night in June 1791.
+
+58
+00:04:51,030 --> 00:04:54,894
+The plan was to reach a fortress near the eastern border, where loyal troops were waiting.
+
+59
+00:04:55,755 --> 00:04:59,659
+But the heavy carriage was slow, and the journey fell hours behind schedule.
+
+60
+00:05:00,480 --> 00:05:05,605
+In the town of Sainte-Menehould, the postmaster, Jean-Baptiste Drouet, looked closely at the servant.
+
+61
+00:05:06,346 --> 00:05:10,210
+He later said the face looked just like the king's portrait on the paper money in his pocket.
+
+62
+00:05:11,010 --> 00:05:13,393
+Drouet rode ahead through the night to the town of Varennes.
+
+63
+00:05:14,414 --> 00:05:17,397
+There, late on the twenty first of June, the royal family was stopped.
+
+64
+00:05:18,117 --> 00:05:21,481
+The king was taken back to Paris, and huge crowds watched in silence.
+
+65
+00:05:22,302 --> 00:05:24,504
+He had left behind a letter that attacked the revolution.
+
+66
+00:05:25,505 --> 00:05:27,567
+Now everyone knew he had never accepted it.
+
+67
+00:05:28,348 --> 00:05:30,930
+The trust was gone, but France still had a king.
+
+68
+00:05:31,771 --> 00:05:33,172
+So what finally brought him down?
+
+69
+00:05:35,215 --> 00:05:36,996
+The answer came from outside France.
+
+70
+00:05:37,817 --> 00:05:42,862
+In April 1792, France went to war with Austria, the home country of Marie Antoinette.
+
+71
+00:05:43,583 --> 00:05:47,086
+The war went badly, and many suspected the king and queen of helping the enemy.
+
+72
+00:05:47,927 --> 00:05:52,772
+In July, the enemy commander, the Duke of Brunswick, threatened to destroy Paris if the royal family was harmed.
+
+73
+00:05:53,493 --> 00:05:55,995
+He wanted to protect the king, but his threat did the opposite.
+
+74
+00:05:56,836 --> 00:06:00,800
+On the tenth of August 1792, armed crowds stormed the Tuileries palace.
+
+75
+00:06:02,322 --> 00:06:06,426
+The king was arrested, and in September, France became a republic, a state without a king.
+
+76
+00:06:07,927 --> 00:06:09,369
+Louis was put on trial for treason.
+
+77
+00:06:10,930 --> 00:06:14,474
+On the twenty first of January 1793, he was executed in Paris.
+
+78
+00:06:16,015 --> 00:06:17,817
+Marie Antoinette followed him 9 months later.
+
+79
+00:06:19,359 --> 00:06:25,445
+Then the revolution turned on its own people: in the Reign of Terror, about seventeen thousand were officially sentenced to death.
+
+80
+00:06:26,986 --> 00:06:31,811
+It ended when its most famous leader, Maximilien Robespierre, was overthrown in July 1794.
+
+81
+00:06:34,514 --> 00:06:37,156
+So how could a whole people bring down their king so fast?
+
+82
+00:06:38,718 --> 00:06:39,919
+It was not one single day.
+
+83
+00:06:41,401 --> 00:06:43,423
+Debt forced the king to call the Estates-General.
+
+84
+00:06:44,384 --> 00:06:45,985
+Hunger brought the people onto the streets.
+
+85
+00:06:47,567 --> 00:06:49,389
+New ideas gave them the words for their anger.
+
+86
+00:06:50,309 --> 00:06:52,932
+And the king's own escape and the war destroyed the last trust.
+
+87
+00:06:54,454 --> 00:06:57,537
+From the Estates-General to the king's death, it took just 4 years.
+
+88
+00:06:59,058 --> 00:06:59,799
+But here is the twist.
+
+89
+00:07:01,360 --> 00:07:05,224
+Not even 12 years after the king's death, a general placed a crown on his own head.
+
+90
+00:07:06,746 --> 00:07:10,810
+His name was Napoleon Bonaparte, and in 1804 he became Emperor of the French.
+
+91
+00:07:12,371 --> 00:07:14,373
+And yet, the ideas of the revolution outlived him.
+
+92
+00:07:15,935 --> 00:07:20,840
+Equal rights before the law, power from the people, even the metre and the kilogram began in revolutionary France.
+
+93
+00:07:22,422 --> 00:07:28,287
+Next time, we travel 3 thousand years back, to ancient Israel: a shepherd boy, a giant, and what really happened.
+
+94
+00:07:29,789 --> 00:07:32,191
+Subscribe to Schwarze Epochen, so you do not miss it.
+

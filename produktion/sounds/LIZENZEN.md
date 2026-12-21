@@ -37,3 +37,4 @@ In der Videobeschreibung freiwillig nennen: „Music: <Titel> by <Künstler> (Pi
 
 ### Nutzung
 - Video 1 (Pyramide), 16.12.2026: alle fünf Titel vor der Nutzung erneut auf Pixabay geprüft: weiterhin „Free for use under the Pixabay Content License“, ohne Content ID, ohne KI-Kennzeichnung. Abschnitte und Zuordnung in `produktion/01_pyramide/ton.py`.
+- Video 3 (Französische Revolution), 21.12.2026: alle fünf Titel vor der Nutzung erneut auf Pixabay geprüft (Seitenabruf aus der Cloud): Pixabay Content License, ohne Content ID, ohne KI-Kennzeichnung. Abschnitte in `produktion/03_revolution/ton.py`.

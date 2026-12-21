@@ -92,4 +92,4 @@ Hinweis: Wikipedia und andere Seiten waren aus der Cloud per Abruf nicht erreich
 - https://www.britannica.com/event/French-Revolution
 
 ## Musik
-Pixabay-Titel laut `produktion/sounds/LIZENZEN.md`. **Musik-Lizenz vor Freigabe prüfen** (Pixabay aus der Cloud siehe Bericht/OFFEN.md).
+Pixabay-Titel laut `produktion/sounds/LIZENZEN.md`, Abschnitte in `ton.py`. Am 21.12.2026 alle fünf Seiten abgerufen (Web-Abruf aus der Cloud): weiterhin „Free for use under the Pixabay Content License“, kein „Content ID Registered“, keine KI-Kennzeichnung.

@@ -88,4 +88,5 @@
 
 ## Video 3 „The Year France Lost Its King“ (21.12.2026, automatischer Durchlauf, Zweig `claude/video-03-revolution`)
 - Skript fertig: Hook (gewählt 56 Punkte, Einstieg mitten in der Flucht nach Varennes), 7 Kapitel, Loop-Prüfung und Faktentabelle in `produktion/03_revolution/skript.md`, 94 Sätze, ca. 1.170 Wörter (ca. 8 min).
-- **Blockiert:** GitHub Actions startet keine Jobs (fehlgeschlagene Zahlung oder Ausgabenlimit). Stimme noch nicht erzeugt. Details und nächster Schritt in `produktion/03_revolution/OFFEN.md`.
+- Stimme von GitHub Actions erzeugt (7:35, keine auffälligen Sätze).
+- 21.12. abends (2. Durchlauf): `render.py` (30 Szenen, Karte Frankreich/Fluchtweg), `ton.py`, Vorschaubild („CAUGHT RUNNING AWAY“), Titel „How France Lost Its King in 4 Years“, Beschreibung mit Quellen, Kapitel, `untertitel_en.srt`, `video.json`. Standbilder (94 + Nachprüfung) geprüft und korrigiert. Pixabay-Titel per Abruf geprüft: ohne Content ID, ohne KI-Kennzeichnung. `BAUEN` gepusht, „Video bauen“ läuft.
