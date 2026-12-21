@@ -26,6 +26,7 @@ jobs:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MUSIK_SCHLUESSEL: ${{ secrets.MUSIK_SCHLUESSEL }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -62,7 +63,7 @@ jobs:
             produktion/${{ env.VIDEO_ID }}/vorschaubild.jpg
           retention-days: 3
       - name: Quellen auf main ablegen, Thema auf fertig
-        if: env.TEST != 'true' && github.event_name == 'push'
+        if: env.TEST != 'true' && startsWith(github.ref_name, 'claude/')
         run: |
           zweig="$GITHUB_REF_NAME"
           git fetch -q origin main && git checkout -q -f -B main origin/main
