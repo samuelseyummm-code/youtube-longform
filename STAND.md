@@ -88,3 +88,10 @@
 - Cloud-App online: https://schwarze-epochen-studio.pages.dev (Cloudflare Pages). PR #1 gemergt, Workflow auf main, Secrets gesetzt. Noch kein Video in der Cloud, Ablauf dort nie echt durchlaufen.
 - Erstes Video für die Cloud: Video 2 (`python3 cloud/hochladen_in_cloud.py <ordner>`).
 - Offen: Handy-Schlüssel einrichten; „Vollautomatik ohne Freigabe“ mit dem Nutzer klären.
+
+## Nachtrag 21.12. abends: Cloud komplett
+- Repo `youtube-longform` ist **öffentlich** (Wunsch des Nutzers, wegen freier GitHub-Minuten; vorher Historie auf Geheimnisse geprüft: keine). Pixabay-Musik nur noch verschlüsselt (Release `musik-verschluesselt`, Secret `MUSIK_SCHLUESSEL`); unverschlüsseltes Release gelöscht.
+- Hinweis: Videos liegen vor der Freigabe öffentlich abrufbar in Releases und im Zweig `studio`.
+- Cloud-App https://schwarze-epochen-studio.pages.dev hat jetzt den Reiter „Themen“ (Vorschläge freigeben/ablehnen, schreibt `themenplan.json` auf main). Der Themenplan auf **main ist maßgeblich**; die Mac-App ist nicht mehr nötig.
+- Video 2 liegt in der Cloud-App (Status „Zur Prüfung“). Video 3: Stimme in der Cloud erzeugt (7:35, 0 auffällige Sätze), zweiter Cloud-Durchlauf baut die Szenen.
+- Netzwerk der Cloud-Umgebung: `*.wikipedia.org`, `pixabay.com` erlaubt (Nutzer).
