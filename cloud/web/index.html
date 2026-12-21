@@ -220,7 +220,7 @@ async function themen(n) {
     </div>`;
   main.innerHTML = `<p class="hint" style="margin:0 0 12px">${offen} freigegebene Themen warten auf Produktion. Neue Vorschläge kommen automatisch, wenn es weniger als 6 sind.</p>
     ${vor.length ? `<p class="label">Neue Vorschläge (${vor.length})</p>${vor.map(karte).join('')}
-      <button class="btn block" id="alle" style="margin-bottom:22px">Alle ${vor.length} freigeben</button>` : ''}
+      <button class="btn block" id="alle" style="margin-bottom:22px">Alle ${vor.length} freigeben</button>` : `<div class="card">✅ Keine neuen Vorschläge. Alle Themen unten sind schon entschieden, hier ist nichts zu tun. Sobald es neue Vorschläge gibt, erscheinen sie hier mit den Knöpfen „Freigeben“ und „Ablehnen“, und du bekommst eine Push-Nachricht.</div>`}
     <p class="label">Themenplan</p>${rest.map(karte).join('')}`;
   const setzen = async (nrs, status, wunsch) => {
     try {
