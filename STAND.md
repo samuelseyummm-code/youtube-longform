@@ -85,3 +85,7 @@
 - Cloud-App online: https://schwarze-epochen-studio.pages.dev (Cloudflare Pages). PR #1 gemergt, Workflow auf main, Secrets gesetzt. Noch kein Video in der Cloud, Ablauf dort nie echt durchlaufen.
 - Erstes Video für die Cloud: Video 2 (`python3 cloud/hochladen_in_cloud.py <ordner>`).
 - Offen: Handy-Schlüssel einrichten; „Vollautomatik ohne Freigabe“ mit dem Nutzer klären.
+
+## Video 3 „The Year France Lost Its King“ (21.12.2026, automatischer Durchlauf, Zweig `claude/video-03-revolution`)
+- Skript fertig: Hook (gewählt 56 Punkte, Einstieg mitten in der Flucht nach Varennes), 7 Kapitel, Loop-Prüfung und Faktentabelle in `produktion/03_revolution/skript.md`, 94 Sätze, ca. 1.170 Wörter (ca. 8 min).
+- **Blockiert:** GitHub Actions startet keine Jobs (fehlgeschlagene Zahlung oder Ausgabenlimit). Stimme noch nicht erzeugt. Details und nächster Schritt in `produktion/03_revolution/OFFEN.md`.
