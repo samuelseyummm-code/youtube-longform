@@ -41,6 +41,20 @@
 - Neuer Baukasten `produktion/kit/` (Anleitung `kit/ANLEITUNG.md`): Stimme schneiden/Wortzeiten, Bild-Bauteile, Ägypten-Karte, Ton (Musikbetten, synthetisierte Geräusche, Mischung 17 dB unter Stimme, -14 LUFS). Rendern dauert ca. 1 h.
 - Gemini heute 2 Anfragen (ganzes Skript + Satz 62 neu).
 
+## Video 1 hochgeladen (vom Nutzer über die App)
+- YouTube-ID gDiO8JIdZ8Q, öffentlich ab 18.12. 16:00.
+
+## Video 2 „How Did Rome Rule the World?“ (21.12.2026, Ordner `produktion/02_rom/`)
+- Ganzer Ablauf: Recherche, Hook (beste Variante 57 Punkte, „You could walk from Britain to Syria…“), Skript mit 7 Kapiteln und Loop-Prüfung, Stimme Algenib (1.123 Wörter, **7:53 min**), Bild, Ton, Titel, Vorschaubild „HUTS TO EMPIRE“, Beschreibung mit Quellen, 8 Kapitelmarken, `untertitel_en.srt`.
+- Gemini am 21.12.: 1 Anfrage (ganzes Skript).
+- Neu im Baukasten: `kit/mittelmeer.py` (Mittelmeer-/Europakarte mit Reichsgrenzen 270 v. Chr. bis 395, Routen). `kit/stimme.py` spricht jetzt auch dreistellige Jahreszahlen richtig.
+- Ton: Musik 17,4 dB unter der Stimme.
+- Anmeldung in der App: siehe unten, sobald gerendert.
+
+## Automatische Produktion (vorbereitet, noch NICHT eingerichtet)
+- Nutzer wünscht am 21.12., dass Videos ohne Chat automatisch entstehen und in der App erscheinen. Hochladen bleibt manuell.
+- Anweisung für den geplanten Durchlauf: `produktion/AUTOMATIK.md`. Einrichtung als geplante Aufgabe der Claude-App wartet auf die Zustimmung des Nutzers.
+
 ## YouTube-Verbindung ohne Wochen-Ablauf (16.12.2026)
 - Neuer OAuth-Client „Studio-App Schwarze Epochen“ im Google-Projekt „My Project 14225“ (gleiches Projekt wie social-autopilot, Status „In Produktion“). Client in der Studio-App, alter Client gesichert als `app/daten/client_secret_alt_schwarze-epochen-studio.json`. social-autopilot unverändert.
 - 16.12.: Nutzer hat neu verbunden, App zeigt Kanal „Schwarze Epochen“. Feste 7-Tage-Grenze in der App entfernt (`TESTMODUS_TAGE = None`); Push kommt nur noch, wenn Google den Zugang wirklich entzieht. Ältere Hinweise auf „gültig bis 23.12.“ sind überholt.
@@ -65,3 +79,9 @@
 - Entscheidungen: Kanalsprache, "Für Kinder gemacht?".
 ## Zu prüfen
 - Ob Uploads öffentlich gehen, hängt vom YouTube-API-Audit des verwendeten Google-Cloud-Projekts ab. Nicht annehmen: früh mit einem Test-Upload prüfen. Bleibt es privat, Veröffentlichung zunächst per Hand oder Audit beantragen.
+
+### Stand 17.12. abends
+- Video 1 ist auf YouTube (ID `gDiO8JIdZ8Q`), privat, geplant Fr 18.12. 16:00. Nach dem Termin prüfen, ob es wirklich öffentlich ist (API-Audit).
+- Cloud-App online: https://schwarze-epochen-studio.pages.dev (Cloudflare Pages). PR #1 gemergt, Workflow auf main, Secrets gesetzt. Noch kein Video in der Cloud, Ablauf dort nie echt durchlaufen.
+- Erstes Video für die Cloud: Video 2 (`python3 cloud/hochladen_in_cloud.py <ordner>`).
+- Offen: Handy-Schlüssel einrichten; „Vollautomatik ohne Freigabe“ mit dem Nutzer klären.

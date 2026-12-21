@@ -25,6 +25,9 @@ def zahl(m):
         a, b = divmod(n, 100)
         return zwei(a) + ' ' + ('hundred' if b == 0 else ('oh ' + EINS[b] if b < 10 else zwei(b)))
     if n < 100: return zwei(n)
+    if n < 1000:                                                # dreistellige Jahreszahl: 753 -> seven fifty three, 509 -> five oh nine
+        a, b = divmod(n, 100)
+        return EINS[a] + ' ' + ('hundred' if b == 0 else ('oh ' + EINS[b] if b < 10 else zwei(b)))
     raise ValueError(f'Zahl {n} bitte ausschreiben')
 
 

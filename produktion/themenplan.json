@@ -20,8 +20,10 @@
    "hauptfrage": "Wie wurde ein Dorf am Tiber zum größten Reich seiner Zeit, und warum zerfiel es?",
    "schulstoff": "Kl. 6 Antike",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "in_arbeit",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "02_rom",
+   "geaendert": "2026-12-21T21:06:46"
   },
   {
    "nr": 3,

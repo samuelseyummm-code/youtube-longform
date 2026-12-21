@@ -54,7 +54,7 @@ def main(vid):
         skript = os.path.join(quelle, 'skript.md')
         if os.path.exists(skript): shutil.copy(skript, os.path.join(ziel, 'skript.md'))
         meta = {k: v.get(k) for k in ('titel', 'beschreibung', 'tags', 'termin', 'fuerKinder', 'synthetisch')}
-        meta.update(status='pruefen', checkliste={}, upload={}, dauer=round(dauer), vorschauMB=round(os.path.getsize(vorschau) / 1e6))
+        meta.update(fuerKinder=False, status='pruefen', checkliste={}, upload={}, dauer=round(dauer), vorschauMB=round(os.path.getsize(vorschau) / 1e6))
         json.dump(meta, open(os.path.join(ziel, 'meta.json'), 'w'), ensure_ascii=False, indent=1)
         # Ein einziger Commit, damit alte Vorschauen den Speicher nicht füllen.
         run('git', '-C', daten, 'checkout', '-q', '--orphan', 'neu')

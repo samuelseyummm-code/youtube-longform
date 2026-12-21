@@ -1,0 +1,84 @@
+name: Video bauen
+# Baut ein Video ohne den Mac und legt es zur Prüfung in die Studio-App. Lädt nichts zu YouTube.
+on:
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Videoordner, z. B. 02_rom"
+        required: true
+      test:
+        description: "Nur Testlauf (nicht in die App legen)"
+        type: boolean
+        default: false
+  push:
+    branches: ['claude/**']   # der automatische Durchlauf legt produktion/<ordner>/BAUEN an, wenn die Szenen geprüft sind
+    paths: ['produktion/*/BAUEN']
+permissions:
+  contents: write
+concurrency:
+  group: bauen-${{ inputs.id || github.ref }}
+jobs:
+  bauen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TEST: ${{ inputs.test || false }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Videoordner finden
+        run: |
+          id="${{ inputs.id }}"
+          [ -n "$id" ] || id=$(basename "$(dirname "$(ls produktion/*/BAUEN | head -1)")")
+          echo "VIDEO_ID=$id" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: cloud/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/torch
+          key: wav2vec2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r cloud/requirements.txt
+      - name: Git einrichten
+        run: |
+          gh auth setup-git
+          git config --global user.name "studio-bot"
+          git config --global user.email "actions@users.noreply.github.com"
+      - run: python cloud/bauen.py "$VIDEO_ID" $([ "$TEST" = "true" ] && echo --test)
+      - name: Testergebnis ablegen
+        if: env.TEST == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-test
+          path: |
+            produktion/${{ env.VIDEO_ID }}/video.mp4
+            produktion/${{ env.VIDEO_ID }}/vorschaubild.jpg
+          retention-days: 3
+      - name: Quellen auf main ablegen, Thema auf fertig
+        if: env.TEST != 'true' && github.event_name == 'push'
+        run: |
+          zweig="$GITHUB_REF_NAME"
+          git fetch -q origin main && git checkout -q -f -B main origin/main
+          git checkout "origin/$zweig" -- "produktion/$VIDEO_ID"
+          git rm -q --cached "produktion/$VIDEO_ID/BAUEN" 2>/dev/null || true; rm -f "produktion/$VIDEO_ID/BAUEN"
+          git checkout "origin/$zweig" -- produktion/themenplan.json 2>/dev/null || true
+          nr=$(python -c "import json;print(json.load(open('produktion/$VIDEO_ID/video.json'))['themaNr'])")
+          python produktion/themen.py setze "$nr" fertig "$VIDEO_ID"
+          git add -A produktion
+          git commit -qm "Video $VIDEO_ID gebaut und in der Studio-App" && git push -q origin main
+      - name: Push-Nachricht
+        if: env.TEST != 'true' && env.NTFY_TOPIC != ''
+        run: |
+          titel=$(python -c "import json;print(json.load(open('produktion/$VIDEO_ID/video.json'))['titel'])")
+          curl -s -H "Title: Neues Video zur Prüfung" -H "Tags: clapper" -d "$titel ist fertig und wartet in der Studio-App auf deine Freigabe." "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+      - name: Fehler melden
+        if: failure() && env.NTFY_TOPIC != ''
+        run: |
+          curl -s -H "Title: Video-Bau fehlgeschlagen" -H "Tags: warning" -d "$VIDEO_ID konnte nicht gebaut werden. Details bei GitHub Actions." "https://ntfy.sh/$NTFY_TOPIC" > /dev/null

@@ -135,10 +135,6 @@ async function detail(id, n) {
         <label class="f label" for="termin">Veröffentlichung</label>
         <select id="termin" ${dis}><option value="">Kein Termin (bleibt privat)</option>
           ${frei.map(t => `<option value="${esc(t)}" ${t === v.termin ? 'selected' : ''}>${fmtT(t)}</option>`).join('')}</select>
-        <label class="f label" for="kinder">Für Kinder gemacht? (Pflichtangabe)</label>
-        <select id="kinder" ${dis}><option value="">Bitte wählen …</option>
-          <option value="nein" ${v.fuerKinder === false ? 'selected' : ''}>Nein, nicht speziell für Kinder</option>
-          <option value="ja" ${v.fuerKinder === true ? 'selected' : ''}>Ja, für Kinder gemacht</option></select>
         <label class="check"><input type="checkbox" id="synth" ${v.synthetisch ? 'checked' : ''} ${dis}><span>Als „veränderte oder synthetische Inhalte“ kennzeichnen</span></label>
         ${zu ? '' : '<button class="btn block" id="sichern" style="margin-top:12px">Speichern</button>'}
       </div>
@@ -158,7 +154,7 @@ async function detail(id, n) {
 
   const form = () => ({ titel: $('#titel').value.trim(), beschreibung: $('#beschr').value,
     tags: $('#tags').value.split(',').map(s => s.trim()).filter(Boolean), termin: $('#termin').value || null,
-    fuerKinder: $('#kinder').value === '' ? null : $('#kinder').value === 'ja', synthetisch: $('#synth').checked,
+    fuerKinder: false, synthetisch: $('#synth').checked,
     checkliste: Object.fromEntries([...main.querySelectorAll('[data-k]')].map(x => [x.dataset.k, x.checked])) });
   const s = $('#sichern');
   if (s) s.onclick = async () => { try { v = await speichern(v, form()); toast('Gespeichert'); } catch (e) { toast(e.message); } };
@@ -166,7 +162,6 @@ async function detail(id, n) {
   const upd = () => {
     const d = form(), fehlt = [];
     if (!Object.values(d.checkliste).every(Boolean)) fehlt.push('Prüfliste abhaken');
-    if (d.fuerKinder === null) fehlt.push('„Für Kinder“ wählen');
     if (!d.titel) fehlt.push('Titel');
     knopf.disabled = fehlt.length > 0;
     $('#hint').textContent = fehlt.length ? 'Noch offen: ' + fehlt.join(' · ') : 'Wird als privat hochgeladen' + (d.termin ? ' und am ' + fmtT(d.termin) + ' veröffentlicht.' : '.');
@@ -174,7 +169,7 @@ async function detail(id, n) {
   main.querySelectorAll('input, select').forEach(x => x.addEventListener('change', upd)); upd();
   knopf.onclick = async () => {
     const d = form();
-    if (!confirm(`Jetzt zu YouTube hochladen?\n\n${d.titel}\n${d.termin ? 'Veröffentlichung: ' + fmtT(d.termin) : 'Ohne Termin, bleibt privat'}\nFür Kinder: ${d.fuerKinder ? 'Ja' : 'Nein'}`)) return;
+    if (!confirm(`Jetzt zu YouTube hochladen?\n\n${d.titel}\n${d.termin ? 'Veröffentlichung: ' + fmtT(d.termin) : 'Ohne Termin, bleibt privat'}`)) return;
     knopf.disabled = true;
     try {
       v = await speichern(v, { ...d, status: 'freigegeben', upload: {} });

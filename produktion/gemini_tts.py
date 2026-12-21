@@ -7,6 +7,7 @@ STIL = 'Say in a calm, deep, warm documentary narrator voice, unhurried'
 
 
 def key():
+    if os.environ.get('GEMINI_API_KEY'): return os.environ['GEMINI_API_KEY']
     for l in open(os.path.join(ROOT, '.env')):
         if l.startswith('GEMINI_API_KEY='): return l.split('=', 1)[1].strip().strip('"\'')
     raise SystemExit('GEMINI_API_KEY fehlt in .env')
