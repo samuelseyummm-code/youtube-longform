@@ -26,6 +26,7 @@ jobs:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      MUSIK_SCHLUESSEL: ${{ secrets.MUSIK_SCHLUESSEL }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -62,13 +63,15 @@ jobs:
             produktion/${{ env.VIDEO_ID }}/vorschaubild.jpg
           retention-days: 3
       - name: Quellen auf main ablegen, Thema auf fertig
-        if: env.TEST != 'true' && github.event_name == 'push'
+        if: env.TEST != 'true' && startsWith(github.ref_name, 'claude/')
         run: |
           zweig="$GITHUB_REF_NAME"
           git fetch -q origin main && git checkout -q -f -B main origin/main
           git checkout "origin/$zweig" -- "produktion/$VIDEO_ID"
           git rm -q --cached "produktion/$VIDEO_ID/BAUEN" 2>/dev/null || true; rm -f "produktion/$VIDEO_ID/BAUEN"
-          git checkout "origin/$zweig" -- produktion/themenplan.json 2>/dev/null || true
+          git show "origin/$zweig:produktion/themenplan.json" > /tmp/plan_zweig.json
+          neu=$(python cloud/themen_zusammenfuehren.py /tmp/plan_zweig.json)
+          echo "NEUE_VORSCHLAEGE=$neu" >> "$GITHUB_ENV"
           nr=$(python -c "import json;print(json.load(open('produktion/$VIDEO_ID/video.json'))['themaNr'])")
           python produktion/themen.py setze "$nr" fertig "$VIDEO_ID"
           git add -A produktion
@@ -78,6 +81,7 @@ jobs:
         run: |
           titel=$(python -c "import json;print(json.load(open('produktion/$VIDEO_ID/video.json'))['titel'])")
           curl -s -H "Title: Neues Video zur Prüfung" -H "Tags: clapper" -d "$titel ist fertig und wartet in der Studio-App auf deine Freigabe." "https://ntfy.sh/$NTFY_TOPIC" > /dev/null
+          if [ "${NEUE_VORSCHLAEGE:-0}" != "0" ]; then curl -s -H "Title: Neue Themen-Vorschläge" -H "Tags: memo" -d "$NEUE_VORSCHLAEGE neue Themen warten in der Studio-App (Reiter Themen) auf deine Freigabe." "https://ntfy.sh/$NTFY_TOPIC" > /dev/null; fi
       - name: Fehler melden
         if: failure() && env.NTFY_TOPIC != ''
         run: |

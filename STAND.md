@@ -49,11 +49,14 @@
 - Gemini am 21.12.: 1 Anfrage (ganzes Skript).
 - Neu im Baukasten: `kit/mittelmeer.py` (Mittelmeer-/Europakarte mit Reichsgrenzen 270 v. Chr. bis 395, Routen). `kit/stimme.py` spricht jetzt auch dreistellige Jahreszahlen richtig.
 - Ton: Musik 17,4 dB unter der Stimme.
-- Anmeldung in der App: siehe unten, sobald gerendert.
+- `video.mp4` 7:53 min, Endbilder geprüft. In der Studio-App (Mac) mit Status „Zur Prüfung“, Themenplan: Video 2 `fertig`. Nicht hochgeladen.
 
-## Automatische Produktion (vorbereitet, noch NICHT eingerichtet)
-- Nutzer wünscht am 21.12., dass Videos ohne Chat automatisch entstehen und in der App erscheinen. Hochladen bleibt manuell.
-- Anweisung für den geplanten Durchlauf: `produktion/AUTOMATIK.md`. Einrichtung als geplante Aufgabe der Claude-App wartet auf die Zustimmung des Nutzers.
+## Automatische Produktion in der Cloud (21.12.2026, eingerichtet, erster Lauf 22.12. 1:00)
+- Wunsch des Nutzers: Videos entstehen ohne Chat und ohne Mac. Hochladen bleibt manuell (Freigabe in der App).
+- Geplante Cloud-Aufgabe „Schwarze Epochen: nächstes Video automatisch erstellen“, täglich 1:00 (Europe/Berlin), Opus 5.5 (Nutzer wollte Haiku + Opus-Berater; /advisor ist abgekündigt zum 5.1.2027 und für Cloud-Aufgaben nicht vorgesehen). https://claude.ai/code/routines/trig_01Fgw91H9mTxrJ4UWNUSrYHv
+- Ablauf in `produktion/AUTOMATIK.md`: Claude schreibt Skript und Szenen im `claude/`-Zweig → Workflow „Stimme“ (Gemini, Satzprüfung per Spracherkennung, bis 3 Sätze neu) → Claude prüft Standbilder, legt `BAUEN` an → Workflow „Video bauen“ (Studio-Zweig, Quellen nach main, Push). Höchstens 3 Videos auf Vorrat.
+- PR #2 (cloud-bau → main) zusammengeführt.
+- Offen: Cloud-App als Webseite veröffentlichen (Cloudflare, Nutzer meldet sich an); Themen-Freigabe in der Cloud-App fehlt (Plan 1 reicht bis Video 12); erster echter Lauf ungetestet, Protokoll am 22.12. prüfen; Konnektoren (Gmail, Drive …) hängen an der Aufgabe, Entfernen vorgeschlagen.
 
 ## YouTube-Verbindung ohne Wochen-Ablauf (16.12.2026)
 - Neuer OAuth-Client „Studio-App Schwarze Epochen“ im Google-Projekt „My Project 14225“ (gleiches Projekt wie social-autopilot, Status „In Produktion“). Client in der Studio-App, alter Client gesichert als `app/daten/client_secret_alt_schwarze-epochen-studio.json`. social-autopilot unverändert.

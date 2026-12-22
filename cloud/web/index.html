@@ -17,7 +17,8 @@
   <button class="back" id="back" hidden>‹ Zurück</button>
   <h1>Schwarze <span>Epochen</span></h1>
 </header>
-<main id="main"></main>
+<main id="main" style="padding-bottom:90px"></main>
+<nav class="tabs" id="tabs"><button data-t="" class="on"><span class="i">▶︎</span>Videos</button><button data-t="themen"><span class="i">☰</span>Themen <span id="tz"></span></button></nav>
 <script>
 const REPO = 'samuelseyummm-code/youtube-longform';
 const DEMO = new URLSearchParams(location.search).has('demo');
@@ -185,18 +186,73 @@ async function detail(id, n) {
   };
 }
 
+
+// ---------- Themenplan (produktion/themenplan.json auf main) ----------
+const TSTAT = { vorschlag: 'Vorschlag', freigegeben: 'Freigegeben', in_arbeit: 'In Arbeit', fertig: 'Fertig', abgelehnt: 'Abgelehnt' };
+async function planLesen() {
+  const f = await gh('/contents/produktion/themenplan.json');
+  return { sha: f.sha, d: JSON.parse(unb64(f.content)) };
+}
+async function planSpeichern(p, msg) {
+  const r = await gh('/contents/produktion/themenplan.json', { method: 'PUT', body: JSON.stringify({
+    message: msg, sha: p.sha, content: b64(JSON.stringify(p.d, null, 1) + '\n') }) });
+  p.sha = r.content.sha;
+}
+async function themenZaehler() {
+  if (DEMO) return;
+  try { const p = await planLesen(); const n = p.d.themen.filter(t => t.status === 'vorschlag').length; $('#tz').textContent = n ? `(${n})` : ''; } catch (_) {}
+}
+async function themen(n) {
+  const p = await planLesen();
+  if (n !== nav) return;
+  const th = p.d.themen.slice().sort((a, b) => a.nr - b.nr);
+  const vor = th.filter(t => t.status === 'vorschlag'), rest = th.filter(t => t.status !== 'vorschlag');
+  const offen = th.filter(t => t.status === 'freigegeben').length;
+  const karte = t => `<div class="card" data-nr="${t.nr}">
+      <div class="m" style="color:var(--muted);font-size:13px">Video ${t.nr}${t.bibel ? ' · Bibel' : ''} · ${esc(t.schulstoff || '')}</div>
+      <div class="t" style="font-weight:600;margin:4px 0">${esc(t.titel)}</div>
+      <div style="font-size:14px">${esc(t.thema)}</div>
+      <p class="hint">${esc(t.hauptfrage || '')}</p>
+      ${t.status === 'vorschlag' ? `<div style="display:flex;gap:10px;margin-top:10px">
+          <button class="btn primary" data-a="ja" style="flex:1">Freigeben</button>
+          <button class="btn danger" data-a="nein" style="flex:1">Ablehnen</button></div>`
+        : `<span class="badge b-${t.status === 'fertig' ? 'hochladen' : t.status === 'abgelehnt' ? 'entwurf' : 'pruefen'}">${esc(TSTAT[t.status] || t.status)}</span>${t.wunsch ? `<p class="hint">Wunsch: ${esc(t.wunsch)}</p>` : ''}`}
+    </div>`;
+  main.innerHTML = `<p class="hint" style="margin:0 0 12px">${offen} freigegebene Themen warten auf Produktion. Neue Vorschläge kommen automatisch, wenn es weniger als 6 sind.</p>
+    ${vor.length ? `<p class="label">Neue Vorschläge (${vor.length})</p>${vor.map(karte).join('')}
+      <button class="btn block" id="alle" style="margin-bottom:22px">Alle ${vor.length} freigeben</button>` : ''}
+    <p class="label">Themenplan</p>${rest.map(karte).join('')}`;
+  const setzen = async (nrs, status, wunsch) => {
+    try {
+      const frisch = await planLesen();
+      frisch.d.themen.forEach(t => { if (nrs.includes(t.nr) && t.status === 'vorschlag') { t.status = status; t.geaendert = new Date().toISOString().slice(0, 19); if (wunsch) t.wunsch = wunsch; } });
+      await planSpeichern(frisch, `Themen ${nrs.join(', ')}: ${status} (Studio-App)`);
+      toast(status === 'freigegeben' ? 'Freigegeben' : 'Abgelehnt'); start(); themenZaehler();
+    } catch (e) { toast(e.message); }
+  };
+  main.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
+    const nr = +b.closest('[data-nr]').dataset.nr;
+    if (b.dataset.a === 'ja') return setzen([nr], 'freigegeben');
+    const w = prompt('Warum abgelehnt? Was wäre dir lieber? (optional, hilft beim Ersatz-Vorschlag)');
+    if (w !== null) setzen([nr], 'abgelehnt', w.trim());
+  });
+  const alle = $('#alle'); if (alle) alle.onclick = () => { if (confirm(`Alle ${vor.length} Vorschläge freigeben?`)) setzen(vor.map(t => t.nr), 'freigegeben'); };
+}
+
 async function start() {
   const n = ++nav; clearTimeout(poll);
   const id = location.hash.slice(1);
-  $('#back').hidden = !id;
+  $('#back').hidden = !id || id === 'themen';
   if (!DEMO && !localStorage.getItem(KEY)) return anmelden();
   main.innerHTML = '<p class="empty">Lade …</p>';
-  try { await (/^[\w-]+$/.test(id) ? detail(id, n) : uebersicht(n)); }
+  document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === (id === 'themen' ? 'themen' : '')));
+  try { await (id === 'themen' ? (DEMO ? Promise.resolve(main.innerHTML = '<p class="empty">Im Beispiel gibt es keinen Themenplan.</p>') : themen(n)) : /^[\w-]+$/.test(id) ? detail(id, n) : uebersicht(n)); }
   catch (e) { if (n === nav) { if (e.message.startsWith('Schlüssel')) anmelden(e.message); else main.innerHTML = `<p class="empty">${esc(e.message)}</p>`; } }
 }
 $('#back').onclick = () => { location.hash = ''; };
 window.onhashchange = start;
-start();
+document.querySelectorAll('#tabs button').forEach(b => b.onclick = () => { location.hash = b.dataset.t; });
+start(); themenZaehler();
 </script>
 </body>
 </html>

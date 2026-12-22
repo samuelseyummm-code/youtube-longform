@@ -20,12 +20,24 @@ def laden(release, ziel):
     return subprocess.run(['gh', 'release', 'download', release, '-D', ziel, '--clobber']).returncode == 0
 
 
+def musik_laden():
+    """Pixabay-Musik liegt verschlüsselt im Release "musik-verschluesselt" (das Repo ist öffentlich,
+    die Lizenz erlaubt keine Weitergabe der Dateien). Schlüssel: Secret MUSIK_SCHLUESSEL."""
+    ziel = os.path.join(PROD, 'sounds', 'pixabay'); tmp = os.path.join(WURZEL, '_musik')
+    if not laden('musik-verschluesselt', tmp): sys.exit('Release "musik-verschluesselt" fehlt.')
+    if not os.environ.get('MUSIK_SCHLUESSEL'): sys.exit('Secret MUSIK_SCHLUESSEL fehlt.')
+    os.makedirs(ziel, exist_ok=True)
+    roh = subprocess.run(['openssl', 'enc', '-d', '-aes-256-cbc', '-pbkdf2', '-in', os.path.join(tmp, 'musik.tar.enc'),
+                          '-pass', 'env:MUSIK_SCHLUESSEL'], check=True, capture_output=True).stdout
+    subprocess.run(['tar', '-x', '-C', ziel], input=roh, check=True)
+
+
 def main(vid, test):
     d = os.path.join(PROD, vid)
     audio = os.path.join(d, 'audio')
     v = json.load(open(os.path.join(d, 'video.json')))
     if not test and v.get('status') in ('hochladen', 'hochgeladen'): sys.exit('Dieses Video ist schon auf YouTube.')
-    if not laden('musik', os.path.join(PROD, 'sounds', 'pixabay')): sys.exit('Release "musik" fehlt.')
+    musik_laden()
 
     # Stimme: vorhandene Rohaufnahme (Release "roh-<ordner>") oder eine neue Gemini-Anfrage
     roh = os.path.join(audio, 'stimme_roh.wav')
