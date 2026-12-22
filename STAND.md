@@ -93,3 +93,4 @@
 - Skript fertig: Hook (gewählt 56 Punkte, Einstieg mitten in der Flucht nach Varennes), 7 Kapitel, Loop-Prüfung und Faktentabelle in `produktion/03_revolution/skript.md`, 94 Sätze, ca. 1.170 Wörter (ca. 8 min).
 - Stimme von GitHub Actions erzeugt (7:35, keine auffälligen Sätze).
 - 21.12. abends (2. Durchlauf): `render.py` (30 Szenen, Karte Frankreich/Fluchtweg), `ton.py`, Vorschaubild („CAUGHT RUNNING AWAY“), Titel „How France Lost Its King in 4 Years“, Beschreibung mit Quellen, Kapitel, `untertitel_en.srt`, `video.json`. Standbilder (94 + Nachprüfung) geprüft und korrigiert. Pixabay-Titel per Abruf geprüft: ohne Content ID, ohne KI-Kennzeichnung. `BAUEN` gepusht, „Video bauen“ läuft.
+- 22.12. 0:06 UTC (3. Durchlauf): Bau vom 21.12. war fehlgeschlagen (alter `bauen.py` im Zweig suchte Release „musik“). `main` zusammengeführt, eine Text-Überlappung bei 1:47 behoben, „Video bauen“ neu gestartet.
