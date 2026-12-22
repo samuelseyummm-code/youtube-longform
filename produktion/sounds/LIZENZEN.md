@@ -37,3 +37,10 @@ In der Videobeschreibung freiwillig nennen: „Music: <Titel> by <Künstler> (Pi
 
 ### Nutzung
 - Video 1 (Pyramide), 16.12.2026: alle fünf Titel vor der Nutzung erneut auf Pixabay geprüft: weiterhin „Free for use under the Pixabay Content License“, ohne Content ID, ohne KI-Kennzeichnung. Abschnitte und Zuordnung in `produktion/01_pyramide/ton.py`.
+
+## Soundeffekte-Sammlung (ab 22.12.2026): Freesound, nur CC0
+- Quelle: freesound.org über die offizielle API (Schlüssel `FREESOUND_API_KEY` in `.env`, vom Nutzer angelegt). Nur Lizenz **CC0 1.0** (gemeinfrei): Nutzung auch monetarisiert, keine Namensnennung, Weitergabe erlaubt.
+- Werkzeuge: `sfx_sammeln.py` (Download, Vorschau-MP3 in hoher Qualität), `sfx_klangpruefung.py` (CLAP hört jede Datei an: passt sie zum Suchbegriff? Technik, drastische Inhalte), `sfx_pruefen.py` (pro Video: Effekt passt zum gesprochenen Satz, höchstens 2x, Abwechslung).
+- Nachweis je Datei (Urheber, Link, Lizenz, Datum) in `sfx_katalog.json`. Dateien selbst nicht in Git, sondern im Release `sfx-cc0`.
+- Restrisiko: Freesound-Nutzer laden selbst hoch. Gibt jemand fremde Aufnahmen als CC0 aus, kann es eine Content-ID-Meldung geben. Dann den Effekt im Katalog auf `pruefung: "raus"` setzen.
+- Nicht verwendet: Sonniss GDC (Download nur per Browser), BBC Sound Effects (nur nicht kommerziell).

@@ -32,12 +32,20 @@ def musik_laden():
     subprocess.run(['tar', '-x', '-C', ziel], input=roh, check=True)
 
 
+def sfx_laden():
+    """Soundeffekte-Sammlung (CC0 von Freesound, geprüft) aus dem Release "sfx-cc0"."""
+    tmp = os.path.join(WURZEL, '_musik')
+    if not laden('sfx-cc0', tmp): sys.exit('Release "sfx-cc0" fehlt.')
+    subprocess.run(['tar', '-xzf', os.path.join(tmp, 'sfx.tar.gz'), '-C', os.path.join(PROD, 'sounds')], check=True)
+
+
 def main(vid, test):
     d = os.path.join(PROD, vid)
     audio = os.path.join(d, 'audio')
     v = json.load(open(os.path.join(d, 'video.json')))
     if not test and v.get('status') in ('hochladen', 'hochgeladen'): sys.exit('Dieses Video ist schon auf YouTube.')
     musik_laden()
+    sfx_laden()
 
     # Stimme: vorhandene Rohaufnahme (Release "roh-<ordner>") oder eine neue Gemini-Anfrage
     roh = os.path.join(audio, 'stimme_roh.wav')
@@ -50,6 +58,8 @@ def main(vid, test):
     run(py, os.path.join(PROD, 'kit', 'stimme.py'), d, '--tempo', '0.93')
     run(py, os.path.join(d, 'render.py'), '--jobs', str(os.cpu_count()))
     run(py, os.path.join(d, 'ton.py'))
+    if os.path.exists(os.path.join(audio, 'effekte.json')):   # Effekte passend zum Satz, Abwechslung (ab Video 3)
+        run(py, os.path.join(PROD, 'sounds', 'sfx_pruefen.py'), d)
     video = os.path.join(d, 'video.mp4')
     run('ffmpeg', '-v', 'error', '-y', '-i', os.path.join(d, 'bild.mp4'), '-i', os.path.join(audio, 'mix.wav'),
         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-shortest', '-movflags', '+faststart', video)
