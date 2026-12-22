@@ -461,8 +461,8 @@ def s_staende(t, lt, D):
         unterzeile(fr, t, T(18) - .1, E(18) + .3, 'THE THIRD ESTATE CARRIED THE LOAD', cy=170, col=OCKER, size=42)
     headline(fr, t, T(19) - .1, E(19) + .3, 'THE ESTATES-GENERAL', size=84, cy=170, sp=8)
     unterzeile(fr, t, wort('1614', 19) - .3, E(19) + .3, 'LAST MEETING: 1614', cy=255, size=40)
-    dunkel_ueber(fr, ease((t - T(20)) / 1.4), 235)
-    headline(fr, t, T(20) - .1, 1e9, 'THE SKY TURNED AGAINST HIM', size=76, cy=540, sp=8)
+    dunkel_ueber(fr, ease((t - T(20) + .1) / .9), 252)
+    headline(fr, t, wort('sky', 20) - .3, 1e9, 'THE SKY TURNED AGAINST HIM', size=76, cy=540, sp=8)
     return fr
 
 
