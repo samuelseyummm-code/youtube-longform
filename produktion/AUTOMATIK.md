@@ -33,7 +33,13 @@ Der Durchlauf startet ohne Vorwissen. Er schreibt EIN Video bis zu geprüften St
 6. **Szenen:** `render.py` nach Vorlage `02_rom` schreiben (Wortzeiten kommen aus `woerter.json`).
    - Standbilder prüfen: `python render.py --still <zeiten>`, dann `python produktion/kit/kontakt.py check/k1.jpg check/still_*.jpg`, und die Kontaktbögen ansehen. Mindestens eine Aufnahme pro Szene, dazu die textreichen Momente.
    - So lange korrigieren, bis kein Text abgeschnitten ist oder sich überlappt, nichts in den Untertitelbereich (y > 940) ragt, und jede Szene zum gesprochenen Satz passt.
-   - `ton.py` nach Vorlage schreiben. Ohne Musikdateien testen: `python -c "import sys; sys.argv=['x']; sys.path.insert(0,'produktion/<ordner>'); import ton, numpy as np; ton.geraeusche(np.zeros((int((ton.DUR+2)*48000), 2))); print('ok')"`.
+   - `ton.py` nach Vorlage schreiben. **Soundeffekte aus der Sammlung** statt nur synthetischer Geräusche:
+     - Sammlung holen: `gh release download sfx-cc0 -D /tmp/sfx && tar -xzf /tmp/sfx/sfx.tar.gz -C produktion/sounds` (über 1000 geprüfte CC0-Effekte; Liste mit Suchbegriffen in `produktion/sounds/sfx_katalog.json`, Begriffe in `produktion/sounds/sfx_sammeln.py`).
+     - Im `ton.py` oben `S.VIDEO = '<ordner>'` setzen. Effekte mit `S.effekt(buf, zeit, 'horse gallop', anlass='horses', amp=.5)` legen. `anlass` ist ein Wort aus dem Satz, der in diesem Moment gesprochen wird (nur bei Übergängen `'-'`). Am Ende von `geraeusche()` `S.effekte_speichern(HERE)` aufrufen.
+     - Gezielt einsetzen: pro Kapitel 3 bis 6 Effekte, die zur Handlung passen (Ort, Wetter, Tiere, Waffen, Menge, Werkzeuge), mindestens 12 verschiedene pro Video. Keine drastischen Geräusche (Schreie, Verletzungen).
+     - Braucht `ffmpeg` (falls es fehlt: `apt-get install -y ffmpeg`).
+     - Testen ohne Musikdateien: `python -c "import sys; sys.argv=['x']; sys.path.insert(0,'produktion/<ordner>'); import ton, numpy as np; ton.geraeusche(np.zeros((int((ton.DUR+2)*48000), 2))); print('ok')"`.
+     - Prüfen: `python produktion/sounds/sfx_pruefen.py produktion/<ordner>`. Jeder FEHLER wird behoben (falscher Anlass, Effekt öfter als zweimal). HINWEISE möglichst auch. `audio/effekte.json` mit committen. „Video bauen“ bricht bei FEHLERN ab.
    - `vorschaubild.py` (3 Wörter, nicht aus dem Titel) und das Bild selbst prüfen.
    - Titel (10 Varianten, `.claude/skills/yt-package/title.py`), Beschreibung mit Quellen und Musik-Nachweis, Tags, Kapitel aus den echten Zeiten (mindestens 10 s Abstand). `untertitel_en.srt`.
    - `video.json` wie in `02_rom`: `themaNr`, `status: "entwurf"`, `termin: null`, `fuerKinder: false`.

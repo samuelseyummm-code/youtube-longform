@@ -47,6 +47,68 @@ def reverb(x, sec=2.0, mix=.3, seed=1):
     return x * (1 - mix) + wet * mix
 
 
+# ======================= Soundeffekte aus der Sammlung (sounds/sfx, CC0, geprüft) =======================
+SFX = os.path.join(ROOT, 'sounds', 'sfx')
+VIDEO = None          # Ordnername des Videos (im ton.py setzen: S.VIDEO = '03_revolution')
+EFFEKTE = []          # Protokoll dieses Videos -> audio/effekte.json, geprüft von sounds/sfx_pruefen.py
+_KAT = None
+
+
+def _katalog():
+    global _KAT
+    if _KAT is None:
+        _KAT = json.load(open(os.path.join(ROOT, 'sounds', 'sfx_katalog.json'), encoding='utf-8'))
+    return _KAT
+
+
+def _nutzung():
+    """Welche Effekte welche Videos schon benutzen: aus allen produktion/*/audio/effekte.json (das eigene Video zählt nicht)."""
+    import glob
+    n = {}
+    for p in glob.glob(os.path.join(ROOT, '*', 'audio', 'effekte.json')):
+        v = os.path.basename(os.path.dirname(os.path.dirname(p)))
+        if v == VIDEO: continue
+        for e in json.load(open(p, encoding='utf-8')):
+            n.setdefault(e['id'], [])
+            if v not in n[e['id']]: n[e['id']].append(v)
+    return n
+
+
+def effekt(buf, at, suche, anlass, amp=.5, pan=0., laenge=None, ein=.05, aus=.4, nr=0):
+    """Legt einen geprüften Effekt aus der Sammlung an Zeitpunkt at (s).
+    suche: Suchbegriff aus sounds/sfx_sammeln.py (z. B. 'horse gallop'); anlass: Wort(e) aus dem gesprochenen Satz,
+    zu dem der Effekt gehört ('-' nur für Übergänge). Wählt den am wenigsten benutzten passenden Effekt
+    (über alle Videos), nie denselben mehr als zweimal pro Video. nr: weiter hinten in der Liste wählen."""
+    kat = _katalog(); nutz = _nutzung()
+    hier = [e['id'] for e in EFFEKTE]
+    kand = [(sid, e) for sid, e in kat.items() if e.get('pruefung') == 'ok' and (e['suche'] == suche or suche in e.get('clap_top', [])[:1])]
+    kand = [k for k in kand if hier.count(k[0]) < 2]
+    if not kand:
+        raise ValueError(f'Kein geprüfter Effekt für "{suche}"')
+    kand.sort(key=lambda k: (hier.count(k[0]), len(nutz.get(k[0], [])), k[1]['suche'] != suche, -k[1]['downloads']))
+    sid, e = kand[min(nr, len(kand) - 1)]
+    b = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(SFX, e['datei']), *(['-t', str(laenge)] if laenge else []),
+                        '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+    x = np.frombuffer(b, np.float32).reshape(-1, 2).astype(np.float64)
+    n = len(x); f = np.ones(n)
+    a1 = min(T(ein), n // 2); a2 = min(T(aus), n // 2)
+    if a1: f[:a1] = np.linspace(0, 1, a1)
+    if a2: f[n - a2:] = np.linspace(1, 0, a2)
+    x = x * f[:, None] / max(np.abs(x).max(), 1e-9) * amp
+    if pan:
+        l, r = math.cos((pan + 1) * math.pi / 4) * 1.414, math.sin((pan + 1) * math.pi / 4) * 1.414
+        x = x * np.array([l, r])
+    add(buf, x, at)
+    EFFEKTE.append({'t': round(at, 2), 'dauer': round(n / SR, 2), 'id': sid, 'suche': suche, 'anlass': anlass,
+                    'kategorie': e['kategorie'], 'titel': e['titel']})
+    return sid
+
+
+def effekte_speichern(ordner):
+    """Schreibt audio/effekte.json (Grundlage für sounds/sfx_pruefen.py und für Abwechslung zwischen Videos)."""
+    json.dump(EFFEKTE, open(os.path.join(ordner, 'audio', 'effekte.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+
+
 # ======================= Musik =======================
 def lade(datei, ab, dauer):
     b = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(ab), '-t', str(dauer), '-i', os.path.join(PIXA, datei), '-f', 'f32le', '-ac', '2',
