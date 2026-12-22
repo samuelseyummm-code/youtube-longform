@@ -1,0 +1,7608 @@
+{
+ "dauer": 455.495,
+ "stimme": "Gemini Algenib",
+ "tempo": 0.93,
+ "kapitelStart": [
+  9,
+  21,
+  28,
+  45,
+  56,
+  68,
+  80
+ ],
+ "saetze": [
+  {
+   "nr": 0,
+   "text": "Imagine you are the king of France, and you have to sneak out of your own palace before dawn.",
+   "start": 0.981,
+   "end": 6.547
+  },
+  {
+   "nr": 1,
+   "text": "It is the night of the twentieth of June 1791.",
+   "start": 7.347,
+   "end": 11.251
+  },
+  {
+   "nr": 2,
+   "text": "You wear the plain clothes of a servant, and a carriage is waiting outside Paris.",
+   "start": 11.992,
+   "end": 16.537
+  },
+  {
+   "nr": 3,
+   "text": "If anyone recognises you on the road, it is over.",
+   "start": 17.317,
+   "end": 20.701
+  },
+  {
+   "nr": 4,
+   "text": "This man is Louis the Sixteenth.",
+   "start": 21.501,
+   "end": 23.423
+  },
+  {
+   "nr": 5,
+   "text": "2 years earlier, he was one of the most powerful kings in Europe.",
+   "start": 24.204,
+   "end": 27.928
+  },
+  {
+   "nr": 6,
+   "text": "Less than 2 years later, France would have no king at all.",
+   "start": 28.949,
+   "end": 32.693
+  },
+  {
+   "nr": 7,
+   "text": "How could a whole people bring down their king so fast?",
+   "start": 33.433,
+   "end": 36.997
+  },
+  {
+   "nr": 8,
+   "text": "It started with a bill nobody could pay.",
+   "start": 37.778,
+   "end": 40.621
+  },
+  {
+   "nr": 9,
+   "text": "In 1788, the kingdom of France was broke.",
+   "start": 42.522,
+   "end": 45.846
+  },
+  {
+   "nr": 10,
+   "text": "It had fought war after war, most recently helping the Americans win independence from Britain.",
+   "start": 46.607,
+   "end": 52.212
+  },
+  {
+   "nr": 11,
+   "text": "That war alone cost more than a billion livres, and almost all of it was borrowed.",
+   "start": 52.953,
+   "end": 58.358
+  },
+  {
+   "nr": 12,
+   "text": "Soon, about half of everything the state spent went to interest on its debts.",
+   "start": 59.159,
+   "end": 63.984
+  },
+  {
+   "nr": 13,
+   "text": "Many people blamed the queen, Marie Antoinette, and called her Madame Deficit.",
+   "start": 64.825,
+   "end": 69.65
+  },
+  {
+   "nr": 14,
+   "text": "But the whole royal court cost only about 6 out of every hundred livres.",
+   "start": 70.37,
+   "end": 74.574
+  },
+  {
+   "nr": 15,
+   "text": "The real problem was who paid the taxes.",
+   "start": 75.375,
+   "end": 77.998
+  },
+  {
+   "nr": 16,
+   "text": "French society was split into 3 groups, called estates: the clergy, the nobles, and everyone else.",
+   "start": 78.819,
+   "end": 86.026
+  },
+  {
+   "nr": 17,
+   "text": "The first 2 were only about 3 out of every hundred people, and paid hardly any of the main taxes.",
+   "start": 86.807,
+   "end": 92.853
+  },
+  {
+   "nr": 18,
+   "text": "The Third Estate, from rich merchants to poor farmers, carried the load.",
+   "start": 93.573,
+   "end": 97.798
+  },
+  {
+   "nr": 19,
+   "text": "The king needed their money, so he called the Estates-General, an assembly of all 3 estates that had not met since 1614.",
+   "start": 98.558,
+   "end": 106.727
+  },
+  {
+   "nr": 20,
+   "text": "But before it could meet, the sky turned against him.",
+   "start": 107.487,
+   "end": 110.67
+  },
+  {
+   "nr": 21,
+   "text": "On the thirteenth of July 1788, a huge hailstorm smashed the crops around Paris.",
+   "start": 112.973,
+   "end": 119.319
+  },
+  {
+   "nr": 22,
+   "text": "A freezing winter followed, and the price of bread climbed and climbed.",
+   "start": 120.981,
+   "end": 125.285
+  },
+  {
+   "nr": 23,
+   "text": "By the spring of 1789, a worker could spend more than half of his wages just on bread.",
+   "start": 126.426,
+   "end": 132.572
+  },
+  {
+   "nr": 24,
+   "text": "Hungry people began to ask why they should pay, when the nobles and the church did not.",
+   "start": 134.194,
+   "end": 139.259
+  },
+  {
+   "nr": 25,
+   "text": "Writers of the Enlightenment had given them the words: power should come from the people.",
+   "start": 140.04,
+   "end": 144.865
+  },
+  {
+   "nr": 26,
+   "text": "On the fifth of May 1789, the Estates-General opened at the palace of Versailles.",
+   "start": 146.086,
+   "end": 151.872
+  },
+  {
+   "nr": 27,
+   "text": "Each estate had just 1 vote, so the clergy and the nobles could always win, 2 to 1.",
+   "start": 152.512,
+   "end": 157.858
+  },
+  {
+   "nr": 28,
+   "text": "What could the Third Estate do?",
+   "start": 159.739,
+   "end": 161.081
+  },
+  {
+   "nr": 29,
+   "text": "On the seventeenth of June, its deputies declared themselves the National Assembly, the voice of the nation.",
+   "start": 162.402,
+   "end": 168.849
+  },
+  {
+   "nr": 30,
+   "text": "3 days later, they found their hall locked, so they crowded into an indoor tennis court.",
+   "start": 170.33,
+   "end": 175.235
+  },
+  {
+   "nr": 31,
+   "text": "There they swore not to go home until France had a constitution, a written set of rules.",
+   "start": 176.436,
+   "end": 181.741
+  },
+  {
+   "nr": 32,
+   "text": "Now everything depended on the king.",
+   "start": 182.903,
+   "end": 185.085
+  },
+  {
+   "nr": 33,
+   "text": "In early July, Louis brought thousands of soldiers close to Paris.",
+   "start": 186.666,
+   "end": 190.47
+  },
+  {
+   "nr": 34,
+   "text": "It looked as if the Assembly would be crushed.",
+   "start": 191.531,
+   "end": 193.333
+  },
+  {
+   "nr": 35,
+   "text": "But the people of Paris did not wait.",
+   "start": 194.374,
+   "end": 196.136
+  },
+  {
+   "nr": 36,
+   "text": "They needed weapons, and above all, gunpowder.",
+   "start": 197.697,
+   "end": 200.48
+  },
+  {
+   "nr": 37,
+   "text": "On the fourteenth of July 1789, a crowd marched to the Bastille, an old fortress and prison.",
+   "start": 202.082,
+   "end": 208.768
+  },
+  {
+   "nr": 38,
+   "text": "2 days before, two hundred and fifty barrels of gunpowder had been moved inside.",
+   "start": 209.489,
+   "end": 213.593
+  },
+  {
+   "nr": 39,
+   "text": "After hours of fighting, the fortress surrendered.",
+   "start": 214.334,
+   "end": 216.936
+  },
+  {
+   "nr": 40,
+   "text": "Inside, the crowd found only 7 prisoners.",
+   "start": 217.677,
+   "end": 220.32
+  },
+  {
+   "nr": 41,
+   "text": "But the Bastille was a symbol of the king's power, and now it had fallen.",
+   "start": 221.041,
+   "end": 225.085
+  },
+  {
+   "nr": 42,
+   "text": "The king pulled his soldiers back, but he was still on his throne.",
+   "start": 225.825,
+   "end": 228.868
+  },
+  {
+   "nr": 43,
+   "text": "So was this the end of the monarchy?",
+   "start": 229.609,
+   "end": 231.391
+  },
+  {
+   "nr": 44,
+   "text": "Not even close.",
+   "start": 232.172,
+   "end": 232.932
+  },
+  {
+   "nr": 45,
+   "text": "Most people still wanted a king, but one who had to follow the law.",
+   "start": 234.974,
+   "end": 238.938
+  },
+  {
+   "nr": 46,
+   "text": "In August, the Assembly ended the privileges of the nobles and the church.",
+   "start": 239.699,
+   "end": 243.323
+  },
+  {
+   "nr": 47,
+   "text": "Then it published the Declaration of the Rights of Man.",
+   "start": 244.104,
+   "end": 246.746
+  },
+  {
+   "nr": 48,
+   "text": "Its first article says that men are born and remain free and equal in rights.",
+   "start": 247.587,
+   "end": 252.112
+  },
+  {
+   "nr": 49,
+   "text": "But words did not fill empty stomachs.",
+   "start": 252.872,
+   "end": 254.934
+  },
+  {
+   "nr": 50,
+   "text": "On the fifth of October 1789, thousands of market women walked about 20 kilometres in the rain, from Paris to Versailles.",
+   "start": 255.755,
+   "end": 263.383
+  },
+  {
+   "nr": 51,
+   "text": "They demanded bread, and the next day, the king and his family had to go with them to Paris.",
+   "start": 264.064,
+   "end": 268.608
+  },
+  {
+   "nr": 52,
+   "text": "On the road, the crowd sang that they were bringing home the baker, the baker's wife and the baker's boy.",
+   "start": 269.449,
+   "end": 273.993
+  },
+  {
+   "nr": 53,
+   "text": "From now on, the king lived in the Tuileries palace in Paris, watched by the people.",
+   "start": 274.794,
+   "end": 278.878
+  },
+  {
+   "nr": 54,
+   "text": "He was still king, but he felt like a prisoner.",
+   "start": 279.719,
+   "end": 281.981
+  },
+  {
+   "nr": 55,
+   "text": "And a prisoner starts to think about escape.",
+   "start": 282.742,
+   "end": 285.105
+  },
+  {
+   "nr": 56,
+   "text": "Which brings us back to that night in June 1791.",
+   "start": 287.066,
+   "end": 290.21
+  },
+  {
+   "nr": 57,
+   "text": "The plan was to reach a fortress near the eastern border, where loyal troops were waiting.",
+   "start": 291.03,
+   "end": 294.894
+  },
+  {
+   "nr": 58,
+   "text": "But the heavy carriage was slow, and the journey fell hours behind schedule.",
+   "start": 295.755,
+   "end": 299.659
+  },
+  {
+   "nr": 59,
+   "text": "In the town of Sainte-Menehould, the postmaster, Jean-Baptiste Drouet, looked closely at the servant.",
+   "start": 300.48,
+   "end": 305.605
+  },
+  {
+   "nr": 60,
+   "text": "He later said the face looked just like the king's portrait on the paper money in his pocket.",
+   "start": 306.346,
+   "end": 310.21
+  },
+  {
+   "nr": 61,
+   "text": "Drouet rode ahead through the night to the town of Varennes.",
+   "start": 311.01,
+   "end": 313.393
+  },
+  {
+   "nr": 62,
+   "text": "There, late on the twenty first of June, the royal family was stopped.",
+   "start": 314.414,
+   "end": 317.397
+  },
+  {
+   "nr": 63,
+   "text": "The king was taken back to Paris, and huge crowds watched in silence.",
+   "start": 318.117,
+   "end": 321.481
+  },
+  {
+   "nr": 64,
+   "text": "He had left behind a letter that attacked the revolution.",
+   "start": 322.302,
+   "end": 324.504
+  },
+  {
+   "nr": 65,
+   "text": "Now everyone knew he had never accepted it.",
+   "start": 325.505,
+   "end": 327.567
+  },
+  {
+   "nr": 66,
+   "text": "The trust was gone, but France still had a king.",
+   "start": 328.348,
+   "end": 330.93
+  },
+  {
+   "nr": 67,
+   "text": "So what finally brought him down?",
+   "start": 331.771,
+   "end": 333.172
+  },
+  {
+   "nr": 68,
+   "text": "The answer came from outside France.",
+   "start": 335.215,
+   "end": 336.996
+  },
+  {
+   "nr": 69,
+   "text": "In April 1792, France went to war with Austria, the home country of Marie Antoinette.",
+   "start": 337.817,
+   "end": 342.862
+  },
+  {
+   "nr": 70,
+   "text": "The war went badly, and many suspected the king and queen of helping the enemy.",
+   "start": 343.583,
+   "end": 347.086
+  },
+  {
+   "nr": 71,
+   "text": "In July, the enemy commander, the Duke of Brunswick, threatened to destroy Paris if the royal family was harmed.",
+   "start": 347.927,
+   "end": 352.772
+  },
+  {
+   "nr": 72,
+   "text": "He wanted to protect the king, but his threat did the opposite.",
+   "start": 353.493,
+   "end": 355.995
+  },
+  {
+   "nr": 73,
+   "text": "On the tenth of August 1792, armed crowds stormed the Tuileries palace.",
+   "start": 356.836,
+   "end": 360.8
+  },
+  {
+   "nr": 74,
+   "text": "The king was arrested, and in September, France became a republic, a state without a king.",
+   "start": 362.322,
+   "end": 366.426
+  },
+  {
+   "nr": 75,
+   "text": "Louis was put on trial for treason.",
+   "start": 367.927,
+   "end": 369.369
+  },
+  {
+   "nr": 76,
+   "text": "On the twenty first of January 1793, he was executed in Paris.",
+   "start": 370.93,
+   "end": 374.474
+  },
+  {
+   "nr": 77,
+   "text": "Marie Antoinette followed him 9 months later.",
+   "start": 376.015,
+   "end": 377.817
+  },
+  {
+   "nr": 78,
+   "text": "Then the revolution turned on its own people: in the Reign of Terror, about seventeen thousand were officially sentenced to death.",
+   "start": 379.359,
+   "end": 385.445
+  },
+  {
+   "nr": 79,
+   "text": "It ended when its most famous leader, Maximilien Robespierre, was overthrown in July 1794.",
+   "start": 386.986,
+   "end": 391.811
+  },
+  {
+   "nr": 80,
+   "text": "So how could a whole people bring down their king so fast?",
+   "start": 394.514,
+   "end": 397.156
+  },
+  {
+   "nr": 81,
+   "text": "It was not one single day.",
+   "start": 398.718,
+   "end": 399.919
+  },
+  {
+   "nr": 82,
+   "text": "Debt forced the king to call the Estates-General.",
+   "start": 401.401,
+   "end": 403.423
+  },
+  {
+   "nr": 83,
+   "text": "Hunger brought the people onto the streets.",
+   "start": 404.384,
+   "end": 405.985
+  },
+  {
+   "nr": 84,
+   "text": "New ideas gave them the words for their anger.",
+   "start": 407.567,
+   "end": 409.389
+  },
+  {
+   "nr": 85,
+   "text": "And the king's own escape and the war destroyed the last trust.",
+   "start": 410.309,
+   "end": 412.932
+  },
+  {
+   "nr": 86,
+   "text": "From the Estates-General to the king's death, it took just 4 years.",
+   "start": 414.454,
+   "end": 417.537
+  },
+  {
+   "nr": 87,
+   "text": "But here is the twist.",
+   "start": 419.058,
+   "end": 419.799
+  },
+  {
+   "nr": 88,
+   "text": "Not even 12 years after the king's death, a general placed a crown on his own head.",
+   "start": 421.36,
+   "end": 425.224
+  },
+  {
+   "nr": 89,
+   "text": "His name was Napoleon Bonaparte, and in 1804 he became Emperor of the French.",
+   "start": 426.746,
+   "end": 430.81
+  },
+  {
+   "nr": 90,
+   "text": "And yet, the ideas of the revolution outlived him.",
+   "start": 432.371,
+   "end": 434.373
+  },
+  {
+   "nr": 91,
+   "text": "Equal rights before the law, power from the people, even the metre and the kilogram began in revolutionary France.",
+   "start": 435.935,
+   "end": 440.84
+  },
+  {
+   "nr": 92,
+   "text": "Next time, we travel 3 thousand years back, to ancient Israel: a shepherd boy, a giant, and what really happened.",
+   "start": 442.422,
+   "end": 448.287
+  },
+  {
+   "nr": 93,
+   "text": "Subscribe to Schwarze Epochen, so you do not miss it.",
+   "start": 449.789,
+   "end": 452.191
+  }
+ ],
+ "woerter": [
+  {
+   "word": "Imagine",
+   "start": 0.981,
+   "end": 1.481,
+   "satz": 0
+  },
+  {
+   "word": "you",
+   "start": 1.582,
+   "end": 1.702,
+   "satz": 0
+  },
+  {
+   "word": "are",
+   "start": 1.782,
+   "end": 1.862,
+   "satz": 0
+  },
+  {
+   "word": "the",
+   "start": 1.922,
+   "end": 1.982,
+   "satz": 0
+  },
+  {
+   "word": "king",
+   "start": 2.102,
+   "end": 2.362,
+   "satz": 0
+  },
+  {
+   "word": "of",
+   "start": 2.442,
+   "end": 2.502,
+   "satz": 0
+  },
+  {
+   "word": "France,",
+   "start": 2.643,
+   "end": 3.063,
+   "satz": 0
+  },
+  {
+   "word": "and",
+   "start": 3.524,
+   "end": 3.584,
+   "satz": 0
+  },
+  {
+   "word": "you",
+   "start": 3.644,
+   "end": 3.724,
+   "satz": 0
+  },
+  {
+   "word": "have",
+   "start": 3.804,
+   "end": 3.964,
+   "satz": 0
+  },
+  {
+   "word": "to",
+   "start": 4.004,
+   "end": 4.064,
+   "satz": 0
+  },
+  {
+   "word": "sneak",
+   "start": 4.164,
+   "end": 4.424,
+   "satz": 0
+  },
+  {
+   "word": "out",
+   "start": 4.605,
+   "end": 4.725,
+   "satz": 0
+  },
+  {
+   "word": "of",
+   "start": 4.785,
+   "end": 4.825,
+   "satz": 0
+  },
+  {
+   "word": "your",
+   "start": 4.885,
+   "end": 5.005,
+   "satz": 0
+  },
+  {
+   "word": "own",
+   "start": 5.105,
+   "end": 5.245,
+   "satz": 0
+  },
+  {
+   "word": "palace",
+   "start": 5.325,
+   "end": 5.746,
+   "satz": 0
+  },
+  {
+   "word": "before",
+   "start": 5.846,
+   "end": 6.186,
+   "satz": 0
+  },
+  {
+   "word": "dawn.",
+   "start": 6.246,
+   "end": 6.547,
+   "satz": 0
+  },
+  {
+   "word": "It",
+   "start": 7.347,
+   "end": 7.387,
+   "satz": 1
+  },
+  {
+   "word": "is",
+   "start": 7.467,
+   "end": 7.528,
+   "satz": 1
+  },
+  {
+   "word": "the",
+   "start": 7.588,
+   "end": 7.668,
+   "satz": 1
+  },
+  {
+   "word": "night",
+   "start": 7.748,
+   "end": 8.008,
+   "satz": 1
+  },
+  {
+   "word": "of",
+   "start": 8.148,
+   "end": 8.208,
+   "satz": 1
+  },
+  {
+   "word": "the",
+   "start": 8.268,
+   "end": 8.348,
+   "satz": 1
+  },
+  {
+   "word": "twentieth",
+   "start": 8.428,
+   "end": 8.949,
+   "satz": 1
+  },
+  {
+   "word": "of",
+   "start": 9.009,
+   "end": 9.069,
+   "satz": 1
+  },
+  {
+   "word": "June",
+   "start": 9.169,
+   "end": 9.489,
+   "satz": 1
+  },
+  {
+   "word": "1791.",
+   "start": 9.91,
+   "end": 11.251,
+   "satz": 1
+  },
+  {
+   "word": "You",
+   "start": 11.992,
+   "end": 12.132,
+   "satz": 2
+  },
+  {
+   "word": "wear",
+   "start": 12.212,
+   "end": 12.412,
+   "satz": 2
+  },
+  {
+   "word": "the",
+   "start": 12.492,
+   "end": 12.573,
+   "satz": 2
+  },
+  {
+   "word": "plain",
+   "start": 12.653,
+   "end": 12.933,
+   "satz": 2
+  },
+  {
+   "word": "clothes",
+   "start": 13.073,
+   "end": 13.493,
+   "satz": 2
+  },
+  {
+   "word": "of",
+   "start": 13.574,
+   "end": 13.614,
+   "satz": 2
+  },
+  {
+   "word": "a",
+   "start": 13.694,
+   "end": 13.714,
+   "satz": 2
+  },
+  {
+   "word": "servant,",
+   "start": 13.794,
+   "end": 14.154,
+   "satz": 2
+  },
+  {
+   "word": "and",
+   "start": 14.635,
+   "end": 14.695,
+   "satz": 2
+  },
+  {
+   "word": "a",
+   "start": 14.775,
+   "end": 14.795,
+   "satz": 2
+  },
+  {
+   "word": "carriage",
+   "start": 14.875,
+   "end": 15.275,
+   "satz": 2
+  },
+  {
+   "word": "is",
+   "start": 15.335,
+   "end": 15.395,
+   "satz": 2
+  },
+  {
+   "word": "waiting",
+   "start": 15.475,
+   "end": 15.756,
+   "satz": 2
+  },
+  {
+   "word": "outside",
+   "start": 15.816,
+   "end": 16.136,
+   "satz": 2
+  },
+  {
+   "word": "Paris.",
+   "start": 16.196,
+   "end": 16.537,
+   "satz": 2
+  },
+  {
+   "word": "If",
+   "start": 17.317,
+   "end": 17.357,
+   "satz": 3
+  },
+  {
+   "word": "anyone",
+   "start": 17.658,
+   "end": 18.058,
+   "satz": 3
+  },
+  {
+   "word": "recognises",
+   "start": 18.158,
+   "end": 18.759,
+   "satz": 3
+  },
+  {
+   "word": "you",
+   "start": 18.819,
+   "end": 18.919,
+   "satz": 3
+  },
+  {
+   "word": "on",
+   "start": 19.019,
+   "end": 19.059,
+   "satz": 3
+  },
+  {
+   "word": "the",
+   "start": 19.099,
+   "end": 19.179,
+   "satz": 3
+  },
+  {
+   "word": "road,",
+   "start": 19.239,
+   "end": 19.479,
+   "satz": 3
+  },
+  {
+   "word": "it",
+   "start": 20.12,
+   "end": 20.18,
+   "satz": 3
+  },
+  {
+   "word": "is",
+   "start": 20.26,
+   "end": 20.32,
+   "satz": 3
+  },
+  {
+   "word": "over.",
+   "start": 20.48,
+   "end": 20.701,
+   "satz": 3
+  },
+  {
+   "word": "This",
+   "start": 21.501,
+   "end": 21.662,
+   "satz": 4
+  },
+  {
+   "word": "man",
+   "start": 21.762,
+   "end": 22.002,
+   "satz": 4
+  },
+  {
+   "word": "is",
+   "start": 22.222,
+   "end": 22.282,
+   "satz": 4
+  },
+  {
+   "word": "Louis",
+   "start": 22.422,
+   "end": 22.683,
+   "satz": 4
+  },
+  {
+   "word": "the",
+   "start": 22.763,
+   "end": 22.843,
+   "satz": 4
+  },
+  {
+   "word": "Sixteenth.",
+   "start": 22.903,
+   "end": 23.423,
+   "satz": 4
+  },
+  {
+   "word": "2",
+   "start": 24.204,
+   "end": 24.344,
+   "satz": 5
+  },
+  {
+   "word": "years",
+   "start": 24.424,
+   "end": 24.625,
+   "satz": 5
+  },
+  {
+   "word": "earlier,",
+   "start": 24.725,
+   "end": 25.065,
+   "satz": 5
+  },
+  {
+   "word": "he",
+   "start": 25.405,
+   "end": 25.505,
+   "satz": 5
+  },
+  {
+   "word": "was",
+   "start": 25.566,
+   "end": 25.686,
+   "satz": 5
+  },
+  {
+   "word": "one",
+   "start": 25.786,
+   "end": 25.866,
+   "satz": 5
+  },
+  {
+   "word": "of",
+   "start": 25.906,
+   "end": 25.946,
+   "satz": 5
+  },
+  {
+   "word": "the",
+   "start": 26.006,
+   "end": 26.066,
+   "satz": 5
+  },
+  {
+   "word": "most",
+   "start": 26.126,
+   "end": 26.306,
+   "satz": 5
+  },
+  {
+   "word": "powerful",
+   "start": 26.446,
+   "end": 26.947,
+   "satz": 5
+  },
+  {
+   "word": "kings",
+   "start": 27.067,
+   "end": 27.427,
+   "satz": 5
+  },
+  {
+   "word": "in",
+   "start": 27.507,
+   "end": 27.547,
+   "satz": 5
+  },
+  {
+   "word": "Europe.",
+   "start": 27.688,
+   "end": 27.928,
+   "satz": 5
+  },
+  {
+   "word": "Less",
+   "start": 28.949,
+   "end": 29.149,
+   "satz": 6
+  },
+  {
+   "word": "than",
+   "start": 29.209,
+   "end": 29.329,
+   "satz": 6
+  },
+  {
+   "word": "2",
+   "start": 29.409,
+   "end": 29.549,
+   "satz": 6
+  },
+  {
+   "word": "years",
+   "start": 29.61,
+   "end": 29.81,
+   "satz": 6
+  },
+  {
+   "word": "later,",
+   "start": 29.87,
+   "end": 30.15,
+   "satz": 6
+  },
+  {
+   "word": "France",
+   "start": 30.611,
+   "end": 30.951,
+   "satz": 6
+  },
+  {
+   "word": "would",
+   "start": 31.031,
+   "end": 31.191,
+   "satz": 6
+  },
+  {
+   "word": "have",
+   "start": 31.231,
+   "end": 31.371,
+   "satz": 6
+  },
+  {
+   "word": "no",
+   "start": 31.551,
+   "end": 31.712,
+   "satz": 6
+  },
+  {
+   "word": "king",
+   "start": 31.892,
+   "end": 32.132,
+   "satz": 6
+  },
+  {
+   "word": "at",
+   "start": 32.312,
+   "end": 32.352,
+   "satz": 6
+  },
+  {
+   "word": "all.",
+   "start": 32.573,
+   "end": 32.693,
+   "satz": 6
+  },
+  {
+   "word": "How",
+   "start": 33.433,
+   "end": 33.574,
+   "satz": 7
+  },
+  {
+   "word": "could",
+   "start": 33.634,
+   "end": 33.794,
+   "satz": 7
+  },
+  {
+   "word": "a",
+   "start": 33.894,
+   "end": 33.914,
+   "satz": 7
+  },
+  {
+   "word": "whole",
+   "start": 34.054,
+   "end": 34.354,
+   "satz": 7
+  },
+  {
+   "word": "people",
+   "start": 34.474,
+   "end": 34.835,
+   "satz": 7
+  },
+  {
+   "word": "bring",
+   "start": 35.055,
+   "end": 35.295,
+   "satz": 7
+  },
+  {
+   "word": "down",
+   "start": 35.395,
+   "end": 35.616,
+   "satz": 7
+  },
+  {
+   "word": "their",
+   "start": 35.676,
+   "end": 35.836,
+   "satz": 7
+  },
+  {
+   "word": "king",
+   "start": 35.896,
+   "end": 36.136,
+   "satz": 7
+  },
+  {
+   "word": "so",
+   "start": 36.316,
+   "end": 36.456,
+   "satz": 7
+  },
+  {
+   "word": "fast?",
+   "start": 36.577,
+   "end": 36.997,
+   "satz": 7
+  },
+  {
+   "word": "It",
+   "start": 37.778,
+   "end": 37.838,
+   "satz": 8
+  },
+  {
+   "word": "started",
+   "start": 37.958,
+   "end": 38.338,
+   "satz": 8
+  },
+  {
+   "word": "with",
+   "start": 38.719,
+   "end": 38.859,
+   "satz": 8
+  },
+  {
+   "word": "a",
+   "start": 38.939,
+   "end": 38.959,
+   "satz": 8
+  },
+  {
+   "word": "bill",
+   "start": 39.059,
+   "end": 39.319,
+   "satz": 8
+  },
+  {
+   "word": "nobody",
+   "start": 39.76,
+   "end": 40.16,
+   "satz": 8
+  },
+  {
+   "word": "could",
+   "start": 40.24,
+   "end": 40.38,
+   "satz": 8
+  },
+  {
+   "word": "pay.",
+   "start": 40.42,
+   "end": 40.621,
+   "satz": 8
+  },
+  {
+   "word": "In",
+   "start": 42.522,
+   "end": 42.562,
+   "satz": 9
+  },
+  {
+   "word": "1788,",
+   "start": 42.683,
+   "end": 43.744,
+   "satz": 9
+  },
+  {
+   "word": "the",
+   "start": 44.084,
+   "end": 44.184,
+   "satz": 9
+  },
+  {
+   "word": "kingdom",
+   "start": 44.244,
+   "end": 44.584,
+   "satz": 9
+  },
+  {
+   "word": "of",
+   "start": 44.665,
+   "end": 44.705,
+   "satz": 9
+  },
+  {
+   "word": "France",
+   "start": 44.805,
+   "end": 45.145,
+   "satz": 9
+  },
+  {
+   "word": "was",
+   "start": 45.285,
+   "end": 45.425,
+   "satz": 9
+  },
+  {
+   "word": "broke.",
+   "start": 45.525,
+   "end": 45.846,
+   "satz": 9
+  },
+  {
+   "word": "It",
+   "start": 46.607,
+   "end": 46.647,
+   "satz": 10
+  },
+  {
+   "word": "had",
+   "start": 46.687,
+   "end": 46.787,
+   "satz": 10
+  },
+  {
+   "word": "fought",
+   "start": 46.867,
+   "end": 47.107,
+   "satz": 10
+  },
+  {
+   "word": "war",
+   "start": 47.247,
+   "end": 47.547,
+   "satz": 10
+  },
+  {
+   "word": "after",
+   "start": 47.808,
+   "end": 48.048,
+   "satz": 10
+  },
+  {
+   "word": "war,",
+   "start": 48.148,
+   "end": 48.408,
+   "satz": 10
+  },
+  {
+   "word": "most",
+   "start": 49.009,
+   "end": 49.209,
+   "satz": 10
+  },
+  {
+   "word": "recently",
+   "start": 49.289,
+   "end": 49.71,
+   "satz": 10
+  },
+  {
+   "word": "helping",
+   "start": 49.83,
+   "end": 50.09,
+   "satz": 10
+  },
+  {
+   "word": "the",
+   "start": 50.15,
+   "end": 50.23,
+   "satz": 10
+  },
+  {
+   "word": "Americans",
+   "start": 50.29,
+   "end": 50.811,
+   "satz": 10
+  },
+  {
+   "word": "win",
+   "start": 50.871,
+   "end": 50.991,
+   "satz": 10
+  },
+  {
+   "word": "independence",
+   "start": 51.131,
+   "end": 51.672,
+   "satz": 10
+  },
+  {
+   "word": "from",
+   "start": 51.732,
+   "end": 51.852,
+   "satz": 10
+  },
+  {
+   "word": "Britain.",
+   "start": 51.912,
+   "end": 52.212,
+   "satz": 10
+  },
+  {
+   "word": "That",
+   "start": 52.953,
+   "end": 53.133,
+   "satz": 11
+  },
+  {
+   "word": "war",
+   "start": 53.233,
+   "end": 53.453,
+   "satz": 11
+  },
+  {
+   "word": "alone",
+   "start": 53.614,
+   "end": 54.014,
+   "satz": 11
+  },
+  {
+   "word": "cost",
+   "start": 54.214,
+   "end": 54.474,
+   "satz": 11
+  },
+  {
+   "word": "more",
+   "start": 54.574,
+   "end": 54.735,
+   "satz": 11
+  },
+  {
+   "word": "than",
+   "start": 54.775,
+   "end": 54.895,
+   "satz": 11
+  },
+  {
+   "word": "a",
+   "start": 54.995,
+   "end": 55.015,
+   "satz": 11
+  },
+  {
+   "word": "billion",
+   "start": 55.195,
+   "end": 55.656,
+   "satz": 11
+  },
+  {
+   "word": "livres,",
+   "start": 55.816,
+   "end": 56.256,
+   "satz": 11
+  },
+  {
+   "word": "and",
+   "start": 56.757,
+   "end": 56.837,
+   "satz": 11
+  },
+  {
+   "word": "almost",
+   "start": 56.937,
+   "end": 57.217,
+   "satz": 11
+  },
+  {
+   "word": "all",
+   "start": 57.377,
+   "end": 57.497,
+   "satz": 11
+  },
+  {
+   "word": "of",
+   "start": 57.557,
+   "end": 57.597,
+   "satz": 11
+  },
+  {
+   "word": "it",
+   "start": 57.678,
+   "end": 57.718,
+   "satz": 11
+  },
+  {
+   "word": "was",
+   "start": 57.778,
+   "end": 57.878,
+   "satz": 11
+  },
+  {
+   "word": "borrowed.",
+   "start": 57.958,
+   "end": 58.358,
+   "satz": 11
+  },
+  {
+   "word": "Soon,",
+   "start": 59.159,
+   "end": 59.439,
+   "satz": 12
+  },
+  {
+   "word": "about",
+   "start": 59.76,
+   "end": 59.96,
+   "satz": 12
+  },
+  {
+   "word": "half",
+   "start": 60.02,
+   "end": 60.26,
+   "satz": 12
+  },
+  {
+   "word": "of",
+   "start": 60.34,
+   "end": 60.4,
+   "satz": 12
+  },
+  {
+   "word": "everything",
+   "start": 60.701,
+   "end": 61.181,
+   "satz": 12
+  },
+  {
+   "word": "the",
+   "start": 61.261,
+   "end": 61.361,
+   "satz": 12
+  },
+  {
+   "word": "state",
+   "start": 61.421,
+   "end": 61.682,
+   "satz": 12
+  },
+  {
+   "word": "spent",
+   "start": 61.802,
+   "end": 62.122,
+   "satz": 12
+  },
+  {
+   "word": "went",
+   "start": 62.502,
+   "end": 62.663,
+   "satz": 12
+  },
+  {
+   "word": "to",
+   "start": 62.703,
+   "end": 62.783,
+   "satz": 12
+  },
+  {
+   "word": "interest",
+   "start": 62.943,
+   "end": 63.303,
+   "satz": 12
+  },
+  {
+   "word": "on",
+   "start": 63.423,
+   "end": 63.463,
+   "satz": 12
+  },
+  {
+   "word": "its",
+   "start": 63.543,
+   "end": 63.644,
+   "satz": 12
+  },
+  {
+   "word": "debts.",
+   "start": 63.704,
+   "end": 63.984,
+   "satz": 12
+  },
+  {
+   "word": "Many",
+   "start": 64.825,
+   "end": 65.045,
+   "satz": 13
+  },
+  {
+   "word": "people",
+   "start": 65.125,
+   "end": 65.405,
+   "satz": 13
+  },
+  {
+   "word": "blamed",
+   "start": 65.505,
+   "end": 65.866,
+   "satz": 13
+  },
+  {
+   "word": "the",
+   "start": 65.946,
+   "end": 66.026,
+   "satz": 13
+  },
+  {
+   "word": "queen,",
+   "start": 66.106,
+   "end": 66.366,
+   "satz": 13
+  },
+  {
+   "word": "Marie",
+   "start": 66.767,
+   "end": 67.067,
+   "satz": 13
+  },
+  {
+   "word": "Antoinette,",
+   "start": 67.127,
+   "end": 67.607,
+   "satz": 13
+  },
+  {
+   "word": "and",
+   "start": 68.048,
+   "end": 68.148,
+   "satz": 13
+  },
+  {
+   "word": "called",
+   "start": 68.208,
+   "end": 68.428,
+   "satz": 13
+  },
+  {
+   "word": "her",
+   "start": 68.468,
+   "end": 68.568,
+   "satz": 13
+  },
+  {
+   "word": "Madame",
+   "start": 68.689,
+   "end": 69.069,
+   "satz": 13
+  },
+  {
+   "word": "Deficit.",
+   "start": 69.169,
+   "end": 69.65,
+   "satz": 13
+  },
+  {
+   "word": "But",
+   "start": 70.37,
+   "end": 70.49,
+   "satz": 14
+  },
+  {
+   "word": "the",
+   "start": 70.53,
+   "end": 70.63,
+   "satz": 14
+  },
+  {
+   "word": "whole",
+   "start": 70.731,
+   "end": 70.991,
+   "satz": 14
+  },
+  {
+   "word": "royal",
+   "start": 71.051,
+   "end": 71.331,
+   "satz": 14
+  },
+  {
+   "word": "court",
+   "start": 71.451,
+   "end": 71.712,
+   "satz": 14
+  },
+  {
+   "word": "cost",
+   "start": 71.892,
+   "end": 72.132,
+   "satz": 14
+  },
+  {
+   "word": "only",
+   "start": 72.252,
+   "end": 72.412,
+   "satz": 14
+  },
+  {
+   "word": "about",
+   "start": 72.472,
+   "end": 72.693,
+   "satz": 14
+  },
+  {
+   "word": "6",
+   "start": 72.873,
+   "end": 73.073,
+   "satz": 14
+  },
+  {
+   "word": "out",
+   "start": 73.273,
+   "end": 73.353,
+   "satz": 14
+  },
+  {
+   "word": "of",
+   "start": 73.393,
+   "end": 73.433,
+   "satz": 14
+  },
+  {
+   "word": "every",
+   "start": 73.573,
+   "end": 73.754,
+   "satz": 14
+  },
+  {
+   "word": "hundred",
+   "start": 73.874,
+   "end": 74.174,
+   "satz": 14
+  },
+  {
+   "word": "livres.",
+   "start": 74.234,
+   "end": 74.574,
+   "satz": 14
+  },
+  {
+   "word": "The",
+   "start": 75.375,
+   "end": 75.455,
+   "satz": 15
+  },
+  {
+   "word": "real",
+   "start": 75.555,
+   "end": 75.796,
+   "satz": 15
+  },
+  {
+   "word": "problem",
+   "start": 75.896,
+   "end": 76.276,
+   "satz": 15
+  },
+  {
+   "word": "was",
+   "start": 76.556,
+   "end": 76.677,
+   "satz": 15
+  },
+  {
+   "word": "who",
+   "start": 76.777,
+   "end": 76.877,
+   "satz": 15
+  },
+  {
+   "word": "paid",
+   "start": 77.017,
+   "end": 77.317,
+   "satz": 15
+  },
+  {
+   "word": "the",
+   "start": 77.417,
+   "end": 77.477,
+   "satz": 15
+  },
+  {
+   "word": "taxes.",
+   "start": 77.537,
+   "end": 77.998,
+   "satz": 15
+  },
+  {
+   "word": "French",
+   "start": 78.819,
+   "end": 79.099,
+   "satz": 16
+  },
+  {
+   "word": "society",
+   "start": 79.159,
+   "end": 79.72,
+   "satz": 16
+  },
+  {
+   "word": "was",
+   "start": 79.8,
+   "end": 79.9,
+   "satz": 16
+  },
+  {
+   "word": "split",
+   "start": 80.0,
+   "end": 80.24,
+   "satz": 16
+  },
+  {
+   "word": "into",
+   "start": 80.34,
+   "end": 80.5,
+   "satz": 16
+  },
+  {
+   "word": "3",
+   "start": 80.64,
+   "end": 80.901,
+   "satz": 16
+  },
+  {
+   "word": "groups,",
+   "start": 80.981,
+   "end": 81.321,
+   "satz": 16
+  },
+  {
+   "word": "called",
+   "start": 81.682,
+   "end": 81.902,
+   "satz": 16
+  },
+  {
+   "word": "estates:",
+   "start": 82.002,
+   "end": 82.442,
+   "satz": 16
+  },
+  {
+   "word": "the",
+   "start": 83.123,
+   "end": 83.203,
+   "satz": 16
+  },
+  {
+   "word": "clergy,",
+   "start": 83.263,
+   "end": 83.663,
+   "satz": 16
+  },
+  {
+   "word": "the",
+   "start": 84.164,
+   "end": 84.264,
+   "satz": 16
+  },
+  {
+   "word": "nobles,",
+   "start": 84.344,
+   "end": 84.685,
+   "satz": 16
+  },
+  {
+   "word": "and",
+   "start": 85.145,
+   "end": 85.225,
+   "satz": 16
+  },
+  {
+   "word": "everyone",
+   "start": 85.425,
+   "end": 85.806,
+   "satz": 16
+  },
+  {
+   "word": "else.",
+   "start": 85.866,
+   "end": 86.026,
+   "satz": 16
+  },
+  {
+   "word": "The",
+   "start": 86.807,
+   "end": 86.887,
+   "satz": 17
+  },
+  {
+   "word": "first",
+   "start": 86.967,
+   "end": 87.207,
+   "satz": 17
+  },
+  {
+   "word": "2",
+   "start": 87.307,
+   "end": 87.467,
+   "satz": 17
+  },
+  {
+   "word": "were",
+   "start": 87.768,
+   "end": 87.928,
+   "satz": 17
+  },
+  {
+   "word": "only",
+   "start": 88.008,
+   "end": 88.168,
+   "satz": 17
+  },
+  {
+   "word": "about",
+   "start": 88.268,
+   "end": 88.468,
+   "satz": 17
+  },
+  {
+   "word": "3",
+   "start": 88.648,
+   "end": 88.889,
+   "satz": 17
+  },
+  {
+   "word": "out",
+   "start": 89.009,
+   "end": 89.089,
+   "satz": 17
+  },
+  {
+   "word": "of",
+   "start": 89.129,
+   "end": 89.169,
+   "satz": 17
+  },
+  {
+   "word": "every",
+   "start": 89.309,
+   "end": 89.469,
+   "satz": 17
+  },
+  {
+   "word": "hundred",
+   "start": 89.569,
+   "end": 89.85,
+   "satz": 17
+  },
+  {
+   "word": "people,",
+   "start": 89.91,
+   "end": 90.19,
+   "satz": 17
+  },
+  {
+   "word": "and",
+   "start": 90.67,
+   "end": 90.751,
+   "satz": 17
+  },
+  {
+   "word": "paid",
+   "start": 90.791,
+   "end": 90.991,
+   "satz": 17
+  },
+  {
+   "word": "hardly",
+   "start": 91.091,
+   "end": 91.431,
+   "satz": 17
+  },
+  {
+   "word": "any",
+   "start": 91.712,
+   "end": 91.852,
+   "satz": 17
+  },
+  {
+   "word": "of",
+   "start": 91.952,
+   "end": 91.992,
+   "satz": 17
+  },
+  {
+   "word": "the",
+   "start": 92.052,
+   "end": 92.132,
+   "satz": 17
+  },
+  {
+   "word": "main",
+   "start": 92.172,
+   "end": 92.332,
+   "satz": 17
+  },
+  {
+   "word": "taxes.",
+   "start": 92.412,
+   "end": 92.853,
+   "satz": 17
+  },
+  {
+   "word": "The",
+   "start": 93.573,
+   "end": 93.673,
+   "satz": 18
+  },
+  {
+   "word": "Third",
+   "start": 93.754,
+   "end": 93.974,
+   "satz": 18
+  },
+  {
+   "word": "Estate,",
+   "start": 94.054,
+   "end": 94.374,
+   "satz": 18
+  },
+  {
+   "word": "from",
+   "start": 94.755,
+   "end": 94.895,
+   "satz": 18
+  },
+  {
+   "word": "rich",
+   "start": 94.975,
+   "end": 95.155,
+   "satz": 18
+  },
+  {
+   "word": "merchants",
+   "start": 95.235,
+   "end": 95.635,
+   "satz": 18
+  },
+  {
+   "word": "to",
+   "start": 95.716,
+   "end": 95.796,
+   "satz": 18
+  },
+  {
+   "word": "poor",
+   "start": 95.876,
+   "end": 96.056,
+   "satz": 18
+  },
+  {
+   "word": "farmers,",
+   "start": 96.156,
+   "end": 96.536,
+   "satz": 18
+  },
+  {
+   "word": "carried",
+   "start": 96.977,
+   "end": 97.337,
+   "satz": 18
+  },
+  {
+   "word": "the",
+   "start": 97.397,
+   "end": 97.477,
+   "satz": 18
+  },
+  {
+   "word": "load.",
+   "start": 97.537,
+   "end": 97.798,
+   "satz": 18
+  },
+  {
+   "word": "The",
+   "start": 98.558,
+   "end": 98.638,
+   "satz": 19
+  },
+  {
+   "word": "king",
+   "start": 98.698,
+   "end": 98.919,
+   "satz": 19
+  },
+  {
+   "word": "needed",
+   "start": 98.999,
+   "end": 99.279,
+   "satz": 19
+  },
+  {
+   "word": "their",
+   "start": 99.319,
+   "end": 99.479,
+   "satz": 19
+  },
+  {
+   "word": "money,",
+   "start": 99.539,
+   "end": 99.74,
+   "satz": 19
+  },
+  {
+   "word": "so",
+   "start": 100.2,
+   "end": 100.3,
+   "satz": 19
+  },
+  {
+   "word": "he",
+   "start": 100.38,
+   "end": 100.44,
+   "satz": 19
+  },
+  {
+   "word": "called",
+   "start": 100.52,
+   "end": 100.781,
+   "satz": 19
+  },
+  {
+   "word": "the",
+   "start": 100.841,
+   "end": 100.941,
+   "satz": 19
+  },
+  {
+   "word": "Estates-General,",
+   "start": 101.041,
+   "end": 101.942,
+   "satz": 19
+  },
+  {
+   "word": "an",
+   "start": 102.562,
+   "end": 102.602,
+   "satz": 19
+  },
+  {
+   "word": "assembly",
+   "start": 102.682,
+   "end": 103.083,
+   "satz": 19
+  },
+  {
+   "word": "of",
+   "start": 103.163,
+   "end": 103.203,
+   "satz": 19
+  },
+  {
+   "word": "all",
+   "start": 103.503,
+   "end": 103.623,
+   "satz": 19
+  },
+  {
+   "word": "3",
+   "start": 103.744,
+   "end": 103.964,
+   "satz": 19
+  },
+  {
+   "word": "estates",
+   "start": 104.044,
+   "end": 104.484,
+   "satz": 19
+  },
+  {
+   "word": "that",
+   "start": 104.725,
+   "end": 104.845,
+   "satz": 19
+  },
+  {
+   "word": "had",
+   "start": 104.905,
+   "end": 104.985,
+   "satz": 19
+  },
+  {
+   "word": "not",
+   "start": 105.065,
+   "end": 105.225,
+   "satz": 19
+  },
+  {
+   "word": "met",
+   "start": 105.325,
+   "end": 105.525,
+   "satz": 19
+  },
+  {
+   "word": "since",
+   "start": 105.645,
+   "end": 105.826,
+   "satz": 19
+  },
+  {
+   "word": "1614.",
+   "start": 105.866,
+   "end": 106.727,
+   "satz": 19
+  },
+  {
+   "word": "But",
+   "start": 107.487,
+   "end": 107.607,
+   "satz": 20
+  },
+  {
+   "word": "before",
+   "start": 107.667,
+   "end": 108.068,
+   "satz": 20
+  },
+  {
+   "word": "it",
+   "start": 108.148,
+   "end": 108.188,
+   "satz": 20
+  },
+  {
+   "word": "could",
+   "start": 108.248,
+   "end": 108.408,
+   "satz": 20
+  },
+  {
+   "word": "meet,",
+   "start": 108.468,
+   "end": 108.668,
+   "satz": 20
+  },
+  {
+   "word": "the",
+   "start": 109.169,
+   "end": 109.269,
+   "satz": 20
+  },
+  {
+   "word": "sky",
+   "start": 109.369,
+   "end": 109.709,
+   "satz": 20
+  },
+  {
+   "word": "turned",
+   "start": 109.91,
+   "end": 110.15,
+   "satz": 20
+  },
+  {
+   "word": "against",
+   "start": 110.21,
+   "end": 110.53,
+   "satz": 20
+  },
+  {
+   "word": "him.",
+   "start": 110.57,
+   "end": 110.67,
+   "satz": 20
+  },
+  {
+   "word": "On",
+   "start": 112.973,
+   "end": 113.033,
+   "satz": 21
+  },
+  {
+   "word": "the",
+   "start": 113.093,
+   "end": 113.173,
+   "satz": 21
+  },
+  {
+   "word": "thirteenth",
+   "start": 113.233,
+   "end": 113.734,
+   "satz": 21
+  },
+  {
+   "word": "of",
+   "start": 113.794,
+   "end": 113.834,
+   "satz": 21
+  },
+  {
+   "word": "July",
+   "start": 113.914,
+   "end": 114.274,
+   "satz": 21
+  },
+  {
+   "word": "1788,",
+   "start": 114.654,
+   "end": 115.735,
+   "satz": 21
+  },
+  {
+   "word": "a",
+   "start": 116.256,
+   "end": 116.276,
+   "satz": 21
+  },
+  {
+   "word": "huge",
+   "start": 116.416,
+   "end": 116.817,
+   "satz": 21
+  },
+  {
+   "word": "hailstorm",
+   "start": 116.897,
+   "end": 117.497,
+   "satz": 21
+  },
+  {
+   "word": "smashed",
+   "start": 117.697,
+   "end": 118.138,
+   "satz": 21
+  },
+  {
+   "word": "the",
+   "start": 118.218,
+   "end": 118.298,
+   "satz": 21
+  },
+  {
+   "word": "crops",
+   "start": 118.358,
+   "end": 118.658,
+   "satz": 21
+  },
+  {
+   "word": "around",
+   "start": 118.718,
+   "end": 118.939,
+   "satz": 21
+  },
+  {
+   "word": "Paris.",
+   "start": 118.999,
+   "end": 119.319,
+   "satz": 21
+  },
+  {
+   "word": "A",
+   "start": 120.981,
+   "end": 121.001,
+   "satz": 22
+  },
+  {
+   "word": "freezing",
+   "start": 121.141,
+   "end": 121.581,
+   "satz": 22
+  },
+  {
+   "word": "winter",
+   "start": 121.681,
+   "end": 121.962,
+   "satz": 22
+  },
+  {
+   "word": "followed,",
+   "start": 122.062,
+   "end": 122.442,
+   "satz": 22
+  },
+  {
+   "word": "and",
+   "start": 122.863,
+   "end": 122.943,
+   "satz": 22
+  },
+  {
+   "word": "the",
+   "start": 122.983,
+   "end": 123.043,
+   "satz": 22
+  },
+  {
+   "word": "price",
+   "start": 123.103,
+   "end": 123.363,
+   "satz": 22
+  },
+  {
+   "word": "of",
+   "start": 123.423,
+   "end": 123.463,
+   "satz": 22
+  },
+  {
+   "word": "bread",
+   "start": 123.583,
+   "end": 123.844,
+   "satz": 22
+  },
+  {
+   "word": "climbed",
+   "start": 124.024,
+   "end": 124.504,
+   "satz": 22
+  },
+  {
+   "word": "and",
+   "start": 124.644,
+   "end": 124.744,
+   "satz": 22
+  },
+  {
+   "word": "climbed.",
+   "start": 124.845,
+   "end": 125.285,
+   "satz": 22
+  },
+  {
+   "word": "By",
+   "start": 126.426,
+   "end": 126.506,
+   "satz": 23
+  },
+  {
+   "word": "the",
+   "start": 126.586,
+   "end": 126.666,
+   "satz": 23
+  },
+  {
+   "word": "spring",
+   "start": 126.726,
+   "end": 127.047,
+   "satz": 23
+  },
+  {
+   "word": "of",
+   "start": 127.147,
+   "end": 127.187,
+   "satz": 23
+  },
+  {
+   "word": "1789,",
+   "start": 127.267,
+   "end": 128.348,
+   "satz": 23
+  },
+  {
+   "word": "a",
+   "start": 128.869,
+   "end": 128.889,
+   "satz": 23
+  },
+  {
+   "word": "worker",
+   "start": 128.989,
+   "end": 129.289,
+   "satz": 23
+  },
+  {
+   "word": "could",
+   "start": 129.349,
+   "end": 129.489,
+   "satz": 23
+  },
+  {
+   "word": "spend",
+   "start": 129.529,
+   "end": 129.77,
+   "satz": 23
+  },
+  {
+   "word": "more",
+   "start": 129.89,
+   "end": 130.05,
+   "satz": 23
+  },
+  {
+   "word": "than",
+   "start": 130.09,
+   "end": 130.21,
+   "satz": 23
+  },
+  {
+   "word": "half",
+   "start": 130.37,
+   "end": 130.63,
+   "satz": 23
+  },
+  {
+   "word": "of",
+   "start": 130.71,
+   "end": 130.771,
+   "satz": 23
+  },
+  {
+   "word": "his",
+   "start": 130.831,
+   "end": 130.951,
+   "satz": 23
+  },
+  {
+   "word": "wages",
+   "start": 131.051,
+   "end": 131.431,
+   "satz": 23
+  },
+  {
+   "word": "just",
+   "start": 131.651,
+   "end": 131.912,
+   "satz": 23
+  },
+  {
+   "word": "on",
+   "start": 132.092,
+   "end": 132.152,
+   "satz": 23
+  },
+  {
+   "word": "bread.",
+   "start": 132.272,
+   "end": 132.572,
+   "satz": 23
+  },
+  {
+   "word": "Hungry",
+   "start": 134.194,
+   "end": 134.514,
+   "satz": 24
+  },
+  {
+   "word": "people",
+   "start": 134.614,
+   "end": 134.915,
+   "satz": 24
+  },
+  {
+   "word": "began",
+   "start": 135.015,
+   "end": 135.275,
+   "satz": 24
+  },
+  {
+   "word": "to",
+   "start": 135.335,
+   "end": 135.395,
+   "satz": 24
+  },
+  {
+   "word": "ask",
+   "start": 135.535,
+   "end": 135.675,
+   "satz": 24
+  },
+  {
+   "word": "why",
+   "start": 135.856,
+   "end": 136.136,
+   "satz": 24
+  },
+  {
+   "word": "they",
+   "start": 136.256,
+   "end": 136.396,
+   "satz": 24
+  },
+  {
+   "word": "should",
+   "start": 136.436,
+   "end": 136.616,
+   "satz": 24
+  },
+  {
+   "word": "pay,",
+   "start": 136.656,
+   "end": 136.917,
+   "satz": 24
+  },
+  {
+   "word": "when",
+   "start": 137.457,
+   "end": 137.557,
+   "satz": 24
+  },
+  {
+   "word": "the",
+   "start": 137.617,
+   "end": 137.677,
+   "satz": 24
+  },
+  {
+   "word": "nobles",
+   "start": 137.757,
+   "end": 138.118,
+   "satz": 24
+  },
+  {
+   "word": "and",
+   "start": 138.218,
+   "end": 138.298,
+   "satz": 24
+  },
+  {
+   "word": "the",
+   "start": 138.338,
+   "end": 138.398,
+   "satz": 24
+  },
+  {
+   "word": "church",
+   "start": 138.458,
+   "end": 138.738,
+   "satz": 24
+  },
+  {
+   "word": "did",
+   "start": 138.839,
+   "end": 138.959,
+   "satz": 24
+  },
+  {
+   "word": "not.",
+   "start": 139.019,
+   "end": 139.259,
+   "satz": 24
+  },
+  {
+   "word": "Writers",
+   "start": 140.04,
+   "end": 140.42,
+   "satz": 25
+  },
+  {
+   "word": "of",
+   "start": 140.54,
+   "end": 140.6,
+   "satz": 25
+  },
+  {
+   "word": "the",
+   "start": 140.64,
+   "end": 140.72,
+   "satz": 25
+  },
+  {
+   "word": "Enlightenment",
+   "start": 140.801,
+   "end": 141.421,
+   "satz": 25
+  },
+  {
+   "word": "had",
+   "start": 141.521,
+   "end": 141.641,
+   "satz": 25
+  },
+  {
+   "word": "given",
+   "start": 141.701,
+   "end": 141.902,
+   "satz": 25
+  },
+  {
+   "word": "them",
+   "start": 141.942,
+   "end": 142.042,
+   "satz": 25
+  },
+  {
+   "word": "the",
+   "start": 142.102,
+   "end": 142.162,
+   "satz": 25
+  },
+  {
+   "word": "words:",
+   "start": 142.222,
+   "end": 142.542,
+   "satz": 25
+  },
+  {
+   "word": "power",
+   "start": 143.163,
+   "end": 143.503,
+   "satz": 25
+  },
+  {
+   "word": "should",
+   "start": 143.583,
+   "end": 143.763,
+   "satz": 25
+  },
+  {
+   "word": "come",
+   "start": 143.844,
+   "end": 144.064,
+   "satz": 25
+  },
+  {
+   "word": "from",
+   "start": 144.184,
+   "end": 144.304,
+   "satz": 25
+  },
+  {
+   "word": "the",
+   "start": 144.384,
+   "end": 144.444,
+   "satz": 25
+  },
+  {
+   "word": "people.",
+   "start": 144.544,
+   "end": 144.865,
+   "satz": 25
+  },
+  {
+   "word": "On",
+   "start": 146.086,
+   "end": 146.126,
+   "satz": 26
+  },
+  {
+   "word": "the",
+   "start": 146.186,
+   "end": 146.266,
+   "satz": 26
+  },
+  {
+   "word": "fifth",
+   "start": 146.346,
+   "end": 146.586,
+   "satz": 26
+  },
+  {
+   "word": "of",
+   "start": 146.666,
+   "end": 146.726,
+   "satz": 26
+  },
+  {
+   "word": "May",
+   "start": 146.827,
+   "end": 147.027,
+   "satz": 26
+  },
+  {
+   "word": "1789,",
+   "start": 147.487,
+   "end": 148.548,
+   "satz": 26
+  },
+  {
+   "word": "the",
+   "start": 149.029,
+   "end": 149.129,
+   "satz": 26
+  },
+  {
+   "word": "Estates-General",
+   "start": 149.209,
+   "end": 150.01,
+   "satz": 26
+  },
+  {
+   "word": "opened",
+   "start": 150.21,
+   "end": 150.47,
+   "satz": 26
+  },
+  {
+   "word": "at",
+   "start": 150.63,
+   "end": 150.67,
+   "satz": 26
+  },
+  {
+   "word": "the",
+   "start": 150.71,
+   "end": 150.79,
+   "satz": 26
+  },
+  {
+   "word": "palace",
+   "start": 150.851,
+   "end": 151.211,
+   "satz": 26
+  },
+  {
+   "word": "of",
+   "start": 151.271,
+   "end": 151.311,
+   "satz": 26
+  },
+  {
+   "word": "Versailles.",
+   "start": 151.371,
+   "end": 151.872,
+   "satz": 26
+  },
+  {
+   "word": "Each",
+   "start": 152.512,
+   "end": 152.672,
+   "satz": 27
+  },
+  {
+   "word": "estate",
+   "start": 152.772,
+   "end": 153.153,
+   "satz": 27
+  },
+  {
+   "word": "had",
+   "start": 153.253,
+   "end": 153.373,
+   "satz": 27
+  },
+  {
+   "word": "just",
+   "start": 153.433,
+   "end": 153.593,
+   "satz": 27
+  },
+  {
+   "word": "1",
+   "start": 153.813,
+   "end": 153.914,
+   "satz": 27
+  },
+  {
+   "word": "vote,",
+   "start": 154.014,
+   "end": 154.254,
+   "satz": 27
+  },
+  {
+   "word": "so",
+   "start": 154.754,
+   "end": 154.855,
+   "satz": 27
+  },
+  {
+   "word": "the",
+   "start": 154.935,
+   "end": 154.995,
+   "satz": 27
+  },
+  {
+   "word": "clergy",
+   "start": 155.075,
+   "end": 155.455,
+   "satz": 27
+  },
+  {
+   "word": "and",
+   "start": 155.575,
+   "end": 155.655,
+   "satz": 27
+  },
+  {
+   "word": "the",
+   "start": 155.695,
+   "end": 155.755,
+   "satz": 27
+  },
+  {
+   "word": "nobles",
+   "start": 155.836,
+   "end": 156.176,
+   "satz": 27
+  },
+  {
+   "word": "could",
+   "start": 156.256,
+   "end": 156.396,
+   "satz": 27
+  },
+  {
+   "word": "always",
+   "start": 156.536,
+   "end": 156.796,
+   "satz": 27
+  },
+  {
+   "word": "win,",
+   "start": 156.877,
+   "end": 157.057,
+   "satz": 27
+  },
+  {
+   "word": "2",
+   "start": 157.337,
+   "end": 157.457,
+   "satz": 27
+  },
+  {
+   "word": "to",
+   "start": 157.537,
+   "end": 157.597,
+   "satz": 27
+  },
+  {
+   "word": "1.",
+   "start": 157.757,
+   "end": 157.858,
+   "satz": 27
+  },
+  {
+   "word": "What",
+   "start": 159.739,
+   "end": 159.88,
+   "satz": 28
+  },
+  {
+   "word": "could",
+   "start": 159.96,
+   "end": 160.06,
+   "satz": 28
+  },
+  {
+   "word": "the",
+   "start": 160.1,
+   "end": 160.18,
+   "satz": 28
+  },
+  {
+   "word": "Third",
+   "start": 160.28,
+   "end": 160.48,
+   "satz": 28
+  },
+  {
+   "word": "Estate",
+   "start": 160.56,
+   "end": 160.861,
+   "satz": 28
+  },
+  {
+   "word": "do?",
+   "start": 160.941,
+   "end": 161.081,
+   "satz": 28
+  },
+  {
+   "word": "On",
+   "start": 162.402,
+   "end": 162.462,
+   "satz": 29
+  },
+  {
+   "word": "the",
+   "start": 162.502,
+   "end": 162.602,
+   "satz": 29
+  },
+  {
+   "word": "seventeenth",
+   "start": 162.662,
+   "end": 163.203,
+   "satz": 29
+  },
+  {
+   "word": "of",
+   "start": 163.243,
+   "end": 163.303,
+   "satz": 29
+  },
+  {
+   "word": "June,",
+   "start": 163.383,
+   "end": 163.643,
+   "satz": 29
+  },
+  {
+   "word": "its",
+   "start": 164.124,
+   "end": 164.244,
+   "satz": 29
+  },
+  {
+   "word": "deputies",
+   "start": 164.344,
+   "end": 164.824,
+   "satz": 29
+  },
+  {
+   "word": "declared",
+   "start": 164.925,
+   "end": 165.325,
+   "satz": 29
+  },
+  {
+   "word": "themselves",
+   "start": 165.365,
+   "end": 165.825,
+   "satz": 29
+  },
+  {
+   "word": "the",
+   "start": 165.926,
+   "end": 166.026,
+   "satz": 29
+  },
+  {
+   "word": "National",
+   "start": 166.146,
+   "end": 166.606,
+   "satz": 29
+  },
+  {
+   "word": "Assembly,",
+   "start": 166.746,
+   "end": 167.207,
+   "satz": 29
+  },
+  {
+   "word": "the",
+   "start": 167.647,
+   "end": 167.747,
+   "satz": 29
+  },
+  {
+   "word": "voice",
+   "start": 167.848,
+   "end": 168.148,
+   "satz": 29
+  },
+  {
+   "word": "of",
+   "start": 168.288,
+   "end": 168.348,
+   "satz": 29
+  },
+  {
+   "word": "the",
+   "start": 168.408,
+   "end": 168.468,
+   "satz": 29
+  },
+  {
+   "word": "nation.",
+   "start": 168.528,
+   "end": 168.849,
+   "satz": 29
+  },
+  {
+   "word": "3",
+   "start": 170.33,
+   "end": 170.55,
+   "satz": 30
+  },
+  {
+   "word": "days",
+   "start": 170.59,
+   "end": 170.77,
+   "satz": 30
+  },
+  {
+   "word": "later,",
+   "start": 170.83,
+   "end": 171.091,
+   "satz": 30
+  },
+  {
+   "word": "they",
+   "start": 171.431,
+   "end": 171.531,
+   "satz": 30
+  },
+  {
+   "word": "found",
+   "start": 171.611,
+   "end": 171.811,
+   "satz": 30
+  },
+  {
+   "word": "their",
+   "start": 171.872,
+   "end": 171.992,
+   "satz": 30
+  },
+  {
+   "word": "hall",
+   "start": 172.052,
+   "end": 172.252,
+   "satz": 30
+  },
+  {
+   "word": "locked,",
+   "start": 172.332,
+   "end": 172.652,
+   "satz": 30
+  },
+  {
+   "word": "so",
+   "start": 173.033,
+   "end": 173.113,
+   "satz": 30
+  },
+  {
+   "word": "they",
+   "start": 173.173,
+   "end": 173.273,
+   "satz": 30
+  },
+  {
+   "word": "crowded",
+   "start": 173.373,
+   "end": 173.693,
+   "satz": 30
+  },
+  {
+   "word": "into",
+   "start": 173.813,
+   "end": 173.994,
+   "satz": 30
+  },
+  {
+   "word": "an",
+   "start": 174.074,
+   "end": 174.114,
+   "satz": 30
+  },
+  {
+   "word": "indoor",
+   "start": 174.254,
+   "end": 174.574,
+   "satz": 30
+  },
+  {
+   "word": "tennis",
+   "start": 174.674,
+   "end": 174.995,
+   "satz": 30
+  },
+  {
+   "word": "court.",
+   "start": 175.035,
+   "end": 175.235,
+   "satz": 30
+  },
+  {
+   "word": "There",
+   "start": 176.436,
+   "end": 176.636,
+   "satz": 31
+  },
+  {
+   "word": "they",
+   "start": 176.696,
+   "end": 176.836,
+   "satz": 31
+  },
+  {
+   "word": "swore",
+   "start": 176.957,
+   "end": 177.297,
+   "satz": 31
+  },
+  {
+   "word": "not",
+   "start": 177.417,
+   "end": 177.617,
+   "satz": 31
+  },
+  {
+   "word": "to",
+   "start": 177.657,
+   "end": 177.737,
+   "satz": 31
+  },
+  {
+   "word": "go",
+   "start": 177.797,
+   "end": 177.898,
+   "satz": 31
+  },
+  {
+   "word": "home",
+   "start": 178.018,
+   "end": 178.238,
+   "satz": 31
+  },
+  {
+   "word": "until",
+   "start": 178.418,
+   "end": 178.658,
+   "satz": 31
+  },
+  {
+   "word": "France",
+   "start": 178.758,
+   "end": 179.079,
+   "satz": 31
+  },
+  {
+   "word": "had",
+   "start": 179.139,
+   "end": 179.259,
+   "satz": 31
+  },
+  {
+   "word": "a",
+   "start": 179.339,
+   "end": 179.359,
+   "satz": 31
+  },
+  {
+   "word": "constitution,",
+   "start": 179.419,
+   "end": 180.12,
+   "satz": 31
+  },
+  {
+   "word": "a",
+   "start": 180.62,
+   "end": 180.64,
+   "satz": 31
+  },
+  {
+   "word": "written",
+   "start": 180.74,
+   "end": 181.001,
+   "satz": 31
+  },
+  {
+   "word": "set",
+   "start": 181.101,
+   "end": 181.261,
+   "satz": 31
+  },
+  {
+   "word": "of",
+   "start": 181.301,
+   "end": 181.341,
+   "satz": 31
+  },
+  {
+   "word": "rules.",
+   "start": 181.421,
+   "end": 181.741,
+   "satz": 31
+  },
+  {
+   "word": "Now",
+   "start": 182.903,
+   "end": 183.103,
+   "satz": 32
+  },
+  {
+   "word": "everything",
+   "start": 183.423,
+   "end": 183.863,
+   "satz": 32
+  },
+  {
+   "word": "depended",
+   "start": 183.944,
+   "end": 184.404,
+   "satz": 32
+  },
+  {
+   "word": "on",
+   "start": 184.564,
+   "end": 184.604,
+   "satz": 32
+  },
+  {
+   "word": "the",
+   "start": 184.664,
+   "end": 184.744,
+   "satz": 32
+  },
+  {
+   "word": "king.",
+   "start": 184.824,
+   "end": 185.085,
+   "satz": 32
+  },
+  {
+   "word": "In",
+   "start": 186.666,
+   "end": 186.706,
+   "satz": 33
+  },
+  {
+   "word": "early",
+   "start": 186.846,
+   "end": 187.067,
+   "satz": 33
+  },
+  {
+   "word": "July,",
+   "start": 187.127,
+   "end": 187.507,
+   "satz": 33
+  },
+  {
+   "word": "Louis",
+   "start": 187.908,
+   "end": 188.168,
+   "satz": 33
+  },
+  {
+   "word": "brought",
+   "start": 188.228,
+   "end": 188.428,
+   "satz": 33
+  },
+  {
+   "word": "thousands",
+   "start": 188.608,
+   "end": 189.089,
+   "satz": 33
+  },
+  {
+   "word": "of",
+   "start": 189.129,
+   "end": 189.189,
+   "satz": 33
+  },
+  {
+   "word": "soldiers",
+   "start": 189.289,
+   "end": 189.689,
+   "satz": 33
+  },
+  {
+   "word": "close",
+   "start": 189.769,
+   "end": 189.99,
+   "satz": 33
+  },
+  {
+   "word": "to",
+   "start": 190.05,
+   "end": 190.09,
+   "satz": 33
+  },
+  {
+   "word": "Paris.",
+   "start": 190.15,
+   "end": 190.47,
+   "satz": 33
+  },
+  {
+   "word": "It",
+   "start": 191.531,
+   "end": 191.571,
+   "satz": 34
+  },
+  {
+   "word": "looked",
+   "start": 191.631,
+   "end": 191.851,
+   "satz": 34
+  },
+  {
+   "word": "as",
+   "start": 191.891,
+   "end": 191.932,
+   "satz": 34
+  },
+  {
+   "word": "if",
+   "start": 192.012,
+   "end": 192.072,
+   "satz": 34
+  },
+  {
+   "word": "the",
+   "start": 192.112,
+   "end": 192.212,
+   "satz": 34
+  },
+  {
+   "word": "Assembly",
+   "start": 192.272,
+   "end": 192.652,
+   "satz": 34
+  },
+  {
+   "word": "would",
+   "start": 192.692,
+   "end": 192.812,
+   "satz": 34
+  },
+  {
+   "word": "be",
+   "start": 192.852,
+   "end": 192.913,
+   "satz": 34
+  },
+  {
+   "word": "crushed.",
+   "start": 192.973,
+   "end": 193.333,
+   "satz": 34
+  },
+  {
+   "word": "But",
+   "start": 194.374,
+   "end": 194.494,
+   "satz": 35
+  },
+  {
+   "word": "the",
+   "start": 194.534,
+   "end": 194.614,
+   "satz": 35
+  },
+  {
+   "word": "people",
+   "start": 194.694,
+   "end": 194.975,
+   "satz": 35
+  },
+  {
+   "word": "of",
+   "start": 195.035,
+   "end": 195.075,
+   "satz": 35
+  },
+  {
+   "word": "Paris",
+   "start": 195.155,
+   "end": 195.515,
+   "satz": 35
+  },
+  {
+   "word": "did",
+   "start": 195.575,
+   "end": 195.695,
+   "satz": 35
+  },
+  {
+   "word": "not",
+   "start": 195.735,
+   "end": 195.875,
+   "satz": 35
+  },
+  {
+   "word": "wait.",
+   "start": 195.936,
+   "end": 196.136,
+   "satz": 35
+  },
+  {
+   "word": "They",
+   "start": 197.697,
+   "end": 197.797,
+   "satz": 36
+  },
+  {
+   "word": "needed",
+   "start": 197.837,
+   "end": 198.078,
+   "satz": 36
+  },
+  {
+   "word": "weapons,",
+   "start": 198.158,
+   "end": 198.538,
+   "satz": 36
+  },
+  {
+   "word": "and",
+   "start": 198.939,
+   "end": 199.019,
+   "satz": 36
+  },
+  {
+   "word": "above",
+   "start": 199.099,
+   "end": 199.339,
+   "satz": 36
+  },
+  {
+   "word": "all,",
+   "start": 199.539,
+   "end": 199.679,
+   "satz": 36
+  },
+  {
+   "word": "gunpowder.",
+   "start": 200.0,
+   "end": 200.48,
+   "satz": 36
+  },
+  {
+   "word": "On",
+   "start": 202.082,
+   "end": 202.122,
+   "satz": 37
+  },
+  {
+   "word": "the",
+   "start": 202.162,
+   "end": 202.242,
+   "satz": 37
+  },
+  {
+   "word": "fourteenth",
+   "start": 202.322,
+   "end": 202.822,
+   "satz": 37
+  },
+  {
+   "word": "of",
+   "start": 202.882,
+   "end": 202.923,
+   "satz": 37
+  },
+  {
+   "word": "July",
+   "start": 202.963,
+   "end": 203.303,
+   "satz": 37
+  },
+  {
+   "word": "1789,",
+   "start": 203.623,
+   "end": 204.664,
+   "satz": 37
+  },
+  {
+   "word": "a",
+   "start": 205.165,
+   "end": 205.185,
+   "satz": 37
+  },
+  {
+   "word": "crowd",
+   "start": 205.285,
+   "end": 205.565,
+   "satz": 37
+  },
+  {
+   "word": "marched",
+   "start": 205.765,
+   "end": 206.086,
+   "satz": 37
+  },
+  {
+   "word": "to",
+   "start": 206.146,
+   "end": 206.206,
+   "satz": 37
+  },
+  {
+   "word": "the",
+   "start": 206.266,
+   "end": 206.326,
+   "satz": 37
+  },
+  {
+   "word": "Bastille,",
+   "start": 206.386,
+   "end": 206.886,
+   "satz": 37
+  },
+  {
+   "word": "an",
+   "start": 207.347,
+   "end": 207.387,
+   "satz": 37
+  },
+  {
+   "word": "old",
+   "start": 207.587,
+   "end": 207.727,
+   "satz": 37
+  },
+  {
+   "word": "fortress",
+   "start": 207.867,
+   "end": 208.308,
+   "satz": 37
+  },
+  {
+   "word": "and",
+   "start": 208.348,
+   "end": 208.408,
+   "satz": 37
+  },
+  {
+   "word": "prison.",
+   "start": 208.468,
+   "end": 208.768,
+   "satz": 37
+  },
+  {
+   "word": "2",
+   "start": 209.489,
+   "end": 209.609,
+   "satz": 38
+  },
+  {
+   "word": "days",
+   "start": 209.669,
+   "end": 209.849,
+   "satz": 38
+  },
+  {
+   "word": "before,",
+   "start": 209.929,
+   "end": 210.27,
+   "satz": 38
+  },
+  {
+   "word": "two",
+   "start": 210.67,
+   "end": 210.81,
+   "satz": 38
+  },
+  {
+   "word": "hundred",
+   "start": 210.93,
+   "end": 211.151,
+   "satz": 38
+  },
+  {
+   "word": "and",
+   "start": 211.191,
+   "end": 211.251,
+   "satz": 38
+  },
+  {
+   "word": "fifty",
+   "start": 211.311,
+   "end": 211.551,
+   "satz": 38
+  },
+  {
+   "word": "barrels",
+   "start": 211.631,
+   "end": 211.972,
+   "satz": 38
+  },
+  {
+   "word": "of",
+   "start": 212.012,
+   "end": 212.072,
+   "satz": 38
+  },
+  {
+   "word": "gunpowder",
+   "start": 212.152,
+   "end": 212.632,
+   "satz": 38
+  },
+  {
+   "word": "had",
+   "start": 212.712,
+   "end": 212.792,
+   "satz": 38
+  },
+  {
+   "word": "been",
+   "start": 212.832,
+   "end": 212.953,
+   "satz": 38
+  },
+  {
+   "word": "moved",
+   "start": 212.993,
+   "end": 213.153,
+   "satz": 38
+  },
+  {
+   "word": "inside.",
+   "start": 213.213,
+   "end": 213.593,
+   "satz": 38
+  },
+  {
+   "word": "After",
+   "start": 214.334,
+   "end": 214.514,
+   "satz": 39
+  },
+  {
+   "word": "hours",
+   "start": 214.674,
+   "end": 215.015,
+   "satz": 39
+  },
+  {
+   "word": "of",
+   "start": 215.095,
+   "end": 215.135,
+   "satz": 39
+  },
+  {
+   "word": "fighting,",
+   "start": 215.235,
+   "end": 215.535,
+   "satz": 39
+  },
+  {
+   "word": "the",
+   "start": 215.855,
+   "end": 215.935,
+   "satz": 39
+  },
+  {
+   "word": "fortress",
+   "start": 216.016,
+   "end": 216.436,
+   "satz": 39
+  },
+  {
+   "word": "surrendered.",
+   "start": 216.476,
+   "end": 216.936,
+   "satz": 39
+  },
+  {
+   "word": "Inside,",
+   "start": 217.677,
+   "end": 218.158,
+   "satz": 40
+  },
+  {
+   "word": "the",
+   "start": 218.398,
+   "end": 218.478,
+   "satz": 40
+  },
+  {
+   "word": "crowd",
+   "start": 218.538,
+   "end": 218.778,
+   "satz": 40
+  },
+  {
+   "word": "found",
+   "start": 218.858,
+   "end": 219.039,
+   "satz": 40
+  },
+  {
+   "word": "only",
+   "start": 219.199,
+   "end": 219.359,
+   "satz": 40
+  },
+  {
+   "word": "7",
+   "start": 219.499,
+   "end": 219.799,
+   "satz": 40
+  },
+  {
+   "word": "prisoners.",
+   "start": 219.919,
+   "end": 220.32,
+   "satz": 40
+  },
+  {
+   "word": "But",
+   "start": 221.041,
+   "end": 221.141,
+   "satz": 41
+  },
+  {
+   "word": "the",
+   "start": 221.181,
+   "end": 221.241,
+   "satz": 41
+  },
+  {
+   "word": "Bastille",
+   "start": 221.301,
+   "end": 221.821,
+   "satz": 41
+  },
+  {
+   "word": "was",
+   "start": 221.962,
+   "end": 222.062,
+   "satz": 41
+  },
+  {
+   "word": "a",
+   "start": 222.142,
+   "end": 222.162,
+   "satz": 41
+  },
+  {
+   "word": "symbol",
+   "start": 222.322,
+   "end": 222.662,
+   "satz": 41
+  },
+  {
+   "word": "of",
+   "start": 222.762,
+   "end": 222.802,
+   "satz": 41
+  },
+  {
+   "word": "the",
+   "start": 222.862,
+   "end": 222.942,
+   "satz": 41
+  },
+  {
+   "word": "king's",
+   "start": 222.983,
+   "end": 223.223,
+   "satz": 41
+  },
+  {
+   "word": "power,",
+   "start": 223.263,
+   "end": 223.563,
+   "satz": 41
+  },
+  {
+   "word": "and",
+   "start": 223.943,
+   "end": 224.024,
+   "satz": 41
+  },
+  {
+   "word": "now",
+   "start": 224.104,
+   "end": 224.284,
+   "satz": 41
+  },
+  {
+   "word": "it",
+   "start": 224.424,
+   "end": 224.484,
+   "satz": 41
+  },
+  {
+   "word": "had",
+   "start": 224.524,
+   "end": 224.624,
+   "satz": 41
+  },
+  {
+   "word": "fallen.",
+   "start": 224.724,
+   "end": 225.085,
+   "satz": 41
+  },
+  {
+   "word": "The",
+   "start": 225.825,
+   "end": 225.905,
+   "satz": 42
+  },
+  {
+   "word": "king",
+   "start": 225.966,
+   "end": 226.146,
+   "satz": 42
+  },
+  {
+   "word": "pulled",
+   "start": 226.246,
+   "end": 226.466,
+   "satz": 42
+  },
+  {
+   "word": "his",
+   "start": 226.486,
+   "end": 226.566,
+   "satz": 42
+  },
+  {
+   "word": "soldiers",
+   "start": 226.626,
+   "end": 226.967,
+   "satz": 42
+  },
+  {
+   "word": "back,",
+   "start": 227.007,
+   "end": 227.227,
+   "satz": 42
+  },
+  {
+   "word": "but",
+   "start": 227.547,
+   "end": 227.627,
+   "satz": 42
+  },
+  {
+   "word": "he",
+   "start": 227.687,
+   "end": 227.747,
+   "satz": 42
+  },
+  {
+   "word": "was",
+   "start": 227.807,
+   "end": 227.907,
+   "satz": 42
+  },
+  {
+   "word": "still",
+   "start": 227.988,
+   "end": 228.248,
+   "satz": 42
+  },
+  {
+   "word": "on",
+   "start": 228.348,
+   "end": 228.388,
+   "satz": 42
+  },
+  {
+   "word": "his",
+   "start": 228.448,
+   "end": 228.528,
+   "satz": 42
+  },
+  {
+   "word": "throne.",
+   "start": 228.588,
+   "end": 228.868,
+   "satz": 42
+  },
+  {
+   "word": "So",
+   "start": 229.609,
+   "end": 229.749,
+   "satz": 43
+  },
+  {
+   "word": "was",
+   "start": 229.969,
+   "end": 230.09,
+   "satz": 43
+  },
+  {
+   "word": "this",
+   "start": 230.13,
+   "end": 230.27,
+   "satz": 43
+  },
+  {
+   "word": "the",
+   "start": 230.33,
+   "end": 230.43,
+   "satz": 43
+  },
+  {
+   "word": "end",
+   "start": 230.59,
+   "end": 230.73,
+   "satz": 43
+  },
+  {
+   "word": "of",
+   "start": 230.81,
+   "end": 230.85,
+   "satz": 43
+  },
+  {
+   "word": "the",
+   "start": 230.89,
+   "end": 230.95,
+   "satz": 43
+  },
+  {
+   "word": "monarchy?",
+   "start": 230.991,
+   "end": 231.391,
+   "satz": 43
+  },
+  {
+   "word": "Not",
+   "start": 232.172,
+   "end": 232.312,
+   "satz": 44
+  },
+  {
+   "word": "even",
+   "start": 232.372,
+   "end": 232.512,
+   "satz": 44
+  },
+  {
+   "word": "close.",
+   "start": 232.612,
+   "end": 232.932,
+   "satz": 44
+  },
+  {
+   "word": "Most",
+   "start": 234.974,
+   "end": 235.195,
+   "satz": 45
+  },
+  {
+   "word": "people",
+   "start": 235.295,
+   "end": 235.555,
+   "satz": 45
+  },
+  {
+   "word": "still",
+   "start": 235.655,
+   "end": 235.915,
+   "satz": 45
+  },
+  {
+   "word": "wanted",
+   "start": 236.056,
+   "end": 236.416,
+   "satz": 45
+  },
+  {
+   "word": "a",
+   "start": 236.496,
+   "end": 236.516,
+   "satz": 45
+  },
+  {
+   "word": "king,",
+   "start": 236.576,
+   "end": 236.776,
+   "satz": 45
+  },
+  {
+   "word": "but",
+   "start": 237.097,
+   "end": 237.197,
+   "satz": 45
+  },
+  {
+   "word": "one",
+   "start": 237.357,
+   "end": 237.457,
+   "satz": 45
+  },
+  {
+   "word": "who",
+   "start": 237.497,
+   "end": 237.597,
+   "satz": 45
+  },
+  {
+   "word": "had",
+   "start": 237.717,
+   "end": 237.977,
+   "satz": 45
+  },
+  {
+   "word": "to",
+   "start": 238.058,
+   "end": 238.138,
+   "satz": 45
+  },
+  {
+   "word": "follow",
+   "start": 238.238,
+   "end": 238.518,
+   "satz": 45
+  },
+  {
+   "word": "the",
+   "start": 238.578,
+   "end": 238.658,
+   "satz": 45
+  },
+  {
+   "word": "law.",
+   "start": 238.718,
+   "end": 238.938,
+   "satz": 45
+  },
+  {
+   "word": "In",
+   "start": 239.699,
+   "end": 239.759,
+   "satz": 46
+  },
+  {
+   "word": "August,",
+   "start": 239.919,
+   "end": 240.2,
+   "satz": 46
+  },
+  {
+   "word": "the",
+   "start": 240.48,
+   "end": 240.58,
+   "satz": 46
+  },
+  {
+   "word": "Assembly",
+   "start": 240.64,
+   "end": 241.021,
+   "satz": 46
+  },
+  {
+   "word": "ended",
+   "start": 241.261,
+   "end": 241.461,
+   "satz": 46
+  },
+  {
+   "word": "the",
+   "start": 241.521,
+   "end": 241.601,
+   "satz": 46
+  },
+  {
+   "word": "privileges",
+   "start": 241.661,
+   "end": 242.122,
+   "satz": 46
+  },
+  {
+   "word": "of",
+   "start": 242.222,
+   "end": 242.262,
+   "satz": 46
+  },
+  {
+   "word": "the",
+   "start": 242.322,
+   "end": 242.402,
+   "satz": 46
+  },
+  {
+   "word": "nobles",
+   "start": 242.462,
+   "end": 242.762,
+   "satz": 46
+  },
+  {
+   "word": "and",
+   "start": 242.842,
+   "end": 242.902,
+   "satz": 46
+  },
+  {
+   "word": "the",
+   "start": 242.942,
+   "end": 243.003,
+   "satz": 46
+  },
+  {
+   "word": "church.",
+   "start": 243.043,
+   "end": 243.323,
+   "satz": 46
+  },
+  {
+   "word": "Then",
+   "start": 244.104,
+   "end": 244.244,
+   "satz": 47
+  },
+  {
+   "word": "it",
+   "start": 244.324,
+   "end": 244.384,
+   "satz": 47
+  },
+  {
+   "word": "published",
+   "start": 244.464,
+   "end": 244.804,
+   "satz": 47
+  },
+  {
+   "word": "the",
+   "start": 244.844,
+   "end": 244.924,
+   "satz": 47
+  },
+  {
+   "word": "Declaration",
+   "start": 245.025,
+   "end": 245.665,
+   "satz": 47
+  },
+  {
+   "word": "of",
+   "start": 245.785,
+   "end": 245.825,
+   "satz": 47
+  },
+  {
+   "word": "the",
+   "start": 245.885,
+   "end": 245.965,
+   "satz": 47
+  },
+  {
+   "word": "Rights",
+   "start": 246.066,
+   "end": 246.326,
+   "satz": 47
+  },
+  {
+   "word": "of",
+   "start": 246.386,
+   "end": 246.446,
+   "satz": 47
+  },
+  {
+   "word": "Man.",
+   "start": 246.526,
+   "end": 246.746,
+   "satz": 47
+  },
+  {
+   "word": "Its",
+   "start": 247.587,
+   "end": 247.687,
+   "satz": 48
+  },
+  {
+   "word": "first",
+   "start": 247.767,
+   "end": 247.987,
+   "satz": 48
+  },
+  {
+   "word": "article",
+   "start": 248.108,
+   "end": 248.388,
+   "satz": 48
+  },
+  {
+   "word": "says",
+   "start": 248.468,
+   "end": 248.648,
+   "satz": 48
+  },
+  {
+   "word": "that",
+   "start": 248.728,
+   "end": 248.848,
+   "satz": 48
+  },
+  {
+   "word": "men",
+   "start": 248.928,
+   "end": 249.089,
+   "satz": 48
+  },
+  {
+   "word": "are",
+   "start": 249.229,
+   "end": 249.309,
+   "satz": 48
+  },
+  {
+   "word": "born",
+   "start": 249.409,
+   "end": 249.709,
+   "satz": 48
+  },
+  {
+   "word": "and",
+   "start": 249.889,
+   "end": 249.969,
+   "satz": 48
+  },
+  {
+   "word": "remain",
+   "start": 250.03,
+   "end": 250.41,
+   "satz": 48
+  },
+  {
+   "word": "free",
+   "start": 250.65,
+   "end": 250.89,
+   "satz": 48
+  },
+  {
+   "word": "and",
+   "start": 251.071,
+   "end": 251.131,
+   "satz": 48
+  },
+  {
+   "word": "equal",
+   "start": 251.311,
+   "end": 251.571,
+   "satz": 48
+  },
+  {
+   "word": "in",
+   "start": 251.691,
+   "end": 251.731,
+   "satz": 48
+  },
+  {
+   "word": "rights.",
+   "start": 251.831,
+   "end": 252.112,
+   "satz": 48
+  },
+  {
+   "word": "But",
+   "start": 252.872,
+   "end": 252.972,
+   "satz": 49
+  },
+  {
+   "word": "words",
+   "start": 253.093,
+   "end": 253.393,
+   "satz": 49
+  },
+  {
+   "word": "did",
+   "start": 253.473,
+   "end": 253.593,
+   "satz": 49
+  },
+  {
+   "word": "not",
+   "start": 253.653,
+   "end": 253.793,
+   "satz": 49
+  },
+  {
+   "word": "fill",
+   "start": 253.933,
+   "end": 254.154,
+   "satz": 49
+  },
+  {
+   "word": "empty",
+   "start": 254.294,
+   "end": 254.494,
+   "satz": 49
+  },
+  {
+   "word": "stomachs.",
+   "start": 254.574,
+   "end": 254.934,
+   "satz": 49
+  },
+  {
+   "word": "On",
+   "start": 255.755,
+   "end": 255.795,
+   "satz": 50
+  },
+  {
+   "word": "the",
+   "start": 255.855,
+   "end": 255.935,
+   "satz": 50
+  },
+  {
+   "word": "fifth",
+   "start": 255.995,
+   "end": 256.216,
+   "satz": 50
+  },
+  {
+   "word": "of",
+   "start": 256.276,
+   "end": 256.316,
+   "satz": 50
+  },
+  {
+   "word": "October",
+   "start": 256.396,
+   "end": 256.816,
+   "satz": 50
+  },
+  {
+   "word": "1789,",
+   "start": 256.996,
+   "end": 257.957,
+   "satz": 50
+  },
+  {
+   "word": "thousands",
+   "start": 258.478,
+   "end": 258.978,
+   "satz": 50
+  },
+  {
+   "word": "of",
+   "start": 259.039,
+   "end": 259.079,
+   "satz": 50
+  },
+  {
+   "word": "market",
+   "start": 259.159,
+   "end": 259.439,
+   "satz": 50
+  },
+  {
+   "word": "women",
+   "start": 259.499,
+   "end": 259.699,
+   "satz": 50
+  },
+  {
+   "word": "walked",
+   "start": 259.819,
+   "end": 260.019,
+   "satz": 50
+  },
+  {
+   "word": "about",
+   "start": 260.06,
+   "end": 260.24,
+   "satz": 50
+  },
+  {
+   "word": "20",
+   "start": 260.36,
+   "end": 260.7,
+   "satz": 50
+  },
+  {
+   "word": "kilometres",
+   "start": 260.78,
+   "end": 261.341,
+   "satz": 50
+  },
+  {
+   "word": "in",
+   "start": 261.421,
+   "end": 261.461,
+   "satz": 50
+  },
+  {
+   "word": "the",
+   "start": 261.521,
+   "end": 261.581,
+   "satz": 50
+  },
+  {
+   "word": "rain,",
+   "start": 261.621,
+   "end": 261.841,
+   "satz": 50
+  },
+  {
+   "word": "from",
+   "start": 262.142,
+   "end": 262.262,
+   "satz": 50
+  },
+  {
+   "word": "Paris",
+   "start": 262.322,
+   "end": 262.682,
+   "satz": 50
+  },
+  {
+   "word": "to",
+   "start": 262.782,
+   "end": 262.862,
+   "satz": 50
+  },
+  {
+   "word": "Versailles.",
+   "start": 262.902,
+   "end": 263.383,
+   "satz": 50
+  },
+  {
+   "word": "They",
+   "start": 264.064,
+   "end": 264.184,
+   "satz": 51
+  },
+  {
+   "word": "demanded",
+   "start": 264.244,
+   "end": 264.644,
+   "satz": 51
+  },
+  {
+   "word": "bread,",
+   "start": 264.724,
+   "end": 264.964,
+   "satz": 51
+  },
+  {
+   "word": "and",
+   "start": 265.405,
+   "end": 265.485,
+   "satz": 51
+  },
+  {
+   "word": "the",
+   "start": 265.525,
+   "end": 265.585,
+   "satz": 51
+  },
+  {
+   "word": "next",
+   "start": 265.625,
+   "end": 265.805,
+   "satz": 51
+  },
+  {
+   "word": "day,",
+   "start": 265.845,
+   "end": 266.025,
+   "satz": 51
+  },
+  {
+   "word": "the",
+   "start": 266.126,
+   "end": 266.226,
+   "satz": 51
+  },
+  {
+   "word": "king",
+   "start": 266.266,
+   "end": 266.466,
+   "satz": 51
+  },
+  {
+   "word": "and",
+   "start": 266.586,
+   "end": 266.666,
+   "satz": 51
+  },
+  {
+   "word": "his",
+   "start": 266.706,
+   "end": 266.786,
+   "satz": 51
+  },
+  {
+   "word": "family",
+   "start": 266.846,
+   "end": 267.187,
+   "satz": 51
+  },
+  {
+   "word": "had",
+   "start": 267.267,
+   "end": 267.387,
+   "satz": 51
+  },
+  {
+   "word": "to",
+   "start": 267.427,
+   "end": 267.487,
+   "satz": 51
+  },
+  {
+   "word": "go",
+   "start": 267.527,
+   "end": 267.627,
+   "satz": 51
+  },
+  {
+   "word": "with",
+   "start": 267.747,
+   "end": 267.907,
+   "satz": 51
+  },
+  {
+   "word": "them",
+   "start": 267.947,
+   "end": 268.068,
+   "satz": 51
+  },
+  {
+   "word": "to",
+   "start": 268.168,
+   "end": 268.248,
+   "satz": 51
+  },
+  {
+   "word": "Paris.",
+   "start": 268.288,
+   "end": 268.608,
+   "satz": 51
+  },
+  {
+   "word": "On",
+   "start": 269.449,
+   "end": 269.489,
+   "satz": 52
+  },
+  {
+   "word": "the",
+   "start": 269.549,
+   "end": 269.629,
+   "satz": 52
+  },
+  {
+   "word": "road,",
+   "start": 269.689,
+   "end": 269.909,
+   "satz": 52
+  },
+  {
+   "word": "the",
+   "start": 270.009,
+   "end": 270.09,
+   "satz": 52
+  },
+  {
+   "word": "crowd",
+   "start": 270.13,
+   "end": 270.35,
+   "satz": 52
+  },
+  {
+   "word": "sang",
+   "start": 270.45,
+   "end": 270.67,
+   "satz": 52
+  },
+  {
+   "word": "that",
+   "start": 270.71,
+   "end": 270.81,
+   "satz": 52
+  },
+  {
+   "word": "they",
+   "start": 270.85,
+   "end": 270.93,
+   "satz": 52
+  },
+  {
+   "word": "were",
+   "start": 270.97,
+   "end": 271.091,
+   "satz": 52
+  },
+  {
+   "word": "bringing",
+   "start": 271.151,
+   "end": 271.411,
+   "satz": 52
+  },
+  {
+   "word": "home",
+   "start": 271.491,
+   "end": 271.671,
+   "satz": 52
+  },
+  {
+   "word": "the",
+   "start": 271.751,
+   "end": 271.831,
+   "satz": 52
+  },
+  {
+   "word": "baker,",
+   "start": 271.891,
+   "end": 272.192,
+   "satz": 52
+  },
+  {
+   "word": "the",
+   "start": 272.412,
+   "end": 272.492,
+   "satz": 52
+  },
+  {
+   "word": "baker's",
+   "start": 272.532,
+   "end": 272.832,
+   "satz": 52
+  },
+  {
+   "word": "wife",
+   "start": 272.892,
+   "end": 273.113,
+   "satz": 52
+  },
+  {
+   "word": "and",
+   "start": 273.273,
+   "end": 273.353,
+   "satz": 52
+  },
+  {
+   "word": "the",
+   "start": 273.373,
+   "end": 273.433,
+   "satz": 52
+  },
+  {
+   "word": "baker's",
+   "start": 273.473,
+   "end": 273.753,
+   "satz": 52
+  },
+  {
+   "word": "boy.",
+   "start": 273.793,
+   "end": 273.993,
+   "satz": 52
+  },
+  {
+   "word": "From",
+   "start": 274.794,
+   "end": 274.914,
+   "satz": 53
+  },
+  {
+   "word": "now",
+   "start": 274.954,
+   "end": 275.095,
+   "satz": 53
+  },
+  {
+   "word": "on,",
+   "start": 275.295,
+   "end": 275.375,
+   "satz": 53
+  },
+  {
+   "word": "the",
+   "start": 275.535,
+   "end": 275.615,
+   "satz": 53
+  },
+  {
+   "word": "king",
+   "start": 275.655,
+   "end": 275.835,
+   "satz": 53
+  },
+  {
+   "word": "lived",
+   "start": 275.935,
+   "end": 276.176,
+   "satz": 53
+  },
+  {
+   "word": "in",
+   "start": 276.236,
+   "end": 276.276,
+   "satz": 53
+  },
+  {
+   "word": "the",
+   "start": 276.336,
+   "end": 276.396,
+   "satz": 53
+  },
+  {
+   "word": "Tuileries",
+   "start": 276.456,
+   "end": 276.896,
+   "satz": 53
+  },
+  {
+   "word": "palace",
+   "start": 276.936,
+   "end": 277.237,
+   "satz": 53
+  },
+  {
+   "word": "in",
+   "start": 277.277,
+   "end": 277.317,
+   "satz": 53
+  },
+  {
+   "word": "Paris,",
+   "start": 277.377,
+   "end": 277.657,
+   "satz": 53
+  },
+  {
+   "word": "watched",
+   "start": 277.997,
+   "end": 278.278,
+   "satz": 53
+  },
+  {
+   "word": "by",
+   "start": 278.358,
+   "end": 278.438,
+   "satz": 53
+  },
+  {
+   "word": "the",
+   "start": 278.498,
+   "end": 278.558,
+   "satz": 53
+  },
+  {
+   "word": "people.",
+   "start": 278.598,
+   "end": 278.878,
+   "satz": 53
+  },
+  {
+   "word": "He",
+   "start": 279.719,
+   "end": 279.799,
+   "satz": 54
+  },
+  {
+   "word": "was",
+   "start": 279.839,
+   "end": 279.939,
+   "satz": 54
+  },
+  {
+   "word": "still",
+   "start": 279.999,
+   "end": 280.2,
+   "satz": 54
+  },
+  {
+   "word": "king,",
+   "start": 280.26,
+   "end": 280.48,
+   "satz": 54
+  },
+  {
+   "word": "but",
+   "start": 280.8,
+   "end": 280.9,
+   "satz": 54
+  },
+  {
+   "word": "he",
+   "start": 280.96,
+   "end": 281.02,
+   "satz": 54
+  },
+  {
+   "word": "felt",
+   "start": 281.121,
+   "end": 281.281,
+   "satz": 54
+  },
+  {
+   "word": "like",
+   "start": 281.361,
+   "end": 281.481,
+   "satz": 54
+  },
+  {
+   "word": "a",
+   "start": 281.541,
+   "end": 281.561,
+   "satz": 54
+  },
+  {
+   "word": "prisoner.",
+   "start": 281.621,
+   "end": 281.981,
+   "satz": 54
+  },
+  {
+   "word": "And",
+   "start": 282.742,
+   "end": 282.822,
+   "satz": 55
+  },
+  {
+   "word": "a",
+   "start": 282.882,
+   "end": 282.902,
+   "satz": 55
+  },
+  {
+   "word": "prisoner",
+   "start": 282.982,
+   "end": 283.363,
+   "satz": 55
+  },
+  {
+   "word": "starts",
+   "start": 283.523,
+   "end": 283.763,
+   "satz": 55
+  },
+  {
+   "word": "to",
+   "start": 283.823,
+   "end": 283.903,
+   "satz": 55
+  },
+  {
+   "word": "think",
+   "start": 284.023,
+   "end": 284.204,
+   "satz": 55
+  },
+  {
+   "word": "about",
+   "start": 284.364,
+   "end": 284.584,
+   "satz": 55
+  },
+  {
+   "word": "escape.",
+   "start": 284.724,
+   "end": 285.105,
+   "satz": 55
+  },
+  {
+   "word": "Which",
+   "start": 287.066,
+   "end": 287.207,
+   "satz": 56
+  },
+  {
+   "word": "brings",
+   "start": 287.287,
+   "end": 287.487,
+   "satz": 56
+  },
+  {
+   "word": "us",
+   "start": 287.547,
+   "end": 287.627,
+   "satz": 56
+  },
+  {
+   "word": "back",
+   "start": 287.687,
+   "end": 287.867,
+   "satz": 56
+  },
+  {
+   "word": "to",
+   "start": 287.947,
+   "end": 288.007,
+   "satz": 56
+  },
+  {
+   "word": "that",
+   "start": 288.047,
+   "end": 288.188,
+   "satz": 56
+  },
+  {
+   "word": "night",
+   "start": 288.328,
+   "end": 288.508,
+   "satz": 56
+  },
+  {
+   "word": "in",
+   "start": 288.608,
+   "end": 288.648,
+   "satz": 56
+  },
+  {
+   "word": "June",
+   "start": 288.768,
+   "end": 289.048,
+   "satz": 56
+  },
+  {
+   "word": "1791.",
+   "start": 289.229,
+   "end": 290.21,
+   "satz": 56
+  },
+  {
+   "word": "The",
+   "start": 291.03,
+   "end": 291.111,
+   "satz": 57
+  },
+  {
+   "word": "plan",
+   "start": 291.171,
+   "end": 291.451,
+   "satz": 57
+  },
+  {
+   "word": "was",
+   "start": 291.511,
+   "end": 291.611,
+   "satz": 57
+  },
+  {
+   "word": "to",
+   "start": 291.651,
+   "end": 291.731,
+   "satz": 57
+  },
+  {
+   "word": "reach",
+   "start": 291.791,
+   "end": 291.931,
+   "satz": 57
+  },
+  {
+   "word": "a",
+   "start": 291.991,
+   "end": 292.031,
+   "satz": 57
+  },
+  {
+   "word": "fortress",
+   "start": 292.112,
+   "end": 292.532,
+   "satz": 57
+  },
+  {
+   "word": "near",
+   "start": 292.572,
+   "end": 292.692,
+   "satz": 57
+  },
+  {
+   "word": "the",
+   "start": 292.712,
+   "end": 292.792,
+   "satz": 57
+  },
+  {
+   "word": "eastern",
+   "start": 292.852,
+   "end": 293.133,
+   "satz": 57
+  },
+  {
+   "word": "border,",
+   "start": 293.173,
+   "end": 293.433,
+   "satz": 57
+  },
+  {
+   "word": "where",
+   "start": 293.633,
+   "end": 293.793,
+   "satz": 57
+  },
+  {
+   "word": "loyal",
+   "start": 293.833,
+   "end": 294.093,
+   "satz": 57
+  },
+  {
+   "word": "troops",
+   "start": 294.194,
+   "end": 294.434,
+   "satz": 57
+  },
+  {
+   "word": "were",
+   "start": 294.474,
+   "end": 294.594,
+   "satz": 57
+  },
+  {
+   "word": "waiting.",
+   "start": 294.634,
+   "end": 294.894,
+   "satz": 57
+  },
+  {
+   "word": "But",
+   "start": 295.755,
+   "end": 295.855,
+   "satz": 58
+  },
+  {
+   "word": "the",
+   "start": 295.895,
+   "end": 295.975,
+   "satz": 58
+  },
+  {
+   "word": "heavy",
+   "start": 296.055,
+   "end": 296.296,
+   "satz": 58
+  },
+  {
+   "word": "carriage",
+   "start": 296.416,
+   "end": 296.756,
+   "satz": 58
+  },
+  {
+   "word": "was",
+   "start": 296.796,
+   "end": 296.896,
+   "satz": 58
+  },
+  {
+   "word": "slow,",
+   "start": 296.976,
+   "end": 297.257,
+   "satz": 58
+  },
+  {
+   "word": "and",
+   "start": 297.677,
+   "end": 297.757,
+   "satz": 58
+  },
+  {
+   "word": "the",
+   "start": 297.797,
+   "end": 297.857,
+   "satz": 58
+  },
+  {
+   "word": "journey",
+   "start": 297.917,
+   "end": 298.178,
+   "satz": 58
+  },
+  {
+   "word": "fell",
+   "start": 298.258,
+   "end": 298.418,
+   "satz": 58
+  },
+  {
+   "word": "hours",
+   "start": 298.558,
+   "end": 298.918,
+   "satz": 58
+  },
+  {
+   "word": "behind",
+   "start": 298.978,
+   "end": 299.219,
+   "satz": 58
+  },
+  {
+   "word": "schedule.",
+   "start": 299.299,
+   "end": 299.659,
+   "satz": 58
+  },
+  {
+   "word": "In",
+   "start": 300.48,
+   "end": 300.52,
+   "satz": 59
+  },
+  {
+   "word": "the",
+   "start": 300.58,
+   "end": 300.64,
+   "satz": 59
+  },
+  {
+   "word": "town",
+   "start": 300.7,
+   "end": 300.9,
+   "satz": 59
+  },
+  {
+   "word": "of",
+   "start": 300.96,
+   "end": 301.0,
+   "satz": 59
+  },
+  {
+   "word": "Sainte-Menehould,",
+   "start": 301.08,
+   "end": 301.741,
+   "satz": 59
+  },
+  {
+   "word": "the",
+   "start": 302.101,
+   "end": 302.182,
+   "satz": 59
+  },
+  {
+   "word": "postmaster,",
+   "start": 302.242,
+   "end": 302.802,
+   "satz": 59
+  },
+  {
+   "word": "Jean-Baptiste",
+   "start": 302.982,
+   "end": 303.563,
+   "satz": 59
+  },
+  {
+   "word": "Drouet,",
+   "start": 303.583,
+   "end": 303.883,
+   "satz": 59
+  },
+  {
+   "word": "looked",
+   "start": 304.264,
+   "end": 304.464,
+   "satz": 59
+  },
+  {
+   "word": "closely",
+   "start": 304.564,
+   "end": 304.984,
+   "satz": 59
+  },
+  {
+   "word": "at",
+   "start": 305.084,
+   "end": 305.125,
+   "satz": 59
+  },
+  {
+   "word": "the",
+   "start": 305.165,
+   "end": 305.245,
+   "satz": 59
+  },
+  {
+   "word": "servant.",
+   "start": 305.285,
+   "end": 305.605,
+   "satz": 59
+  },
+  {
+   "word": "He",
+   "start": 306.346,
+   "end": 306.426,
+   "satz": 60
+  },
+  {
+   "word": "later",
+   "start": 306.506,
+   "end": 306.746,
+   "satz": 60
+  },
+  {
+   "word": "said",
+   "start": 306.806,
+   "end": 306.966,
+   "satz": 60
+  },
+  {
+   "word": "the",
+   "start": 307.006,
+   "end": 307.106,
+   "satz": 60
+  },
+  {
+   "word": "face",
+   "start": 307.147,
+   "end": 307.367,
+   "satz": 60
+  },
+  {
+   "word": "looked",
+   "start": 307.427,
+   "end": 307.627,
+   "satz": 60
+  },
+  {
+   "word": "just",
+   "start": 307.727,
+   "end": 307.947,
+   "satz": 60
+  },
+  {
+   "word": "like",
+   "start": 307.987,
+   "end": 308.148,
+   "satz": 60
+  },
+  {
+   "word": "the",
+   "start": 308.188,
+   "end": 308.268,
+   "satz": 60
+  },
+  {
+   "word": "king's",
+   "start": 308.308,
+   "end": 308.528,
+   "satz": 60
+  },
+  {
+   "word": "portrait",
+   "start": 308.608,
+   "end": 308.928,
+   "satz": 60
+  },
+  {
+   "word": "on",
+   "start": 308.988,
+   "end": 309.028,
+   "satz": 60
+  },
+  {
+   "word": "the",
+   "start": 309.088,
+   "end": 309.169,
+   "satz": 60
+  },
+  {
+   "word": "paper",
+   "start": 309.209,
+   "end": 309.409,
+   "satz": 60
+  },
+  {
+   "word": "money",
+   "start": 309.469,
+   "end": 309.649,
+   "satz": 60
+  },
+  {
+   "word": "in",
+   "start": 309.689,
+   "end": 309.729,
+   "satz": 60
+  },
+  {
+   "word": "his",
+   "start": 309.789,
+   "end": 309.869,
+   "satz": 60
+  },
+  {
+   "word": "pocket.",
+   "start": 309.929,
+   "end": 310.21,
+   "satz": 60
+  },
+  {
+   "word": "Drouet",
+   "start": 311.01,
+   "end": 311.311,
+   "satz": 61
+  },
+  {
+   "word": "rode",
+   "start": 311.411,
+   "end": 311.591,
+   "satz": 61
+  },
+  {
+   "word": "ahead",
+   "start": 311.631,
+   "end": 311.851,
+   "satz": 61
+  },
+  {
+   "word": "through",
+   "start": 311.911,
+   "end": 312.071,
+   "satz": 61
+  },
+  {
+   "word": "the",
+   "start": 312.111,
+   "end": 312.172,
+   "satz": 61
+  },
+  {
+   "word": "night",
+   "start": 312.232,
+   "end": 312.392,
+   "satz": 61
+  },
+  {
+   "word": "to",
+   "start": 312.432,
+   "end": 312.492,
+   "satz": 61
+  },
+  {
+   "word": "the",
+   "start": 312.552,
+   "end": 312.612,
+   "satz": 61
+  },
+  {
+   "word": "town",
+   "start": 312.652,
+   "end": 312.832,
+   "satz": 61
+  },
+  {
+   "word": "of",
+   "start": 312.892,
+   "end": 312.932,
+   "satz": 61
+  },
+  {
+   "word": "Varennes.",
+   "start": 312.972,
+   "end": 313.393,
+   "satz": 61
+  },
+  {
+   "word": "There,",
+   "start": 314.414,
+   "end": 314.634,
+   "satz": 62
+  },
+  {
+   "word": "late",
+   "start": 314.774,
+   "end": 314.954,
+   "satz": 62
+  },
+  {
+   "word": "on",
+   "start": 315.014,
+   "end": 315.054,
+   "satz": 62
+  },
+  {
+   "word": "the",
+   "start": 315.094,
+   "end": 315.175,
+   "satz": 62
+  },
+  {
+   "word": "twenty",
+   "start": 315.215,
+   "end": 315.395,
+   "satz": 62
+  },
+  {
+   "word": "first",
+   "start": 315.435,
+   "end": 315.635,
+   "satz": 62
+  },
+  {
+   "word": "of",
+   "start": 315.675,
+   "end": 315.715,
+   "satz": 62
+  },
+  {
+   "word": "June,",
+   "start": 315.775,
+   "end": 315.995,
+   "satz": 62
+  },
+  {
+   "word": "the",
+   "start": 316.176,
+   "end": 316.276,
+   "satz": 62
+  },
+  {
+   "word": "royal",
+   "start": 316.316,
+   "end": 316.536,
+   "satz": 62
+  },
+  {
+   "word": "family",
+   "start": 316.596,
+   "end": 316.876,
+   "satz": 62
+  },
+  {
+   "word": "was",
+   "start": 316.916,
+   "end": 316.996,
+   "satz": 62
+  },
+  {
+   "word": "stopped.",
+   "start": 317.056,
+   "end": 317.397,
+   "satz": 62
+  },
+  {
+   "word": "The",
+   "start": 318.117,
+   "end": 318.198,
+   "satz": 63
+  },
+  {
+   "word": "king",
+   "start": 318.238,
+   "end": 318.398,
+   "satz": 63
+  },
+  {
+   "word": "was",
+   "start": 318.458,
+   "end": 318.538,
+   "satz": 63
+  },
+  {
+   "word": "taken",
+   "start": 318.598,
+   "end": 318.818,
+   "satz": 63
+  },
+  {
+   "word": "back",
+   "start": 318.878,
+   "end": 318.998,
+   "satz": 63
+  },
+  {
+   "word": "to",
+   "start": 319.058,
+   "end": 319.118,
+   "satz": 63
+  },
+  {
+   "word": "Paris,",
+   "start": 319.159,
+   "end": 319.459,
+   "satz": 63
+  },
+  {
+   "word": "and",
+   "start": 319.699,
+   "end": 319.779,
+   "satz": 63
+  },
+  {
+   "word": "huge",
+   "start": 319.999,
+   "end": 320.22,
+   "satz": 63
+  },
+  {
+   "word": "crowds",
+   "start": 320.32,
+   "end": 320.66,
+   "satz": 63
+  },
+  {
+   "word": "watched",
+   "start": 320.7,
+   "end": 320.94,
+   "satz": 63
+  },
+  {
+   "word": "in",
+   "start": 321.0,
+   "end": 321.04,
+   "satz": 63
+  },
+  {
+   "word": "silence.",
+   "start": 321.12,
+   "end": 321.481,
+   "satz": 63
+  },
+  {
+   "word": "He",
+   "start": 322.302,
+   "end": 322.362,
+   "satz": 64
+  },
+  {
+   "word": "had",
+   "start": 322.402,
+   "end": 322.502,
+   "satz": 64
+  },
+  {
+   "word": "left",
+   "start": 322.542,
+   "end": 322.722,
+   "satz": 64
+  },
+  {
+   "word": "behind",
+   "start": 322.762,
+   "end": 323.002,
+   "satz": 64
+  },
+  {
+   "word": "a",
+   "start": 323.082,
+   "end": 323.102,
+   "satz": 64
+  },
+  {
+   "word": "letter",
+   "start": 323.142,
+   "end": 323.363,
+   "satz": 64
+  },
+  {
+   "word": "that",
+   "start": 323.403,
+   "end": 323.503,
+   "satz": 64
+  },
+  {
+   "word": "attacked",
+   "start": 323.583,
+   "end": 323.903,
+   "satz": 64
+  },
+  {
+   "word": "the",
+   "start": 323.943,
+   "end": 324.003,
+   "satz": 64
+  },
+  {
+   "word": "revolution.",
+   "start": 324.043,
+   "end": 324.504,
+   "satz": 64
+  },
+  {
+   "word": "Now",
+   "start": 325.505,
+   "end": 325.605,
+   "satz": 65
+  },
+  {
+   "word": "everyone",
+   "start": 325.865,
+   "end": 326.226,
+   "satz": 65
+  },
+  {
+   "word": "knew",
+   "start": 326.266,
+   "end": 326.386,
+   "satz": 65
+  },
+  {
+   "word": "he",
+   "start": 326.506,
+   "end": 326.566,
+   "satz": 65
+  },
+  {
+   "word": "had",
+   "start": 326.626,
+   "end": 326.726,
+   "satz": 65
+  },
+  {
+   "word": "never",
+   "start": 326.806,
+   "end": 327.026,
+   "satz": 65
+  },
+  {
+   "word": "accepted",
+   "start": 327.086,
+   "end": 327.447,
+   "satz": 65
+  },
+  {
+   "word": "it.",
+   "start": 327.527,
+   "end": 327.567,
+   "satz": 65
+  },
+  {
+   "word": "The",
+   "start": 328.348,
+   "end": 328.428,
+   "satz": 66
+  },
+  {
+   "word": "trust",
+   "start": 328.468,
+   "end": 328.708,
+   "satz": 66
+  },
+  {
+   "word": "was",
+   "start": 328.768,
+   "end": 328.848,
+   "satz": 66
+  },
+  {
+   "word": "gone,",
+   "start": 328.908,
+   "end": 329.168,
+   "satz": 66
+  },
+  {
+   "word": "but",
+   "start": 329.569,
+   "end": 329.669,
+   "satz": 66
+  },
+  {
+   "word": "France",
+   "start": 329.749,
+   "end": 330.029,
+   "satz": 66
+  },
+  {
+   "word": "still",
+   "start": 330.109,
+   "end": 330.35,
+   "satz": 66
+  },
+  {
+   "word": "had",
+   "start": 330.43,
+   "end": 330.57,
+   "satz": 66
+  },
+  {
+   "word": "a",
+   "start": 330.63,
+   "end": 330.65,
+   "satz": 66
+  },
+  {
+   "word": "king.",
+   "start": 330.71,
+   "end": 330.93,
+   "satz": 66
+  },
+  {
+   "word": "So",
+   "start": 331.771,
+   "end": 331.871,
+   "satz": 67
+  },
+  {
+   "word": "what",
+   "start": 331.971,
+   "end": 332.111,
+   "satz": 67
+  },
+  {
+   "word": "finally",
+   "start": 332.212,
+   "end": 332.512,
+   "satz": 67
+  },
+  {
+   "word": "brought",
+   "start": 332.572,
+   "end": 332.752,
+   "satz": 67
+  },
+  {
+   "word": "him",
+   "start": 332.792,
+   "end": 332.872,
+   "satz": 67
+  },
+  {
+   "word": "down?",
+   "start": 332.932,
+   "end": 333.172,
+   "satz": 67
+  },
+  {
+   "word": "The",
+   "start": 335.215,
+   "end": 335.315,
+   "satz": 68
+  },
+  {
+   "word": "answer",
+   "start": 335.455,
+   "end": 335.735,
+   "satz": 68
+  },
+  {
+   "word": "came",
+   "start": 335.815,
+   "end": 335.975,
+   "satz": 68
+  },
+  {
+   "word": "from",
+   "start": 336.015,
+   "end": 336.115,
+   "satz": 68
+  },
+  {
+   "word": "outside",
+   "start": 336.256,
+   "end": 336.636,
+   "satz": 68
+  },
+  {
+   "word": "France.",
+   "start": 336.696,
+   "end": 336.996,
+   "satz": 68
+  },
+  {
+   "word": "In",
+   "start": 337.817,
+   "end": 337.857,
+   "satz": 69
+  },
+  {
+   "word": "April",
+   "start": 338.017,
+   "end": 338.258,
+   "satz": 69
+  },
+  {
+   "word": "1792,",
+   "start": 338.318,
+   "end": 339.199,
+   "satz": 69
+  },
+  {
+   "word": "France",
+   "start": 339.599,
+   "end": 339.859,
+   "satz": 69
+  },
+  {
+   "word": "went",
+   "start": 339.919,
+   "end": 340.039,
+   "satz": 69
+  },
+  {
+   "word": "to",
+   "start": 340.079,
+   "end": 340.179,
+   "satz": 69
+  },
+  {
+   "word": "war",
+   "start": 340.24,
+   "end": 340.44,
+   "satz": 69
+  },
+  {
+   "word": "with",
+   "start": 340.52,
+   "end": 340.64,
+   "satz": 69
+  },
+  {
+   "word": "Austria,",
+   "start": 340.78,
+   "end": 341.08,
+   "satz": 69
+  },
+  {
+   "word": "the",
+   "start": 341.421,
+   "end": 341.501,
+   "satz": 69
+  },
+  {
+   "word": "home",
+   "start": 341.561,
+   "end": 341.721,
+   "satz": 69
+  },
+  {
+   "word": "country",
+   "start": 341.761,
+   "end": 342.041,
+   "satz": 69
+  },
+  {
+   "word": "of",
+   "start": 342.081,
+   "end": 342.121,
+   "satz": 69
+  },
+  {
+   "word": "Marie",
+   "start": 342.181,
+   "end": 342.402,
+   "satz": 69
+  },
+  {
+   "word": "Antoinette.",
+   "start": 342.422,
+   "end": 342.862,
+   "satz": 69
+  },
+  {
+   "word": "The",
+   "start": 343.583,
+   "end": 343.663,
+   "satz": 70
+  },
+  {
+   "word": "war",
+   "start": 343.723,
+   "end": 343.903,
+   "satz": 70
+  },
+  {
+   "word": "went",
+   "start": 343.963,
+   "end": 344.123,
+   "satz": 70
+  },
+  {
+   "word": "badly,",
+   "start": 344.163,
+   "end": 344.504,
+   "satz": 70
+  },
+  {
+   "word": "and",
+   "start": 344.804,
+   "end": 344.884,
+   "satz": 70
+  },
+  {
+   "word": "many",
+   "start": 344.944,
+   "end": 345.104,
+   "satz": 70
+  },
+  {
+   "word": "suspected",
+   "start": 345.184,
+   "end": 345.605,
+   "satz": 70
+  },
+  {
+   "word": "the",
+   "start": 345.645,
+   "end": 345.725,
+   "satz": 70
+  },
+  {
+   "word": "king",
+   "start": 345.765,
+   "end": 345.945,
+   "satz": 70
+  },
+  {
+   "word": "and",
+   "start": 346.005,
+   "end": 346.065,
+   "satz": 70
+  },
+  {
+   "word": "queen",
+   "start": 346.125,
+   "end": 346.346,
+   "satz": 70
+  },
+  {
+   "word": "of",
+   "start": 346.386,
+   "end": 346.426,
+   "satz": 70
+  },
+  {
+   "word": "helping",
+   "start": 346.506,
+   "end": 346.726,
+   "satz": 70
+  },
+  {
+   "word": "the",
+   "start": 346.766,
+   "end": 346.826,
+   "satz": 70
+  },
+  {
+   "word": "enemy.",
+   "start": 346.886,
+   "end": 347.086,
+   "satz": 70
+  },
+  {
+   "word": "In",
+   "start": 347.927,
+   "end": 347.967,
+   "satz": 71
+  },
+  {
+   "word": "July,",
+   "start": 348.027,
+   "end": 348.348,
+   "satz": 71
+  },
+  {
+   "word": "the",
+   "start": 348.488,
+   "end": 348.568,
+   "satz": 71
+  },
+  {
+   "word": "enemy",
+   "start": 348.648,
+   "end": 348.828,
+   "satz": 71
+  },
+  {
+   "word": "commander,",
+   "start": 348.888,
+   "end": 349.269,
+   "satz": 71
+  },
+  {
+   "word": "the",
+   "start": 349.409,
+   "end": 349.489,
+   "satz": 71
+  },
+  {
+   "word": "Duke",
+   "start": 349.529,
+   "end": 349.689,
+   "satz": 71
+  },
+  {
+   "word": "of",
+   "start": 349.729,
+   "end": 349.769,
+   "satz": 71
+  },
+  {
+   "word": "Brunswick,",
+   "start": 349.809,
+   "end": 350.189,
+   "satz": 71
+  },
+  {
+   "word": "threatened",
+   "start": 350.45,
+   "end": 350.73,
+   "satz": 71
+  },
+  {
+   "word": "to",
+   "start": 350.75,
+   "end": 350.81,
+   "satz": 71
+  },
+  {
+   "word": "destroy",
+   "start": 350.87,
+   "end": 351.17,
+   "satz": 71
+  },
+  {
+   "word": "Paris",
+   "start": 351.251,
+   "end": 351.551,
+   "satz": 71
+  },
+  {
+   "word": "if",
+   "start": 351.631,
+   "end": 351.671,
+   "satz": 71
+  },
+  {
+   "word": "the",
+   "start": 351.731,
+   "end": 351.791,
+   "satz": 71
+  },
+  {
+   "word": "royal",
+   "start": 351.851,
+   "end": 352.051,
+   "satz": 71
+  },
+  {
+   "word": "family",
+   "start": 352.111,
+   "end": 352.352,
+   "satz": 71
+  },
+  {
+   "word": "was",
+   "start": 352.392,
+   "end": 352.472,
+   "satz": 71
+  },
+  {
+   "word": "harmed.",
+   "start": 352.512,
+   "end": 352.772,
+   "satz": 71
+  },
+  {
+   "word": "He",
+   "start": 353.493,
+   "end": 353.553,
+   "satz": 72
+  },
+  {
+   "word": "wanted",
+   "start": 353.633,
+   "end": 353.853,
+   "satz": 72
+  },
+  {
+   "word": "to",
+   "start": 353.893,
+   "end": 353.953,
+   "satz": 72
+  },
+  {
+   "word": "protect",
+   "start": 353.993,
+   "end": 354.234,
+   "satz": 72
+  },
+  {
+   "word": "the",
+   "start": 354.274,
+   "end": 354.334,
+   "satz": 72
+  },
+  {
+   "word": "king,",
+   "start": 354.374,
+   "end": 354.574,
+   "satz": 72
+  },
+  {
+   "word": "but",
+   "start": 354.794,
+   "end": 354.894,
+   "satz": 72
+  },
+  {
+   "word": "his",
+   "start": 354.934,
+   "end": 355.034,
+   "satz": 72
+  },
+  {
+   "word": "threat",
+   "start": 355.094,
+   "end": 355.295,
+   "satz": 72
+  },
+  {
+   "word": "did",
+   "start": 355.375,
+   "end": 355.475,
+   "satz": 72
+  },
+  {
+   "word": "the",
+   "start": 355.515,
+   "end": 355.575,
+   "satz": 72
+  },
+  {
+   "word": "opposite.",
+   "start": 355.655,
+   "end": 355.995,
+   "satz": 72
+  },
+  {
+   "word": "On",
+   "start": 356.836,
+   "end": 356.876,
+   "satz": 73
+  },
+  {
+   "word": "the",
+   "start": 356.916,
+   "end": 356.996,
+   "satz": 73
+  },
+  {
+   "word": "tenth",
+   "start": 357.036,
+   "end": 357.237,
+   "satz": 73
+  },
+  {
+   "word": "of",
+   "start": 357.277,
+   "end": 357.317,
+   "satz": 73
+  },
+  {
+   "word": "August",
+   "start": 357.417,
+   "end": 357.637,
+   "satz": 73
+  },
+  {
+   "word": "1792,",
+   "start": 357.697,
+   "end": 358.478,
+   "satz": 73
+  },
+  {
+   "word": "armed",
+   "start": 358.958,
+   "end": 359.138,
+   "satz": 73
+  },
+  {
+   "word": "crowds",
+   "start": 359.218,
+   "end": 359.519,
+   "satz": 73
+  },
+  {
+   "word": "stormed",
+   "start": 359.619,
+   "end": 359.939,
+   "satz": 73
+  },
+  {
+   "word": "the",
+   "start": 359.999,
+   "end": 360.059,
+   "satz": 73
+  },
+  {
+   "word": "Tuileries",
+   "start": 360.079,
+   "end": 360.46,
+   "satz": 73
+  },
+  {
+   "word": "palace.",
+   "start": 360.5,
+   "end": 360.8,
+   "satz": 73
+  },
+  {
+   "word": "The",
+   "start": 362.322,
+   "end": 362.402,
+   "satz": 74
+  },
+  {
+   "word": "king",
+   "start": 362.442,
+   "end": 362.582,
+   "satz": 74
+  },
+  {
+   "word": "was",
+   "start": 362.642,
+   "end": 362.722,
+   "satz": 74
+  },
+  {
+   "word": "arrested,",
+   "start": 362.762,
+   "end": 363.122,
+   "satz": 74
+  },
+  {
+   "word": "and",
+   "start": 363.363,
+   "end": 363.443,
+   "satz": 74
+  },
+  {
+   "word": "in",
+   "start": 363.483,
+   "end": 363.523,
+   "satz": 74
+  },
+  {
+   "word": "September,",
+   "start": 363.563,
+   "end": 363.963,
+   "satz": 74
+  },
+  {
+   "word": "France",
+   "start": 364.163,
+   "end": 364.404,
+   "satz": 74
+  },
+  {
+   "word": "became",
+   "start": 364.464,
+   "end": 364.704,
+   "satz": 74
+  },
+  {
+   "word": "a",
+   "start": 364.744,
+   "end": 364.764,
+   "satz": 74
+  },
+  {
+   "word": "republic,",
+   "start": 364.824,
+   "end": 365.204,
+   "satz": 74
+  },
+  {
+   "word": "a",
+   "start": 365.525,
+   "end": 365.545,
+   "satz": 74
+  },
+  {
+   "word": "state",
+   "start": 365.605,
+   "end": 365.845,
+   "satz": 74
+  },
+  {
+   "word": "without",
+   "start": 365.885,
+   "end": 366.125,
+   "satz": 74
+  },
+  {
+   "word": "a",
+   "start": 366.165,
+   "end": 366.205,
+   "satz": 74
+  },
+  {
+   "word": "king.",
+   "start": 366.245,
+   "end": 366.426,
+   "satz": 74
+  },
+  {
+   "word": "Louis",
+   "start": 367.927,
+   "end": 368.127,
+   "satz": 75
+  },
+  {
+   "word": "was",
+   "start": 368.187,
+   "end": 368.268,
+   "satz": 75
+  },
+  {
+   "word": "put",
+   "start": 368.328,
+   "end": 368.428,
+   "satz": 75
+  },
+  {
+   "word": "on",
+   "start": 368.508,
+   "end": 368.548,
+   "satz": 75
+  },
+  {
+   "word": "trial",
+   "start": 368.608,
+   "end": 368.868,
+   "satz": 75
+  },
+  {
+   "word": "for",
+   "start": 368.928,
+   "end": 369.008,
+   "satz": 75
+  },
+  {
+   "word": "treason.",
+   "start": 369.088,
+   "end": 369.369,
+   "satz": 75
+  },
+  {
+   "word": "On",
+   "start": 370.93,
+   "end": 370.99,
+   "satz": 76
+  },
+  {
+   "word": "the",
+   "start": 371.03,
+   "end": 371.09,
+   "satz": 76
+  },
+  {
+   "word": "twenty",
+   "start": 371.13,
+   "end": 371.331,
+   "satz": 76
+  },
+  {
+   "word": "first",
+   "start": 371.371,
+   "end": 371.531,
+   "satz": 76
+  },
+  {
+   "word": "of",
+   "start": 371.591,
+   "end": 371.631,
+   "satz": 76
+  },
+  {
+   "word": "January",
+   "start": 371.671,
+   "end": 372.071,
+   "satz": 76
+  },
+  {
+   "word": "1793,",
+   "start": 372.151,
+   "end": 372.972,
+   "satz": 76
+  },
+  {
+   "word": "he",
+   "start": 373.232,
+   "end": 373.293,
+   "satz": 76
+  },
+  {
+   "word": "was",
+   "start": 373.353,
+   "end": 373.433,
+   "satz": 76
+  },
+  {
+   "word": "executed",
+   "start": 373.573,
+   "end": 374.033,
+   "satz": 76
+  },
+  {
+   "word": "in",
+   "start": 374.093,
+   "end": 374.133,
+   "satz": 76
+  },
+  {
+   "word": "Paris.",
+   "start": 374.193,
+   "end": 374.474,
+   "satz": 76
+  },
+  {
+   "word": "Marie",
+   "start": 376.015,
+   "end": 376.235,
+   "satz": 77
+  },
+  {
+   "word": "Antoinette",
+   "start": 376.276,
+   "end": 376.676,
+   "satz": 77
+  },
+  {
+   "word": "followed",
+   "start": 376.716,
+   "end": 376.996,
+   "satz": 77
+  },
+  {
+   "word": "him",
+   "start": 377.036,
+   "end": 377.116,
+   "satz": 77
+  },
+  {
+   "word": "9",
+   "start": 377.196,
+   "end": 377.337,
+   "satz": 77
+  },
+  {
+   "word": "months",
+   "start": 377.377,
+   "end": 377.577,
+   "satz": 77
+  },
+  {
+   "word": "later.",
+   "start": 377.597,
+   "end": 377.817,
+   "satz": 77
+  },
+  {
+   "word": "Then",
+   "start": 379.359,
+   "end": 379.479,
+   "satz": 78
+  },
+  {
+   "word": "the",
+   "start": 379.559,
+   "end": 379.619,
+   "satz": 78
+  },
+  {
+   "word": "revolution",
+   "start": 379.659,
+   "end": 380.079,
+   "satz": 78
+  },
+  {
+   "word": "turned",
+   "start": 380.159,
+   "end": 380.38,
+   "satz": 78
+  },
+  {
+   "word": "on",
+   "start": 380.44,
+   "end": 380.48,
+   "satz": 78
+  },
+  {
+   "word": "its",
+   "start": 380.54,
+   "end": 380.62,
+   "satz": 78
+  },
+  {
+   "word": "own",
+   "start": 380.76,
+   "end": 380.86,
+   "satz": 78
+  },
+  {
+   "word": "people:",
+   "start": 380.94,
+   "end": 381.2,
+   "satz": 78
+  },
+  {
+   "word": "in",
+   "start": 381.781,
+   "end": 381.821,
+   "satz": 78
+  },
+  {
+   "word": "the",
+   "start": 381.861,
+   "end": 381.921,
+   "satz": 78
+  },
+  {
+   "word": "Reign",
+   "start": 381.981,
+   "end": 382.121,
+   "satz": 78
+  },
+  {
+   "word": "of",
+   "start": 382.161,
+   "end": 382.201,
+   "satz": 78
+  },
+  {
+   "word": "Terror,",
+   "start": 382.281,
+   "end": 382.562,
+   "satz": 78
+  },
+  {
+   "word": "about",
+   "start": 382.822,
+   "end": 383.002,
+   "satz": 78
+  },
+  {
+   "word": "seventeen",
+   "start": 383.122,
+   "end": 383.603,
+   "satz": 78
+  },
+  {
+   "word": "thousand",
+   "start": 383.723,
+   "end": 384.103,
+   "satz": 78
+  },
+  {
+   "word": "were",
+   "start": 384.163,
+   "end": 384.283,
+   "satz": 78
+  },
+  {
+   "word": "officially",
+   "start": 384.364,
+   "end": 384.724,
+   "satz": 78
+  },
+  {
+   "word": "sentenced",
+   "start": 384.804,
+   "end": 385.104,
+   "satz": 78
+  },
+  {
+   "word": "to",
+   "start": 385.144,
+   "end": 385.204,
+   "satz": 78
+  },
+  {
+   "word": "death.",
+   "start": 385.244,
+   "end": 385.445,
+   "satz": 78
+  },
+  {
+   "word": "It",
+   "start": 386.986,
+   "end": 387.026,
+   "satz": 79
+  },
+  {
+   "word": "ended",
+   "start": 387.166,
+   "end": 387.347,
+   "satz": 79
+  },
+  {
+   "word": "when",
+   "start": 387.407,
+   "end": 387.507,
+   "satz": 79
+  },
+  {
+   "word": "its",
+   "start": 387.547,
+   "end": 387.627,
+   "satz": 79
+  },
+  {
+   "word": "most",
+   "start": 387.667,
+   "end": 387.807,
+   "satz": 79
+  },
+  {
+   "word": "famous",
+   "start": 387.887,
+   "end": 388.167,
+   "satz": 79
+  },
+  {
+   "word": "leader,",
+   "start": 388.207,
+   "end": 388.428,
+   "satz": 79
+  },
+  {
+   "word": "Maximilien",
+   "start": 388.568,
+   "end": 389.048,
+   "satz": 79
+  },
+  {
+   "word": "Robespierre,",
+   "start": 389.088,
+   "end": 389.529,
+   "satz": 79
+  },
+  {
+   "word": "was",
+   "start": 389.809,
+   "end": 389.909,
+   "satz": 79
+  },
+  {
+   "word": "overthrown",
+   "start": 390.029,
+   "end": 390.47,
+   "satz": 79
+  },
+  {
+   "word": "in",
+   "start": 390.53,
+   "end": 390.57,
+   "satz": 79
+  },
+  {
+   "word": "July",
+   "start": 390.63,
+   "end": 390.89,
+   "satz": 79
+  },
+  {
+   "word": "1794.",
+   "start": 390.99,
+   "end": 391.811,
+   "satz": 79
+  },
+  {
+   "word": "So",
+   "start": 394.514,
+   "end": 394.594,
+   "satz": 80
+  },
+  {
+   "word": "how",
+   "start": 394.694,
+   "end": 394.794,
+   "satz": 80
+  },
+  {
+   "word": "could",
+   "start": 394.854,
+   "end": 394.974,
+   "satz": 80
+  },
+  {
+   "word": "a",
+   "start": 395.014,
+   "end": 395.034,
+   "satz": 80
+  },
+  {
+   "word": "whole",
+   "start": 395.114,
+   "end": 395.315,
+   "satz": 80
+  },
+  {
+   "word": "people",
+   "start": 395.395,
+   "end": 395.655,
+   "satz": 80
+  },
+  {
+   "word": "bring",
+   "start": 395.755,
+   "end": 395.915,
+   "satz": 80
+  },
+  {
+   "word": "down",
+   "start": 395.975,
+   "end": 396.115,
+   "satz": 80
+  },
+  {
+   "word": "their",
+   "start": 396.155,
+   "end": 396.295,
+   "satz": 80
+  },
+  {
+   "word": "king",
+   "start": 396.336,
+   "end": 396.516,
+   "satz": 80
+  },
+  {
+   "word": "so",
+   "start": 396.636,
+   "end": 396.736,
+   "satz": 80
+  },
+  {
+   "word": "fast?",
+   "start": 396.836,
+   "end": 397.156,
+   "satz": 80
+  },
+  {
+   "word": "It",
+   "start": 398.718,
+   "end": 398.758,
+   "satz": 81
+  },
+  {
+   "word": "was",
+   "start": 398.798,
+   "end": 398.898,
+   "satz": 81
+  },
+  {
+   "word": "not",
+   "start": 398.978,
+   "end": 399.138,
+   "satz": 81
+  },
+  {
+   "word": "one",
+   "start": 399.278,
+   "end": 399.379,
+   "satz": 81
+  },
+  {
+   "word": "single",
+   "start": 399.459,
+   "end": 399.699,
+   "satz": 81
+  },
+  {
+   "word": "day.",
+   "start": 399.739,
+   "end": 399.919,
+   "satz": 81
+  },
+  {
+   "word": "Debt",
+   "start": 401.401,
+   "end": 401.581,
+   "satz": 82
+  },
+  {
+   "word": "forced",
+   "start": 401.661,
+   "end": 401.901,
+   "satz": 82
+  },
+  {
+   "word": "the",
+   "start": 401.941,
+   "end": 402.021,
+   "satz": 82
+  },
+  {
+   "word": "king",
+   "start": 402.061,
+   "end": 402.221,
+   "satz": 82
+  },
+  {
+   "word": "to",
+   "start": 402.301,
+   "end": 402.362,
+   "satz": 82
+  },
+  {
+   "word": "call",
+   "start": 402.422,
+   "end": 402.582,
+   "satz": 82
+  },
+  {
+   "word": "the",
+   "start": 402.662,
+   "end": 402.742,
+   "satz": 82
+  },
+  {
+   "word": "Estates-General.",
+   "start": 402.782,
+   "end": 403.423,
+   "satz": 82
+  },
+  {
+   "word": "Hunger",
+   "start": 404.384,
+   "end": 404.664,
+   "satz": 83
+  },
+  {
+   "word": "brought",
+   "start": 404.744,
+   "end": 404.924,
+   "satz": 83
+  },
+  {
+   "word": "the",
+   "start": 404.944,
+   "end": 405.024,
+   "satz": 83
+  },
+  {
+   "word": "people",
+   "start": 405.064,
+   "end": 405.304,
+   "satz": 83
+  },
+  {
+   "word": "onto",
+   "start": 405.405,
+   "end": 405.545,
+   "satz": 83
+  },
+  {
+   "word": "the",
+   "start": 405.585,
+   "end": 405.645,
+   "satz": 83
+  },
+  {
+   "word": "streets.",
+   "start": 405.685,
+   "end": 405.985,
+   "satz": 83
+  },
+  {
+   "word": "New",
+   "start": 407.567,
+   "end": 407.687,
+   "satz": 84
+  },
+  {
+   "word": "ideas",
+   "start": 407.787,
+   "end": 408.107,
+   "satz": 84
+  },
+  {
+   "word": "gave",
+   "start": 408.167,
+   "end": 408.307,
+   "satz": 84
+  },
+  {
+   "word": "them",
+   "start": 408.348,
+   "end": 408.448,
+   "satz": 84
+  },
+  {
+   "word": "the",
+   "start": 408.508,
+   "end": 408.568,
+   "satz": 84
+  },
+  {
+   "word": "words",
+   "start": 408.608,
+   "end": 408.828,
+   "satz": 84
+  },
+  {
+   "word": "for",
+   "start": 408.868,
+   "end": 408.928,
+   "satz": 84
+  },
+  {
+   "word": "their",
+   "start": 408.968,
+   "end": 409.088,
+   "satz": 84
+  },
+  {
+   "word": "anger.",
+   "start": 409.168,
+   "end": 409.389,
+   "satz": 84
+  },
+  {
+   "word": "And",
+   "start": 410.309,
+   "end": 410.39,
+   "satz": 85
+  },
+  {
+   "word": "the",
+   "start": 410.43,
+   "end": 410.49,
+   "satz": 85
+  },
+  {
+   "word": "king's",
+   "start": 410.53,
+   "end": 410.77,
+   "satz": 85
+  },
+  {
+   "word": "own",
+   "start": 410.85,
+   "end": 410.93,
+   "satz": 85
+  },
+  {
+   "word": "escape",
+   "start": 410.99,
+   "end": 411.31,
+   "satz": 85
+  },
+  {
+   "word": "and",
+   "start": 411.391,
+   "end": 411.451,
+   "satz": 85
+  },
+  {
+   "word": "the",
+   "start": 411.491,
+   "end": 411.551,
+   "satz": 85
+  },
+  {
+   "word": "war",
+   "start": 411.591,
+   "end": 411.771,
+   "satz": 85
+  },
+  {
+   "word": "destroyed",
+   "start": 411.891,
+   "end": 412.271,
+   "satz": 85
+  },
+  {
+   "word": "the",
+   "start": 412.311,
+   "end": 412.372,
+   "satz": 85
+  },
+  {
+   "word": "last",
+   "start": 412.412,
+   "end": 412.612,
+   "satz": 85
+  },
+  {
+   "word": "trust.",
+   "start": 412.672,
+   "end": 412.932,
+   "satz": 85
+  },
+  {
+   "word": "From",
+   "start": 414.454,
+   "end": 414.574,
+   "satz": 86
+  },
+  {
+   "word": "the",
+   "start": 414.614,
+   "end": 414.694,
+   "satz": 86
+  },
+  {
+   "word": "Estates-General",
+   "start": 414.734,
+   "end": 415.375,
+   "satz": 86
+  },
+  {
+   "word": "to",
+   "start": 415.495,
+   "end": 415.555,
+   "satz": 86
+  },
+  {
+   "word": "the",
+   "start": 415.595,
+   "end": 415.675,
+   "satz": 86
+  },
+  {
+   "word": "king's",
+   "start": 415.695,
+   "end": 415.915,
+   "satz": 86
+  },
+  {
+   "word": "death,",
+   "start": 415.935,
+   "end": 416.155,
+   "satz": 86
+  },
+  {
+   "word": "it",
+   "start": 416.496,
+   "end": 416.536,
+   "satz": 86
+  },
+  {
+   "word": "took",
+   "start": 416.576,
+   "end": 416.716,
+   "satz": 86
+  },
+  {
+   "word": "just",
+   "start": 416.776,
+   "end": 416.936,
+   "satz": 86
+  },
+  {
+   "word": "4",
+   "start": 417.056,
+   "end": 417.236,
+   "satz": 86
+  },
+  {
+   "word": "years.",
+   "start": 417.296,
+   "end": 417.537,
+   "satz": 86
+  },
+  {
+   "word": "But",
+   "start": 419.058,
+   "end": 419.158,
+   "satz": 87
+  },
+  {
+   "word": "here",
+   "start": 419.198,
+   "end": 419.318,
+   "satz": 87
+  },
+  {
+   "word": "is",
+   "start": 419.338,
+   "end": 419.399,
+   "satz": 87
+  },
+  {
+   "word": "the",
+   "start": 419.419,
+   "end": 419.499,
+   "satz": 87
+  },
+  {
+   "word": "twist.",
+   "start": 419.539,
+   "end": 419.799,
+   "satz": 87
+  },
+  {
+   "word": "Not",
+   "start": 421.36,
+   "end": 421.501,
+   "satz": 88
+  },
+  {
+   "word": "even",
+   "start": 421.561,
+   "end": 421.701,
+   "satz": 88
+  },
+  {
+   "word": "12",
+   "start": 421.821,
+   "end": 422.101,
+   "satz": 88
+  },
+  {
+   "word": "years",
+   "start": 422.161,
+   "end": 422.382,
+   "satz": 88
+  },
+  {
+   "word": "after",
+   "start": 422.462,
+   "end": 422.602,
+   "satz": 88
+  },
+  {
+   "word": "the",
+   "start": 422.662,
+   "end": 422.722,
+   "satz": 88
+  },
+  {
+   "word": "king's",
+   "start": 422.762,
+   "end": 422.962,
+   "satz": 88
+  },
+  {
+   "word": "death,",
+   "start": 423.002,
+   "end": 423.182,
+   "satz": 88
+  },
+  {
+   "word": "a",
+   "start": 423.563,
+   "end": 423.583,
+   "satz": 88
+  },
+  {
+   "word": "general",
+   "start": 423.643,
+   "end": 423.923,
+   "satz": 88
+  },
+  {
+   "word": "placed",
+   "start": 423.983,
+   "end": 424.183,
+   "satz": 88
+  },
+  {
+   "word": "a",
+   "start": 424.243,
+   "end": 424.263,
+   "satz": 88
+  },
+  {
+   "word": "crown",
+   "start": 424.323,
+   "end": 424.544,
+   "satz": 88
+  },
+  {
+   "word": "on",
+   "start": 424.624,
+   "end": 424.664,
+   "satz": 88
+  },
+  {
+   "word": "his",
+   "start": 424.724,
+   "end": 424.804,
+   "satz": 88
+  },
+  {
+   "word": "own",
+   "start": 424.884,
+   "end": 424.984,
+   "satz": 88
+  },
+  {
+   "word": "head.",
+   "start": 425.044,
+   "end": 425.224,
+   "satz": 88
+  },
+  {
+   "word": "His",
+   "start": 426.746,
+   "end": 426.866,
+   "satz": 89
+  },
+  {
+   "word": "name",
+   "start": 426.926,
+   "end": 427.066,
+   "satz": 89
+  },
+  {
+   "word": "was",
+   "start": 427.106,
+   "end": 427.186,
+   "satz": 89
+  },
+  {
+   "word": "Napoleon",
+   "start": 427.246,
+   "end": 427.687,
+   "satz": 89
+  },
+  {
+   "word": "Bonaparte,",
+   "start": 427.747,
+   "end": 428.167,
+   "satz": 89
+  },
+  {
+   "word": "and",
+   "start": 428.488,
+   "end": 428.568,
+   "satz": 89
+  },
+  {
+   "word": "in",
+   "start": 428.628,
+   "end": 428.668,
+   "satz": 89
+  },
+  {
+   "word": "1804",
+   "start": 428.768,
+   "end": 429.368,
+   "satz": 89
+  },
+  {
+   "word": "he",
+   "start": 429.449,
+   "end": 429.509,
+   "satz": 89
+  },
+  {
+   "word": "became",
+   "start": 429.569,
+   "end": 429.809,
+   "satz": 89
+  },
+  {
+   "word": "Emperor",
+   "start": 429.969,
+   "end": 430.269,
+   "satz": 89
+  },
+  {
+   "word": "of",
+   "start": 430.349,
+   "end": 430.39,
+   "satz": 89
+  },
+  {
+   "word": "the",
+   "start": 430.45,
+   "end": 430.51,
+   "satz": 89
+  },
+  {
+   "word": "French.",
+   "start": 430.55,
+   "end": 430.81,
+   "satz": 89
+  },
+  {
+   "word": "And",
+   "start": 432.371,
+   "end": 432.452,
+   "satz": 90
+  },
+  {
+   "word": "yet,",
+   "start": 432.492,
+   "end": 432.632,
+   "satz": 90
+  },
+  {
+   "word": "the",
+   "start": 432.692,
+   "end": 432.792,
+   "satz": 90
+  },
+  {
+   "word": "ideas",
+   "start": 432.872,
+   "end": 433.192,
+   "satz": 90
+  },
+  {
+   "word": "of",
+   "start": 433.252,
+   "end": 433.292,
+   "satz": 90
+  },
+  {
+   "word": "the",
+   "start": 433.312,
+   "end": 433.372,
+   "satz": 90
+  },
+  {
+   "word": "revolution",
+   "start": 433.413,
+   "end": 433.853,
+   "satz": 90
+  },
+  {
+   "word": "outlived",
+   "start": 433.933,
+   "end": 434.253,
+   "satz": 90
+  },
+  {
+   "word": "him.",
+   "start": 434.293,
+   "end": 434.373,
+   "satz": 90
+  },
+  {
+   "word": "Equal",
+   "start": 435.935,
+   "end": 436.115,
+   "satz": 91
+  },
+  {
+   "word": "rights",
+   "start": 436.175,
+   "end": 436.375,
+   "satz": 91
+  },
+  {
+   "word": "before",
+   "start": 436.436,
+   "end": 436.636,
+   "satz": 91
+  },
+  {
+   "word": "the",
+   "start": 436.676,
+   "end": 436.736,
+   "satz": 91
+  },
+  {
+   "word": "law,",
+   "start": 436.776,
+   "end": 436.976,
+   "satz": 91
+  },
+  {
+   "word": "power",
+   "start": 437.156,
+   "end": 437.376,
+   "satz": 91
+  },
+  {
+   "word": "from",
+   "start": 437.417,
+   "end": 437.517,
+   "satz": 91
+  },
+  {
+   "word": "the",
+   "start": 437.557,
+   "end": 437.617,
+   "satz": 91
+  },
+  {
+   "word": "people,",
+   "start": 437.657,
+   "end": 437.897,
+   "satz": 91
+  },
+  {
+   "word": "even",
+   "start": 438.297,
+   "end": 438.438,
+   "satz": 91
+  },
+  {
+   "word": "the",
+   "start": 438.498,
+   "end": 438.558,
+   "satz": 91
+  },
+  {
+   "word": "metre",
+   "start": 438.618,
+   "end": 438.858,
+   "satz": 91
+  },
+  {
+   "word": "and",
+   "start": 438.918,
+   "end": 438.978,
+   "satz": 91
+  },
+  {
+   "word": "the",
+   "start": 439.018,
+   "end": 439.078,
+   "satz": 91
+  },
+  {
+   "word": "kilogram",
+   "start": 439.118,
+   "end": 439.519,
+   "satz": 91
+  },
+  {
+   "word": "began",
+   "start": 439.599,
+   "end": 439.839,
+   "satz": 91
+  },
+  {
+   "word": "in",
+   "start": 439.919,
+   "end": 439.959,
+   "satz": 91
+  },
+  {
+   "word": "revolutionary",
+   "start": 439.999,
+   "end": 440.52,
+   "satz": 91
+  },
+  {
+   "word": "France.",
+   "start": 440.58,
+   "end": 440.84,
+   "satz": 91
+  },
+  {
+   "word": "Next",
+   "start": 442.422,
+   "end": 442.562,
+   "satz": 92
+  },
+  {
+   "word": "time,",
+   "start": 442.602,
+   "end": 442.762,
+   "satz": 92
+  },
+  {
+   "word": "we",
+   "start": 442.922,
+   "end": 443.002,
+   "satz": 92
+  },
+  {
+   "word": "travel",
+   "start": 443.082,
+   "end": 443.302,
+   "satz": 92
+  },
+  {
+   "word": "3",
+   "start": 443.423,
+   "end": 443.623,
+   "satz": 92
+  },
+  {
+   "word": "thousand",
+   "start": 443.663,
+   "end": 443.983,
+   "satz": 92
+  },
+  {
+   "word": "years",
+   "start": 444.003,
+   "end": 444.183,
+   "satz": 92
+  },
+  {
+   "word": "back,",
+   "start": 444.223,
+   "end": 444.403,
+   "satz": 92
+  },
+  {
+   "word": "to",
+   "start": 444.684,
+   "end": 444.764,
+   "satz": 92
+  },
+  {
+   "word": "ancient",
+   "start": 444.884,
+   "end": 445.104,
+   "satz": 92
+  },
+  {
+   "word": "Israel:",
+   "start": 445.184,
+   "end": 445.465,
+   "satz": 92
+  },
+  {
+   "word": "a",
+   "start": 445.985,
+   "end": 446.025,
+   "satz": 92
+  },
+  {
+   "word": "shepherd",
+   "start": 446.065,
+   "end": 446.345,
+   "satz": 92
+  },
+  {
+   "word": "boy,",
+   "start": 446.385,
+   "end": 446.546,
+   "satz": 92
+  },
+  {
+   "word": "a",
+   "start": 446.726,
+   "end": 446.746,
+   "satz": 92
+  },
+  {
+   "word": "giant,",
+   "start": 446.806,
+   "end": 447.106,
+   "satz": 92
+  },
+  {
+   "word": "and",
+   "start": 447.386,
+   "end": 447.467,
+   "satz": 92
+  },
+  {
+   "word": "what",
+   "start": 447.507,
+   "end": 447.607,
+   "satz": 92
+  },
+  {
+   "word": "really",
+   "start": 447.707,
+   "end": 447.947,
+   "satz": 92
+  },
+  {
+   "word": "happened.",
+   "start": 448.007,
+   "end": 448.287,
+   "satz": 92
+  },
+  {
+   "word": "Subscribe",
+   "start": 449.789,
+   "end": 450.209,
+   "satz": 93
+  },
+  {
+   "word": "to",
+   "start": 450.249,
+   "end": 450.309,
+   "satz": 93
+  },
+  {
+   "word": "Schwarze",
+   "start": 450.329,
+   "end": 450.67,
+   "satz": 93
+  },
+  {
+   "word": "Epochen,",
+   "start": 450.75,
+   "end": 451.07,
+   "satz": 93
+  },
+  {
+   "word": "so",
+   "start": 451.35,
+   "end": 451.431,
+   "satz": 93
+  },
+  {
+   "word": "you",
+   "start": 451.511,
+   "end": 451.571,
+   "satz": 93
+  },
+  {
+   "word": "do",
+   "start": 451.611,
+   "end": 451.671,
+   "satz": 93
+  },
+  {
+   "word": "not",
+   "start": 451.751,
+   "end": 451.871,
+   "satz": 93
+  },
+  {
+   "word": "miss",
+   "start": 451.911,
+   "end": 452.071,
+   "satz": 93
+  },
+  {
+   "word": "it.",
+   "start": 452.131,
+   "end": 452.191,
+   "satz": 93
+  }
+ ]
+}

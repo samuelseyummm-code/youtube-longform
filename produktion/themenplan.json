@@ -32,8 +32,10 @@
    "hauptfrage": "Wie konnte ein ganzes Volk in wenigen Jahren seinen König stürzen?",
    "schulstoff": "Kl. 8",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "03_revolution",
+   "geaendert": "2026-12-22T01:08:56"
   },
   {
    "nr": 4,
