@@ -95,3 +95,8 @@
 - Cloud-App https://schwarze-epochen-studio.pages.dev hat jetzt den Reiter „Themen“ (Vorschläge freigeben/ablehnen, schreibt `themenplan.json` auf main). Der Themenplan auf **main ist maßgeblich**; die Mac-App ist nicht mehr nötig.
 - Video 2 liegt in der Cloud-App (Status „Zur Prüfung“). Video 3: Stimme in der Cloud erzeugt (7:35, 0 auffällige Sätze), zweiter Cloud-Durchlauf baut die Szenen.
 - Netzwerk der Cloud-Umgebung: `*.wikipedia.org`, `pixabay.com` erlaubt (Nutzer).
+
+## 22.12.: Soundeffekte-Sammlung
+- 1363 CC0-Effekte von Freesound geladen (Schlüssel `FREESOUND_API_KEY` in `.env`), mit CLAP geprüft: **995 ok**, 134 fraglich, 234 raus (Klang passt nicht, übersteuert, still, drastisch). Release `sfx-cc0`, Nachweis `produktion/sounds/sfx_katalog.json`.
+- Neu: `S.effekt(...)` in `kit/ton.py` (Effekt an Wort im Satz gebunden, Abwechslung über alle Videos) und `sounds/sfx_pruefen.py` (läuft im Cloud-Bau, bricht bei Fehlern ab). Gilt ab Video 4; Video 3 läuft noch nach altem Verfahren.
+- Schwach besetzt (unter 2 Effekte): shield hit, arrows volley, distant battle, armor movement, catapult, spear, cavalry charge, medieval market, hammer chisel stone, royal court ambience, throne room, wax seal, goblet clink. Bei Bedarf mit anderen Suchbegriffen nachladen.
