@@ -89,4 +89,10 @@ Geprüft per Websuche (Suchergebnisse mit Auszügen) und Bibeltext. Vor der Frei
 - https://slinging.org/44.html
 
 ## Musik
-Pixabay-Titel laut `produktion/sounds/LIZENZEN.md`, Abschnitte in `ton.py`. Prüfung siehe unten (wird im Durchlauf ergänzt).
+Pixabay-Titel laut `produktion/sounds/LIZENZEN.md`, Abschnitte in `ton.py`. Am 23.12.2026 alle fünf Seiten abgerufen (Web-Abruf aus der Cloud): weiterhin „Free for use under the Pixabay Content License“, kein „Content ID Registered“, keine KI-Kennzeichnung.
+
+## Stimme und Bild (23.12.2026)
+- Stimme (GitHub Actions „Stimme“, 1 Gemini-Anfrage): **7:07 min** (426,9 s), kürzer als geplant (Algenib spricht schnell). Satzprüfung: nichts auffällig (niedrigste Ähnlichkeit 0,86 bei Satz 21).
+- Standbilder geprüft: je Satz eine Aufnahme (97) plus 31 textreiche Satzenden, in Kontaktbögen angesehen. Korrigiert: Speer des Goliat ragte in Überschriften (gekürzt bzw. weggelassen), DNA-Balken zeigte einen zu großen europäischen Anteil (jetzt „mostly local, some southern Europe“), Ägypten-Beschriftung zu tief, Schriftrollen-Text über Linien, „Told in different ways“ über den Rollen, Schleuder-Skizze unter der Kapitelkarte, Goliat fällt jetzt nach vorn (gedreht) statt als Block, Palaistine/Palestine nicht mehr übereinander.
+- Effekte: 47 aus der CC0-Sammlung, 46 verschiedene, `sfx_pruefen.py` ohne Fehler und Hinweise.
+- Vorschaubild „GIANT OR LEGEND?“ (nicht aus dem Titel), Titel „David and Goliath: What Really Happened?“ (title.py 98/100 mit Vorschaubild).

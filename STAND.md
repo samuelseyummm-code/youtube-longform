@@ -95,3 +95,9 @@
 - Cloud-App https://schwarze-epochen-studio.pages.dev hat jetzt den Reiter „Themen“ (Vorschläge freigeben/ablehnen, schreibt `themenplan.json` auf main). Der Themenplan auf **main ist maßgeblich**; die Mac-App ist nicht mehr nötig.
 - Video 2 liegt in der Cloud-App (Status „Zur Prüfung“). Video 3: Stimme in der Cloud erzeugt (7:35, 0 auffällige Sätze), zweiter Cloud-Durchlauf baut die Szenen.
 - Netzwerk der Cloud-Umgebung: `*.wikipedia.org`, `pixabay.com` erlaubt (Nutzer).
+
+## Video 4 „David and Goliath: What Really Happened?“ (23.12.2026, automatischer Durchlauf, Zweig `claude/video-04-david`)
+- Recherche mit Quellen, Hook (54 Punkte), Skript (97 Sätze, 1.160 Wörter, 7 Kapitel) mit Loop-Prüfung; Bibel und Geschichte getrennt.
+- Stimme per GitHub Actions: 7:07 min, keine auffälligen Sätze. Szenen (`render.py`, 33 Szenen), Ton (`ton.py`, 47 CC0-Effekte), Vorschaubild „GIANT OR LEGEND?“, Titel, Beschreibung mit Quellen, 8 Kapitelmarken, `untertitel_en.srt`.
+- Standbilder in Kontaktbögen geprüft und korrigiert. Musik-Lizenzen auf Pixabay geprüft (alle fünf frei). `BAUEN` gepusht.
+- Hinweis: SFX-Archiv lässt sich in der Cloud nicht mit `gh release download` laden (GraphQL gesperrt), stattdessen REST: `gh api repos/<repo>/releases/assets/<id>` mit `Accept: application/octet-stream`.
