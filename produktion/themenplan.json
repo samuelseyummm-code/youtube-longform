@@ -44,8 +44,10 @@
    "hauptfrage": "Was erzählt die Bibel, und was wissen Historiker über die Philister?",
    "schulstoff": "Religion",
    "bibel": true,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "04_david",
+   "geaendert": "2026-12-23T01:26:49"
   },
   {
    "nr": 5,
