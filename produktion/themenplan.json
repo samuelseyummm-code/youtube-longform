@@ -56,8 +56,10 @@
    "hauptfrage": "Was zerstörte Napoleons Armee, bevor der Winter kam?",
    "schulstoff": "Kl. 8",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "05_napoleon",
+   "geaendert": "2026-12-24T01:40:27"
   },
   {
    "nr": 6,

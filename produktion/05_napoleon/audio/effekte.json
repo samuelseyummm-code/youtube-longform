@@ -1,0 +1,416 @@
+[
+ {
+  "t": 3.56,
+  "dauer": 6.0,
+  "id": "240724",
+  "suche": "marching army",
+  "anlass": "soldiers",
+  "kategorie": "krieg",
+  "titel": "marching-loop.aif"
+ },
+ {
+  "t": 12.13,
+  "dauer": 4.0,
+  "id": "166540",
+  "suche": "war drums",
+  "anlass": "war",
+  "kategorie": "krieg",
+  "titel": "Success! Quest Complete! (RPG Sound)"
+ },
+ {
+  "t": 15.6,
+  "dauer": 4.0,
+  "id": "521820",
+  "suche": "wind howling",
+  "anlass": "snowflake",
+  "kategorie": "natur",
+  "titel": "Polar Wind"
+ },
+ {
+  "t": 25.19,
+  "dauer": 6.0,
+  "id": "117136",
+  "suche": "blizzard",
+  "anlass": "winter",
+  "kategorie": "natur",
+  "titel": "Wind__Artic__Cold.wav"
+ },
+ {
+  "t": 29.61,
+  "dauer": 4.0,
+  "id": "500656",
+  "suche": "riser cinematic",
+  "anlass": "really",
+  "kategorie": "uebergang",
+  "titel": "Jingle Riser.wav"
+ },
+ {
+  "t": 52.67,
+  "dauer": 5.0,
+  "id": "69943",
+  "suche": "river stream",
+  "anlass": "river",
+  "kategorie": "natur",
+  "titel": "quiet_stream.wav"
+ },
+ {
+  "t": 58.56,
+  "dauer": 4.0,
+  "id": "480434",
+  "suche": "marching army",
+  "anlass": "army",
+  "kategorie": "krieg",
+  "titel": "R11-19-Army Marching Steadily.wav"
+ },
+ {
+  "t": 85.91,
+  "dauer": 2.5,
+  "id": "353232",
+  "suche": "ship bell",
+  "anlass": "trade",
+  "kategorie": "wasser",
+  "titel": "Ship Bell Two Chimes"
+ },
+ {
+  "t": 100.96,
+  "dauer": 2.5,
+  "id": "234886",
+  "suche": "map paper",
+  "anlass": "plan",
+  "kategorie": "uebergang",
+  "titel": "Unfolding and crumbling paper"
+ },
+ {
+  "t": 123.53,
+  "dauer": 6.0,
+  "id": "368684",
+  "suche": "big fire burning",
+  "anlass": "burned",
+  "kategorie": "natur",
+  "titel": "Grand feu, Big fire, gran incendio"
+ },
+ {
+  "t": 137.2,
+  "dauer": 4.0,
+  "id": "538438",
+  "suche": "horse cart",
+  "anlass": "wagons",
+  "kategorie": "stadt",
+  "titel": "horse with old cart.wav"
+ },
+ {
+  "t": 145.65,
+  "dauer": 4.0,
+  "id": "163101",
+  "suche": "thunder",
+  "anlass": "thunderstorm",
+  "kategorie": "natur",
+  "titel": "Storm.mp3"
+ },
+ {
+  "t": 147.79,
+  "dauer": 7.0,
+  "id": "240079",
+  "suche": "rain",
+  "anlass": "mud",
+  "kategorie": "natur",
+  "titel": "rain.wav"
+ },
+ {
+  "t": 152.2,
+  "dauer": 2.5,
+  "id": "59569",
+  "suche": "horse neigh",
+  "anlass": "horses",
+  "kategorie": "tiere",
+  "titel": "horse.mp3"
+ },
+ {
+  "t": 162.48,
+  "dauer": 6.0,
+  "id": "104319",
+  "suche": "wind desert",
+  "anlass": "heat",
+  "kategorie": "natur",
+  "titel": "Desert Monolith.wav"
+ },
+ {
+  "t": 165.47,
+  "dauer": 4.0,
+  "id": "614053",
+  "suche": "footsteps gravel",
+  "anlass": "marched",
+  "kategorie": "menschen",
+  "titel": "footsteps land.aif"
+ },
+ {
+  "t": 184.95,
+  "dauer": 6.0,
+  "id": "350757",
+  "suche": "campfire",
+  "anlass": "slept",
+  "kategorie": "natur",
+  "titel": "campfire.wav"
+ },
+ {
+  "t": 191.48,
+  "dauer": 3.0,
+  "id": "806645",
+  "suche": "heartbeat",
+  "anlass": "fever",
+  "kategorie": "uebergang",
+  "titel": "Foley Heartbeat"
+ },
+ {
+  "t": 194.36,
+  "dauer": 3.0,
+  "id": "363113",
+  "suche": "river stream",
+  "anlass": "water",
+  "kategorie": "natur",
+  "titel": "Stream 001"
+ },
+ {
+  "t": 209.13,
+  "dauer": 2.52,
+  "id": "321488",
+  "suche": "stone scrape",
+  "anlass": "builders",
+  "kategorie": "handwerk",
+  "titel": "Scraping Stone "
+ },
+ {
+  "t": 228.25,
+  "dauer": 2.0,
+  "id": "332112",
+  "suche": "page turn",
+  "anlass": "study",
+  "kategorie": "uebergang",
+  "titel": "newspaper_open_point.wav"
+ },
+ {
+  "t": 259.8,
+  "dauer": 3.0,
+  "id": "232936",
+  "suche": "cannon shot",
+  "anlass": "Borodino",
+  "kategorie": "krieg",
+  "titel": "Laser Cannon 03.wav"
+ },
+ {
+  "t": 268.89,
+  "dauer": 6.0,
+  "id": "353172",
+  "suche": "distant battle",
+  "anlass": "bloodiest",
+  "kategorie": "krieg",
+  "titel": "distant_fireworks_1.wav"
+ },
+ {
+  "t": 277.2,
+  "dauer": 2.0,
+  "id": "234869",
+  "suche": "musket shot",
+  "anlass": "killed",
+  "kategorie": "krieg",
+  "titel": "Musket Shot.wav"
+ },
+ {
+  "t": 281.61,
+  "dauer": 2.0,
+  "id": "449127",
+  "suche": "paper rustle",
+  "anlass": "numbers",
+  "kategorie": "palast",
+  "titel": "Rustling Paper"
+ },
+ {
+  "t": 309.53,
+  "dauer": 4.0,
+  "id": "182504",
+  "suche": "horse trot",
+  "anlass": "road",
+  "kategorie": "tiere",
+  "titel": "Horse Clip Clopping Downhill (stereo)"
+ },
+ {
+  "t": 318.34,
+  "dauer": 4.0,
+  "id": "139325",
+  "suche": "horse trot",
+  "anlass": "rode",
+  "kategorie": "tiere",
+  "titel": "trotting horse in rural road.mp3"
+ },
+ {
+  "t": 324.65,
+  "dauer": 4.0,
+  "id": "410369",
+  "suche": "wind howling",
+  "anlass": "Nobody",
+  "kategorie": "natur",
+  "titel": "Eerie Wind"
+ },
+ {
+  "t": 330.6,
+  "dauer": 3.69,
+  "id": "140715",
+  "suche": "fire crackling",
+  "anlass": "fires",
+  "kategorie": "natur",
+  "titel": "fuse2.wav"
+ },
+ {
+  "t": 342.77,
+  "dauer": 5.0,
+  "id": "414845",
+  "suche": "big fire burning",
+  "anlass": "burned",
+  "kategorie": "natur",
+  "titel": "fire storm.mp3"
+ },
+ {
+  "t": 349.98,
+  "dauer": 3.0,
+  "id": "507864",
+  "suche": "quill writing",
+  "anlass": "letters",
+  "kategorie": "palast",
+  "titel": "Quill and Parchment.WAV"
+ },
+ {
+  "t": 356.32,
+  "dauer": 4.0,
+  "id": "759503",
+  "suche": "clock ticking",
+  "anlass": "weeks",
+  "kategorie": "palast",
+  "titel": "Tick Tock Echoing with Quarter Ticks"
+ },
+ {
+  "t": 367.45,
+  "dauer": 5.0,
+  "id": "388391",
+  "suche": "horse cart",
+  "anlass": "carts",
+  "kategorie": "stadt",
+  "titel": "Horse and Carriage.mp3"
+ },
+ {
+  "t": 372.06,
+  "dauer": 4.0,
+  "id": "338030",
+  "suche": "forest birds",
+  "anlass": "sunny",
+  "kategorie": "natur",
+  "titel": "Gibraltar Mountain (apes, birds)"
+ },
+ {
+  "t": 391.66,
+  "dauer": 3.0,
+  "id": "182822",
+  "suche": "cannon shot",
+  "anlass": "fought",
+  "kategorie": "krieg",
+  "titel": "Artillery Shots.flac"
+ },
+ {
+  "t": 409.82,
+  "dauer": 4.0,
+  "id": "438633",
+  "suche": "cavalry charge",
+  "anlass": "Cossacks",
+  "kategorie": "krieg",
+  "titel": "G39-16-Bugle Call.wav"
+ },
+ {
+  "t": 418.16,
+  "dauer": 8.0,
+  "id": "262243",
+  "suche": "blizzard",
+  "anlass": "Snow",
+  "kategorie": "natur",
+  "titel": "Windstorm.wav"
+ },
+ {
+  "t": 427.27,
+  "dauer": 4.0,
+  "id": "734665",
+  "suche": "fire crackling",
+  "anlass": "burned",
+  "kategorie": "natur",
+  "titel": "Candle & oil lamps - Lighting"
+ },
+ {
+  "t": 431.74,
+  "dauer": 5.0,
+  "id": "815124",
+  "suche": "river stream",
+  "anlass": "Berezina",
+  "kategorie": "natur",
+  "titel": "Little river"
+ },
+ {
+  "t": 440.23,
+  "dauer": 3.0,
+  "id": "753925",
+  "suche": "wood chopping",
+  "anlass": "built",
+  "kategorie": "handwerk",
+  "titel": "Axe chopping wood"
+ },
+ {
+  "t": 448.62,
+  "dauer": 3.0,
+  "id": "546604",
+  "suche": "snow footsteps",
+  "anlass": "sledge",
+  "kategorie": "natur",
+  "titel": "Footsteps_Mountain_Boots_Frozen_Grass_Mono.wav"
+ },
+ {
+  "t": 463.87,
+  "dauer": 1.06,
+  "id": "447932",
+  "suche": "map paper",
+  "anlass": "charts",
+  "kategorie": "uebergang",
+  "titel": "Paper"
+ },
+ {
+  "t": 485.05,
+  "dauer": 4.0,
+  "id": "546869",
+  "suche": "wind howling",
+  "anlass": "temperature",
+  "kategorie": "natur",
+  "titel": "ATM INT Wind Howl Cold Winter 11 (stereo).wav"
+ },
+ {
+  "t": 520.05,
+  "dauer": 3.0,
+  "id": "252793",
+  "suche": "printing press",
+  "anlass": "printed",
+  "kategorie": "technik",
+  "titel": "press.WAV"
+ },
+ {
+  "t": 524.33,
+  "dauer": 3.0,
+  "id": "725203",
+  "suche": "boom low",
+  "anlass": "cold",
+  "kategorie": "uebergang",
+  "titel": "Bass Hit"
+ },
+ {
+  "t": 537.15,
+  "dauer": 3.0,
+  "id": "685732",
+  "suche": "impact cinematic",
+  "anlass": "throne",
+  "kategorie": "uebergang",
+  "titel": "Long hit reverb"
+ }
+]
