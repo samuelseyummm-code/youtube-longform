@@ -1,0 +1,359 @@
+1
+00:00:01,001 --> 00:00:06,647
+October 1347, the harbour of Messina, on the island of Sicily.
+
+2
+00:00:07,327 --> 00:00:13,794
+12 merchant ships from the Black Sea sail in, and many sailors on board are sick or already dead.
+
+3
+00:00:14,455 --> 00:00:20,181
+Within 4 years, about 1 in every 3 people in Europe will die of the same disease.
+
+4
+00:00:20,941 --> 00:00:22,323
+But here is the strange part.
+
+5
+00:00:23,064 --> 00:00:27,768
+If you are one of the survivors, your life will probably get better, not worse.
+
+6
+00:00:28,549 --> 00:00:33,274
+So how did this disease reach Europe, and why did it leave such a different world behind?
+
+7
+00:00:33,995 --> 00:00:38,980
+To find out, we have to go back 9 years, to a valley far away in the east.
+
+8
+00:00:40,902 --> 00:00:50,772
+In 1338 and 1339, near Lake Issyk-Kul in today's Kyrgyzstan, a small Christian community buried unusually many of its dead.
+
+9
+00:00:51,553 --> 00:00:55,136
+On some gravestones, they wrote that the person had died of a pestilence.
+
+10
+00:00:55,897 --> 00:00:57,699
+Was this where the Black Death started?
+
+11
+00:00:58,420 --> 00:01:03,865
+In 2022, scientists tested the teeth of people buried there for very old DNA.
+
+12
+00:01:04,626 --> 00:01:08,990
+They found the germ that causes plague, a bacterium called Yersinia pestis.
+
+13
+00:01:09,731 --> 00:01:13,295
+And it was the ancestor of the plague that would later kill millions in Europe.
+
+14
+00:01:13,975 --> 00:01:17,679
+The germ still lives in wild marmots in these mountains, the Tian Shan.
+
+15
+00:01:18,380 --> 00:01:21,343
+But Messina is more than 5 thousand kilometres away.
+
+16
+00:01:22,044 --> 00:01:25,027
+How did a germ from a mountain valley cross half a continent?
+
+17
+00:01:26,869 --> 00:01:28,210
+The answer is trade.
+
+18
+00:01:28,971 --> 00:01:33,595
+In the 1300s, Mongol rulers controlled the land from China to the Black Sea.
+
+19
+00:01:34,396 --> 00:01:40,603
+Merchants carried silk and spices along the Silk Road, and with the goods travelled rats, fleas and sick people.
+
+20
+00:01:41,303 --> 00:01:49,031
+By 1346, the plague had reached the Mongol army that was besieging Caffa, a trading town in Crimea run by merchants from Genoa.
+
+21
+00:01:49,712 --> 00:01:54,176
+An Italian writer, Gabriele de Mussis, told a famous story about this siege.
+
+22
+00:01:54,917 --> 00:02:00,843
+He wrote that the Mongols threw the bodies of plague victims over the walls, and that the Genoese then fled home by ship.
+
+23
+00:02:01,624 --> 00:02:03,065
+It sounds like the perfect answer.
+
+24
+00:02:03,826 --> 00:02:05,368
+But historians have their doubts.
+
+25
+00:02:06,229 --> 00:02:08,751
+De Mussis was probably never in Caffa himself.
+
+26
+00:02:09,572 --> 00:02:14,938
+Many scholars think the plague simply travelled on normal trading ships, together with the rats and fleas on board.
+
+27
+00:02:15,718 --> 00:02:22,886
+Either way, by the summer of 1347 it had reached Constantinople, and in October, those 12 ships reached Messina.
+
+28
+00:02:23,606 --> 00:02:25,909
+The people of Messina chased the ships out of the harbour.
+
+29
+00:02:26,810 --> 00:02:30,734
+But it was too late, and the disease was about to move faster than anyone had ever seen.
+
+30
+00:02:32,636 --> 00:02:35,739
+By November 1347, it reached Marseille in France.
+
+31
+00:02:36,540 --> 00:02:39,182
+In January 1348, Genoa and Pisa.
+
+32
+00:02:39,963 --> 00:02:40,924
+In March, Florence.
+
+33
+00:02:41,745 --> 00:02:47,250
+There, the writer Giovanni Boccaccio described painful swellings in the armpit or the neck, called buboes.
+
+34
+00:02:48,011 --> 00:02:50,314
+They gave the disease its name: bubonic plague.
+
+35
+00:02:51,074 --> 00:02:54,097
+Florence may have lost more than half of its people in just a few months.
+
+36
+00:02:54,858 --> 00:02:58,842
+In the summer of 1348, the plague reached Paris and the south coast of England.
+
+37
+00:02:59,543 --> 00:03:03,147
+By the end of 1349, it was in London, the German lands and Norway.
+
+38
+00:03:03,827 --> 00:03:05,849
+But how could one disease move so fast?
+
+39
+00:03:06,590 --> 00:03:09,273
+For a long time, the answer seemed simple: black rats.
+
+40
+00:03:10,054 --> 00:03:12,816
+Rats lived on every ship, and their fleas can carry the germ.
+
+41
+00:03:13,557 --> 00:03:19,143
+But in 2018, scientists in Oslo compared death records from plague outbreaks in 9 European cities.
+
+42
+00:03:19,864 --> 00:03:25,369
+Their computer models suggested that human fleas and body lice spread the plague from person to person better than rats could.
+
+43
+00:03:26,110 --> 00:03:28,693
+Not every scientist agrees, and the question is still open.
+
+44
+00:03:29,413 --> 00:03:33,578
+But one thing is clear: the people of 1348 had no idea about any of this.
+
+45
+00:03:35,580 --> 00:03:37,081
+So what did they think was killing them?
+
+46
+00:03:37,802 --> 00:03:42,547
+In October 1348, the doctors of the University of Paris wrote a report for the King of France.
+
+47
+00:03:43,308 --> 00:03:48,052
+They blamed the sky: a meeting of the planets Saturn, Jupiter and Mars in 1345.
+
+48
+00:03:48,913 --> 00:03:50,415
+This, they believed, had poisoned the air.
+
+49
+00:03:51,316 --> 00:03:54,539
+So people carried sweet-smelling herbs and burned fires to clean the air.
+
+50
+00:03:55,380 --> 00:03:56,861
+Others believed God was punishing them.
+
+51
+00:03:57,642 --> 00:04:00,986
+Groups called flagellants whipped themselves in public to ask for forgiveness.
+
+52
+00:04:01,746 --> 00:04:03,909
+And in many towns, people looked for someone to blame.
+
+53
+00:04:04,769 --> 00:04:07,372
+Jewish communities were falsely accused of poisoning the wells.
+
+54
+00:04:08,133 --> 00:04:11,717
+Pope Clement the Sixth said this was a lie, because Jews were dying of the plague too.
+
+55
+00:04:12,537 --> 00:04:16,261
+But in many towns, Jewish people were killed anyway, and whole communities were destroyed.
+
+56
+00:04:17,002 --> 00:04:18,624
+None of these ideas could stop the disease.
+
+57
+00:04:19,464 --> 00:04:21,006
+So was there anything that actually worked?
+
+58
+00:04:22,968 --> 00:04:27,352
+One answer came from a small trading city on the Adriatic Sea: Ragusa, today called Dubrovnik.
+
+59
+00:04:28,093 --> 00:04:30,976
+In July 1377, its city council made a new law.
+
+60
+00:04:31,757 --> 00:04:36,181
+Ships and travellers from plague areas had to wait 30 days on a nearby island before they could enter the city.
+
+61
+00:04:36,942 --> 00:04:39,004
+Later, other cities made the waiting time 40 days.
+
+62
+00:04:39,765 --> 00:04:43,229
+In Italian, 40 is quaranta, and that is where our word quarantine comes from.
+
+63
+00:04:44,009 --> 00:04:45,891
+The people of Ragusa did not know about germs.
+
+64
+00:04:46,592 --> 00:04:49,215
+But they had noticed that the disease arrived with people and their goods.
+
+65
+00:04:49,976 --> 00:04:52,138
+And that brings us back to the strangest part of this story.
+
+66
+00:04:54,160 --> 00:04:56,242
+Why did life get better for the people who survived?
+
+67
+00:04:57,003 --> 00:04:59,305
+Imagine you are a peasant in England in 1350.
+
+68
+00:05:00,246 --> 00:05:03,549
+Before the plague, there were many people and not enough land, so workers were cheap.
+
+69
+00:05:04,550 --> 00:05:06,893
+Now, in many villages, almost half of the people are gone.
+
+70
+00:05:07,774 --> 00:05:10,737
+The fields still have to be ploughed, but there are far fewer hands to do it.
+
+71
+00:05:11,698 --> 00:05:14,300
+So you can ask for more money, or move to a lord who pays better.
+
+72
+00:05:15,241 --> 00:05:21,788
+In 1351, the English parliament passed the Statute of Labourers, a law to keep wages at the level of 1346, before the plague.
+
+73
+00:05:22,569 --> 00:05:22,949
+Did it work?
+
+74
+00:05:23,730 --> 00:05:25,291
+For a few years, it held wages down.
+
+75
+00:05:26,072 --> 00:05:30,156
+But many lords broke the law themselves to keep their workers, and in the long run, wages rose anyway.
+
+76
+00:05:30,957 --> 00:05:36,062
+Anger at rules like this helped cause the Peasants' Revolt in 1381, when thousands of rebels marched on London.
+
+77
+00:05:37,124 --> 00:05:37,884
+The revolt failed.
+
+78
+00:05:38,565 --> 00:05:43,971
+But over the next 100 years, serfdom, the system that tied peasants to their lord's land, slowly died out in England.
+
+79
+00:05:45,892 --> 00:05:48,896
+So, how did the Black Death reach Europe, and why did it change so much?
+
+80
+00:05:50,097 --> 00:05:55,062
+It began around 1338 in Central Asia, and Mongol trade routes and Italian ships carried it west.
+
+81
+00:05:56,123 --> 00:05:59,687
+It killed about a third of Europe, and some historians think it was half or even more.
+
+82
+00:06:01,268 --> 00:06:04,491
+And because so many people died, the work of every survivor was worth more.
+
+83
+00:06:05,953 --> 00:06:10,478
+Workers earned better pay, many families ate better, and the old order of the Middle Ages began to crack.
+
+84
+00:06:12,139 --> 00:06:13,220
+But there is one more twist.
+
+85
+00:06:14,482 --> 00:06:15,943
+The plague never fully disappeared.
+
+86
+00:06:17,144 --> 00:06:23,070
+In 1894, it broke out in Hong Kong, and a doctor named Alexandre Yersin finally saw the germ under his microscope.
+
+87
+00:06:24,552 --> 00:06:26,994
+That is why it carries his name today: Yersinia pestis.
+
+88
+00:06:28,476 --> 00:06:31,499
+And today, plague can be cured with antibiotics, if it is treated early.
+
+89
+00:06:33,000 --> 00:06:38,106
+Next time: the fall of Constantinople in 1453, the city that had stood for 1000 years.
+
+90
+00:06:39,587 --> 00:06:41,890
+If you want to see it, subscribe to Schwarze Epochen.
