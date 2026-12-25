@@ -68,8 +68,10 @@
    "hauptfrage": "Wie kam die Pest nach Europa, und warum änderte sie danach so viel?",
    "schulstoff": "Kl. 7 Mittelalter",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "06_pest",
+   "geaendert": "2026-12-25T01:34:23"
   },
   {
    "nr": 7,
