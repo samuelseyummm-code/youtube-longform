@@ -86,3 +86,14 @@ Geprüft per Websuche am 26.12.2026 (Wikipedia „Fall of Constantinople“, „
 - https://www.historynet.com/the-guns-of-constantinople/
 - https://wikipedia.com/wiki/Giovanni_Giustiniani
 - https://archive.blogs.harvard.edu/cqtwo/2010/05/29/bar-the-kerkoporta/
+
+## Musik
+Pixabay-Titel laut `produktion/sounds/LIZENZEN.md`, Abschnitte in `ton.py`. Am 26.12.2026 alle fünf Seiten abgerufen (Web-Abruf aus der Cloud): weiterhin „Free for use under the Pixabay Content License“, kein „Content ID Registered“, keine KI-Kennzeichnung.
+
+## Stimme und Bild (26.12.2026)
+- Stimme (GitHub Actions „Stimme“, 1 Gemini-Anfrage): **6:58 min** (418,4 s) bei 1.184 Wörtern (ca. 170 Wörter/min), kürzer als die Zielvorgabe 7:30–8:00. Satzprüfung: nichts auffällig (niedrigste Ähnlichkeit 0,91, Satz 96).
+- Standbilder geprüft: je Satz eine Aufnahme (97) in 11 Kontaktbögen, danach zwei Runden Nachkontrolle (28 + 15 Aufnahmen, dazu Kapitelkarten). Korrigiert: Reichsteilung als Rechtecke statt Umrissen (jetzt grobe Polygone West/Ost), Pfeile im Stadtplan überdeckten Beschriftungen (jetzt Wasser hervorgehoben), Zeitleiste der Belagerungen mit überlappenden Namen (gestreckt), Edirne/Konstantinopel-Beschriftung überlappt, „NOT HERE“- und „BLOCKED“-Stempel über Beschriftungen, Kapitelkarte „The Harbour“ über Kartenbeschriftung, Zelte, Fahnen, Angreifer und Spaziergänger im Untertitelbereich (nach oben gesetzt), Orban als Schatten neben dem Kaiser, Maßangabe „ABOUT 8 M“ kaum lesbar, Szene „Schiffe über Land“ zu dunkel (neu: Abendlicht, große Galeere auf Stämmen, Ochsen am Seil), Tunnel-Querschnitt zu dunkel, Hagia Sophia verschwand in der Mauer (eigener Hintergrund), zu breite Überschriften verkleinert, Antwort-Symbole mit überlappenden Untertexten (gekürzt, weiter auseinander), Mauerdurchbruch als Schutthaufen.
+- Effekte: 61 aus der CC0-Sammlung, 61 verschiedene, `sfx_pruefen.py` ohne Fehler und Hinweise.
+- Titel „How Constantinople Fell in 53 Days“ (title.py 100/100; Planungstitel „The Day Constantinople Fell“ 90/100, ohne Zahl). Vorschaubild „SHIPS OVER LAND?“ (nicht aus dem Titel, title.py: verschiedene Wörter).
+- Kapitel aus den echten Satzzeiten (je 0,6 s vor Satzbeginn): 0:00, 0:47, 2:01, 2:55, 3:34, 4:24, 4:59, 5:48.
+- Hinweis: Primärquellen (Sphrantzes, Doukas, Kritoboulos) und Runciman sind über die Sekundärquellen (Wikipedia, World History Encyclopedia) zitiert, nicht selbst eingesehen.

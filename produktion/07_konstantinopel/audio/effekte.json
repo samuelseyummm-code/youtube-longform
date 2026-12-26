@@ -1,0 +1,551 @@
+[
+ {
+  "t": 2.46,
+  "dauer": 8.0,
+  "id": "534353",
+  "suche": "wind howling",
+  "anlass": "night",
+  "kategorie": "natur",
+  "titel": "Wind_howl_minor.mp3"
+ },
+ {
+  "t": 6.85,
+  "dauer": 5.0,
+  "id": "378639",
+  "suche": "fire crackling",
+  "anlass": "walls",
+  "kategorie": "natur",
+  "titel": "fire_short.wav"
+ },
+ {
+  "t": 14.93,
+  "dauer": 3.0,
+  "id": "162560",
+  "suche": "sword draw",
+  "anlass": "defenders",
+  "kategorie": "krieg",
+  "titel": "Drawing sword"
+ },
+ {
+  "t": 17.56,
+  "dauer": 4.16,
+  "id": "814882",
+  "suche": "war drums",
+  "anlass": "army",
+  "kategorie": "uebergang",
+  "titel": "Sound Design Elements Impact SFX PS 088"
+ },
+ {
+  "t": 20.2,
+  "dauer": 4.0,
+  "id": "204348",
+  "suche": "campfire",
+  "anlass": "waiting",
+  "kategorie": "natur",
+  "titel": "Crackling Fire"
+ },
+ {
+  "t": 29.03,
+  "dauer": 3.47,
+  "id": "746474",
+  "suche": "riser cinematic",
+  "anlass": "morning",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 069"
+ },
+ {
+  "t": 50.07,
+  "dauer": 4.0,
+  "id": "207439",
+  "suche": "church bell",
+  "anlass": "Constantine",
+  "kategorie": "stadt",
+  "titel": "church_bell_2"
+ },
+ {
+  "t": 68.87,
+  "dauer": 5.0,
+  "id": "341491",
+  "suche": "ocean waves",
+  "anlass": "water",
+  "kategorie": "wasser",
+  "titel": "waves.wav"
+ },
+ {
+  "t": 74.11,
+  "dauer": 3.0,
+  "id": "530988",
+  "suche": "stone scrape",
+  "anlass": "Walls",
+  "kategorie": "handwerk",
+  "titel": "moving stone platform.wav"
+ },
+ {
+  "t": 87.43,
+  "dauer": 4.0,
+  "id": "427979",
+  "suche": "arrow whoosh",
+  "anlass": "Arabs",
+  "kategorie": "krieg",
+  "titel": "Short Whoosh, 13x"
+ },
+ {
+  "t": 91.41,
+  "dauer": 2.0,
+  "id": "826216",
+  "suche": "hit deep",
+  "anlass": "failed",
+  "kategorie": "uebergang",
+  "titel": "POWERFUL RUMBLY HELLISH IMPACT"
+ },
+ {
+  "t": 98.52,
+  "dauer": 1.0,
+  "id": "384902",
+  "suche": "chainmail",
+  "anlass": "knights",
+  "kategorie": "krieg",
+  "titel": "Knight Left Footstep Forest/Grass 4 (With Chainmail)"
+ },
+ {
+  "t": 105.06,
+  "dauer": 5.0,
+  "id": "636556",
+  "suche": "harbor ambience",
+  "anlass": "harbour",
+  "kategorie": "wasser",
+  "titel": "harbor-ambiance.WAV"
+ },
+ {
+  "t": 118.6,
+  "dauer": 3.0,
+  "id": "392180",
+  "suche": "battle horn",
+  "anlass": "Ottoman",
+  "kategorie": "krieg",
+  "titel": "Battle_horn_1.wav"
+ },
+ {
+  "t": 123.24,
+  "dauer": 3.0,
+  "id": "456966",
+  "suche": "fanfare trumpet",
+  "anlass": "sultan",
+  "kategorie": "palast",
+  "titel": "Success Fanfare Trumpets.mp3"
+ },
+ {
+  "t": 136.67,
+  "dauer": 2.5,
+  "id": "478238",
+  "suche": "brick",
+  "anlass": "fortress",
+  "kategorie": "handwerk",
+  "titel": "Planks Clattering"
+ },
+ {
+  "t": 143.7,
+  "dauer": 4.0,
+  "id": "478667",
+  "suche": "ship creaking",
+  "anlass": "ships",
+  "kategorie": "wasser",
+  "titel": "Creaking Wooden Floor"
+ },
+ {
+  "t": 142.98,
+  "dauer": 3.0,
+  "id": "581597",
+  "suche": "cannon shot",
+  "anlass": "guns",
+  "kategorie": "krieg",
+  "titel": "Gun Cannon"
+ },
+ {
+  "t": 152.73,
+  "dauer": 3.0,
+  "id": "321889",
+  "suche": "blacksmith anvil",
+  "anlass": "Orban",
+  "kategorie": "stadt",
+  "titel": "Hammer and anvil"
+ },
+ {
+  "t": 159.36,
+  "dauer": 2.0,
+  "id": "119831",
+  "suche": "coin drop",
+  "anlass": "pay",
+  "kategorie": "palast",
+  "titel": "Coindrop_porcelain.aif"
+ },
+ {
+  "t": 161.46,
+  "dauer": 1.8,
+  "id": "213979",
+  "suche": "coins",
+  "anlass": "sultan",
+  "kategorie": "palast",
+  "titel": "coin clatter 3.wav"
+ },
+ {
+  "t": 164.26,
+  "dauer": 4.0,
+  "id": "784053",
+  "suche": "big fire burning",
+  "anlass": "bronze",
+  "kategorie": "natur",
+  "titel": "Plane Crash Ambiance v1"
+ },
+ {
+  "t": 171.43,
+  "dauer": 3.0,
+  "id": "401636",
+  "suche": "cattle",
+  "anlass": "oxen",
+  "kategorie": "tiere",
+  "titel": "cows_mooing_mono_4824.wav"
+ },
+ {
+  "t": 172.35,
+  "dauer": 3.0,
+  "id": "53488",
+  "suche": "carriage wheels",
+  "anlass": "pull",
+  "kategorie": "stadt",
+  "titel": "horse_arches.wav"
+ },
+ {
+  "t": 177.27,
+  "dauer": 3.12,
+  "id": "637107",
+  "suche": "marching army",
+  "anlass": "siege",
+  "kategorie": "krieg",
+  "titel": "MARCHING_SOUND.mp3"
+ },
+ {
+  "t": 184.46,
+  "dauer": 3.0,
+  "id": "734707",
+  "suche": "cannon shot",
+  "anlass": "guns",
+  "kategorie": "stadt",
+  "titel": "Big Door Slam."
+ },
+ {
+  "t": 187.5,
+  "dauer": 2.5,
+  "id": "550342",
+  "suche": "stone drop",
+  "anlass": "towers",
+  "kategorie": "handwerk",
+  "titel": "Foley_Stones_Falls_Debris_Stereo_DR05.wav"
+ },
+ {
+  "t": 193.55,
+  "dauer": 3.0,
+  "id": "490325",
+  "suche": "clock ticking",
+  "anlass": "reload",
+  "kategorie": "palast",
+  "titel": "Clock_03"
+ },
+ {
+  "t": 197.47,
+  "dauer": 3.0,
+  "id": "265035",
+  "suche": "wood chopping",
+  "anlass": "wood",
+  "kategorie": "handwerk",
+  "titel": "woodcutter.wav"
+ },
+ {
+  "t": 202.24,
+  "dauer": 3.0,
+  "id": "481925",
+  "suche": "chainmail",
+  "anlass": "Genoa",
+  "kategorie": "krieg",
+  "titel": "R26-20-Foley Saddle Leather and Chains.wav"
+ },
+ {
+  "t": 206.26,
+  "dauer": 1.17,
+  "id": "326868",
+  "suche": "sword clash",
+  "anlass": "attacked",
+  "kategorie": "krieg",
+  "titel": "Sword_Clash (7).wav"
+ },
+ {
+  "t": 222.38,
+  "dauer": 3.0,
+  "id": "387240",
+  "suche": "chains rattle",
+  "anlass": "chain",
+  "kategorie": "stadt",
+  "titel": "chain"
+ },
+ {
+  "t": 228.24,
+  "dauer": 4.0,
+  "id": "448975",
+  "suche": "sail flapping",
+  "anlass": "ships",
+  "kategorie": "wasser",
+  "titel": "flag.wav"
+ },
+ {
+  "t": 230.09,
+  "dauer": 3.0,
+  "id": "588307",
+  "suche": "rowing oars",
+  "anlass": "fleet",
+  "kategorie": "wasser",
+  "titel": "rowing boat from inside.wav"
+ },
+ {
+  "t": 233.79,
+  "dauer": 2.0,
+  "id": "755971",
+  "suche": "hit deep",
+  "anlass": "defeat",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 100"
+ },
+ {
+  "t": 240.94,
+  "dauer": 4.0,
+  "id": "130364",
+  "suche": "rope creak",
+  "anlass": "hill",
+  "kategorie": "wasser",
+  "titel": "Slow Creaking Stereo.wav"
+ },
+ {
+  "t": 245.26,
+  "dauer": 3.0,
+  "id": "691475",
+  "suche": "cattle",
+  "anlass": "oxen",
+  "kategorie": "tiere",
+  "titel": "goat.mp3"
+ },
+ {
+  "t": 245.7,
+  "dauer": 3.0,
+  "id": "391946",
+  "suche": "rope pull",
+  "anlass": "pulled",
+  "kategorie": "handwerk",
+  "titel": "ropes"
+ },
+ {
+  "t": 253.93,
+  "dauer": 4.0,
+  "id": "537853",
+  "suche": "seagulls",
+  "anlass": "harbour",
+  "kategorie": "wasser",
+  "titel": "Many seagulls.wav"
+ },
+ {
+  "t": 270.69,
+  "dauer": 4.0,
+  "id": "177031",
+  "suche": "cave drips",
+  "anlass": "tunnels",
+  "kategorie": "natur",
+  "titel": "Droplets in a cave"
+ },
+ {
+  "t": 275.93,
+  "dauer": 1.93,
+  "id": "669449",
+  "suche": "stone scrape",
+  "anlass": "digging",
+  "kategorie": "handwerk",
+  "titel": "SFX_stone_scrap_massive_01.wav"
+ },
+ {
+  "t": 279.63,
+  "dauer": 3.0,
+  "id": "203281",
+  "suche": "earthquake rumble",
+  "anlass": "destroyed",
+  "kategorie": "natur",
+  "titel": "EARTHQUAKE OR DISTANT SPACE SHUTTLE RUMBLE.WAV"
+ },
+ {
+  "t": 287.16,
+  "dauer": 4.0,
+  "id": "563764",
+  "suche": "campfire",
+  "anlass": "peace",
+  "kategorie": "natur",
+  "titel": "bonfire flames sizzling"
+ },
+ {
+  "t": 293.37,
+  "dauer": 3.0,
+  "id": "475376",
+  "suche": "owl",
+  "anlass": "moon",
+  "kategorie": "tiere",
+  "titel": "night_forest_owl.WAV"
+ },
+ {
+  "t": 296.15,
+  "dauer": 5.0,
+  "id": "817225",
+  "suche": "tension drone",
+  "anlass": "eclipse",
+  "kategorie": "uebergang",
+  "titel": "Atmosphere_SciFi_Bunker_Loop_Stereo"
+ },
+ {
+  "t": 303.14,
+  "dauer": 4.0,
+  "id": "546791",
+  "suche": "marching army",
+  "anlass": "midnight",
+  "kategorie": "krieg",
+  "titel": "Chân Lính"
+ },
+ {
+  "t": 305.98,
+  "dauer": 1.51,
+  "id": "326867",
+  "suche": "sword clash",
+  "anlass": "attacked",
+  "kategorie": "krieg",
+  "titel": "Sword_Clash (9).wav"
+ },
+ {
+  "t": 311.85,
+  "dauer": 3.0,
+  "id": "714562",
+  "suche": "battle horn",
+  "anlass": "Janissaries",
+  "kategorie": "krieg",
+  "titel": "War Horn Dark Cinematic Sound Effect"
+ },
+ {
+  "t": 315.49,
+  "dauer": 2.5,
+  "id": "822677",
+  "suche": "impact cinematic",
+  "anlass": "wounded",
+  "kategorie": "uebergang",
+  "titel": "Sound Design Elements Impact SFX PS 100"
+ },
+ {
+  "t": 321.58,
+  "dauer": 1.49,
+  "id": "207779",
+  "suche": "crowd gasp",
+  "anlass": "panic",
+  "kategorie": "menschen",
+  "titel": "Gasp.wav"
+ },
+ {
+  "t": 327.28,
+  "dauer": 3.0,
+  "id": "264471",
+  "suche": "door creak",
+  "anlass": "gate",
+  "kategorie": "stadt",
+  "titel": "Door Creaking 01"
+ },
+ {
+  "t": 335.25,
+  "dauer": 4.0,
+  "id": "267246",
+  "suche": "crowd cheer",
+  "anlass": "flags",
+  "kategorie": "menschen",
+  "titel": "BerlinGameScene.com Crowd Cheer 4"
+ },
+ {
+  "t": 345.98,
+  "dauer": 4.0,
+  "id": "494300",
+  "suche": "church bell",
+  "anlass": "fallen",
+  "kategorie": "stadt",
+  "titel": "campanas iglesia_SIBGA.wav"
+ },
+ {
+  "t": 357.13,
+  "dauer": 2.5,
+  "id": "263895",
+  "suche": "boom low",
+  "anlass": "cannons",
+  "kategorie": "uebergang",
+  "titel": "Sub Rush 2"
+ },
+ {
+  "t": 360.88,
+  "dauer": 2.5,
+  "id": "31107",
+  "suche": "ship bell",
+  "anlass": "ships",
+  "kategorie": "wasser",
+  "titel": "HF-Request Harbor Bell [remix]Glaneurdesonsriver.wav"
+ },
+ {
+  "t": 372.33,
+  "dauer": 3.0,
+  "id": "382025",
+  "suche": "heartbeat",
+  "anlass": "panic",
+  "kategorie": "uebergang",
+  "titel": "Heartbeat Drone.wav"
+ },
+ {
+  "t": 377.13,
+  "dauer": 4.0,
+  "id": "329674",
+  "suche": "cathedral reverb",
+  "anlass": "church",
+  "kategorie": "kirche",
+  "titel": "Cathedral_Reverb_JUMPSCARE.ogg"
+ },
+ {
+  "t": 384.8,
+  "dauer": 1.4,
+  "id": "565700",
+  "suche": "medieval market",
+  "anlass": "Istanbul",
+  "kategorie": "stadt",
+  "titel": "Coin Bag Jangling Shake.wav"
+ },
+ {
+  "t": 391.26,
+  "dauer": 2.0,
+  "id": "336372",
+  "suche": "page turn",
+  "anlass": "historians",
+  "kategorie": "uebergang",
+  "titel": "Book_Turning_Pages_03.wav"
+ },
+ {
+  "t": 401.88,
+  "dauer": 4.0,
+  "id": "465299",
+  "suche": "footsteps stone",
+  "anlass": "walk",
+  "kategorie": "menschen",
+  "titel": "Concrete Footsteps"
+ },
+ {
+  "t": 411.14,
+  "dauer": 5.0,
+  "id": "454361",
+  "suche": "wind desert",
+  "anlass": "Egypt",
+  "kategorie": "natur",
+  "titel": "wind light desert day steady eerie with crickets.flac"
+ }
+]
