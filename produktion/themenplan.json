@@ -80,8 +80,10 @@
    "hauptfrage": "Wie fiel die Stadt, die 1000 Jahre jedem Angriff standhielt?",
    "schulstoff": "Kl. 7",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "in_arbeit",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "07_konstantinopel",
+   "geaendert": "2026-12-26T00:08:22"
   },
   {
    "nr": 8,
