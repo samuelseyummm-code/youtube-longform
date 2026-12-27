@@ -1,0 +1,488 @@
+[
+ {
+  "t": 0.78,
+  "dauer": 8.0,
+  "id": "587911",
+  "suche": "night crickets",
+  "anlass": "Egypt",
+  "kategorie": "natur",
+  "titel": "Country night.wav"
+ },
+ {
+  "t": 8.01,
+  "dauer": 4.0,
+  "id": "324211",
+  "suche": "heartbeat",
+  "anlass": "hidden",
+  "kategorie": "uebergang",
+  "titel": "Yidan's Heartbeat.wav"
+ },
+ {
+  "t": 22.12,
+  "dauer": 5.0,
+  "id": "552485",
+  "suche": "river stream",
+  "anlass": "reeds",
+  "kategorie": "natur",
+  "titel": "Water Flowing into Underground Sinkhole"
+ },
+ {
+  "t": 26.75,
+  "dauer": 1.89,
+  "id": "398039",
+  "suche": "splash",
+  "anlass": "Nile",
+  "kategorie": "wasser",
+  "titel": "water splash 2"
+ },
+ {
+  "t": 30.75,
+  "dauer": 4.0,
+  "id": "715351",
+  "suche": "riser cinematic",
+  "anlass": "Moses",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 060"
+ },
+ {
+  "t": 46.99,
+  "dauer": 2.0,
+  "id": "711656",
+  "suche": "brick",
+  "anlass": "bricks",
+  "kategorie": "handwerk",
+  "titel": "Brick crash"
+ },
+ {
+  "t": 54.74,
+  "dauer": 1.12,
+  "id": "347149",
+  "suche": "stone scrape",
+  "anlass": "build",
+  "kategorie": "handwerk",
+  "titel": "Stone,Block,Drag,Wood,Grind.wav"
+ },
+ {
+  "t": 60.1,
+  "dauer": 3.0,
+  "id": "415112",
+  "suche": "sweeping",
+  "anlass": "straw",
+  "kategorie": "handwerk",
+  "titel": "Sweeping Beans.wav"
+ },
+ {
+  "t": 66.13,
+  "dauer": 3.0,
+  "id": "596522",
+  "suche": "rope pull",
+  "anlass": "pyramids",
+  "kategorie": "handwerk",
+  "titel": "Parachute Opening.wav"
+ },
+ {
+  "t": 68.09,
+  "dauer": 5.0,
+  "id": "697217",
+  "suche": "wind desert",
+  "anlass": "Pyramid",
+  "kategorie": "natur",
+  "titel": "Looping Gentle Wind Ambience on an Open Desert Plain.wav"
+ },
+ {
+  "t": 81.2,
+  "dauer": 4.0,
+  "id": "23163",
+  "suche": "cave drips",
+  "anlass": "tomb",
+  "kategorie": "natur",
+  "titel": "drip.mp3"
+ },
+ {
+  "t": 87.07,
+  "dauer": 3.0,
+  "id": "649240",
+  "suche": "well bucket",
+  "anlass": "workers",
+  "kategorie": "handwerk",
+  "titel": "water well with knob and rope.wav"
+ },
+ {
+  "t": 88.23,
+  "dauer": 2.0,
+  "id": "542330",
+  "suche": "brick",
+  "anlass": "bricks",
+  "kategorie": "handwerk",
+  "titel": "BricksFalling_OWI.wav"
+ },
+ {
+  "t": 109.05,
+  "dauer": 4.0,
+  "id": "442475",
+  "suche": "river stream",
+  "anlass": "Nile",
+  "kategorie": "natur",
+  "titel": "Big waterfall in forest.wav"
+ },
+ {
+  "t": 115.88,
+  "dauer": 2.36,
+  "id": "584322",
+  "suche": "footsteps gravel",
+  "anlass": "visitors",
+  "kategorie": "menschen",
+  "titel": "Abrupt stopping on gravel road.wav"
+ },
+ {
+  "t": 126.37,
+  "dauer": 2.0,
+  "id": "399080",
+  "suche": "pottery",
+  "anlass": "pottery",
+  "kategorie": "handwerk",
+  "titel": "Clay Pottery Drop ’n’ Break"
+ },
+ {
+  "t": 129.63,
+  "dauer": 0.91,
+  "id": "504610",
+  "suche": "scroll unroll",
+  "anlass": "papyrus",
+  "kategorie": "krieg",
+  "titel": "Knife slice"
+ },
+ {
+  "t": 140.16,
+  "dauer": 3.0,
+  "id": "523249",
+  "suche": "quill writing",
+  "anlass": "Shiphrah",
+  "kategorie": "natur",
+  "titel": "Crackling"
+ },
+ {
+  "t": 148.49,
+  "dauer": 1.32,
+  "id": "243400",
+  "suche": "reverse whoosh",
+  "anlass": "person",
+  "kategorie": "uebergang",
+  "titel": "woosh.wav"
+ },
+ {
+  "t": 165.99,
+  "dauer": 2.0,
+  "id": "448115",
+  "suche": "splash",
+  "anlass": "river",
+  "kategorie": "wasser",
+  "titel": "Bucket drop into the well with water spilling Far"
+ },
+ {
+  "t": 180.64,
+  "dauer": 4.0,
+  "id": "437006",
+  "suche": "ocean waves",
+  "anlass": "river",
+  "kategorie": "wasser",
+  "titel": "Ambience : Beach - 1"
+ },
+ {
+  "t": 188.43,
+  "dauer": 2.0,
+  "id": "457916",
+  "suche": "book pages",
+  "anlass": "copy",
+  "kategorie": "palast",
+  "titel": "Turn over the book page 2"
+ },
+ {
+  "t": 198.66,
+  "dauer": 3.0,
+  "id": "169289",
+  "suche": "singing bowl",
+  "anlass": "Egyptian",
+  "kategorie": "kirche",
+  "titel": "Gong Bell (monkay's Singing Bowl [modified])"
+ },
+ {
+  "t": 211.21,
+  "dauer": 3.0,
+  "id": "473523",
+  "suche": "gong",
+  "anlass": "Pharaoh",
+  "kategorie": "kirche",
+  "titel": "Black Gong"
+ },
+ {
+  "t": 215.92,
+  "dauer": 3.0,
+  "id": "613275",
+  "suche": "thunder",
+  "anlass": "disaster",
+  "kategorie": "natur",
+  "titel": "Thunder_recorded_2021_Summer.wav"
+ },
+ {
+  "t": 219.84,
+  "dauer": 2.0,
+  "id": "394285",
+  "suche": "sub drop",
+  "anlass": "blood",
+  "kategorie": "uebergang",
+  "titel": "Bass Drop.mp3"
+ },
+ {
+  "t": 221.49,
+  "dauer": 2.5,
+  "id": "822935",
+  "suche": "night crickets",
+  "anlass": "insects",
+  "kategorie": "natur",
+  "titel": "cricket chirping (slow)"
+ },
+ {
+  "t": 222.19,
+  "dauer": 2.5,
+  "id": "407014",
+  "suche": "storm",
+  "anlass": "hail",
+  "kategorie": "natur",
+  "titel": "Wind_Arctic_Storm_Breeze-008.wav"
+ },
+ {
+  "t": 227.53,
+  "dauer": 4.0,
+  "id": "264437",
+  "suche": "tension drone",
+  "anlass": "firstborn",
+  "kategorie": "uebergang",
+  "titel": "Daydream.wav"
+ },
+ {
+  "t": 235.5,
+  "dauer": 3.0,
+  "id": "802697",
+  "suche": "scroll unroll",
+  "anlass": "Ipuwer",
+  "kategorie": "handwerk",
+  "titel": "Rope - Quick snatch"
+ },
+ {
+  "t": 246.01,
+  "dauer": 2.0,
+  "id": "649760",
+  "suche": "hit deep",
+  "anlass": "not",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 043.wav"
+ },
+ {
+  "t": 260.85,
+  "dauer": 1.13,
+  "id": "558254",
+  "suche": "stone scrape",
+  "anlass": "stone",
+  "kategorie": "handwerk",
+  "titel": "Heavy Stone Push"
+ },
+ {
+  "t": 269.62,
+  "dauer": 2.0,
+  "id": "381637",
+  "suche": "page turn",
+  "anlass": "Kings",
+  "kategorie": "uebergang",
+  "titel": "Quickly turning the pages of a book.WAV"
+ },
+ {
+  "t": 273.9,
+  "dauer": 4.0,
+  "id": "506719",
+  "suche": "market crowd",
+  "anlass": "city",
+  "kategorie": "menschen",
+  "titel": "happy crowd at interval.wav"
+ },
+ {
+  "t": 286.89,
+  "dauer": 2.5,
+  "id": "443958",
+  "suche": "stone drop",
+  "anlass": "stone",
+  "kategorie": "handwerk",
+  "titel": "box-dropping-with-stones.wav"
+ },
+ {
+  "t": 291.8,
+  "dauer": 4.0,
+  "id": "518673",
+  "suche": "wind desert",
+  "anlass": "ruins",
+  "kategorie": "tiere",
+  "titel": "Distant gentle ocean dawn chorus .WAV"
+ },
+ {
+  "t": 297.56,
+  "dauer": 2.5,
+  "id": "754772",
+  "suche": "impact cinematic",
+  "anlass": "Israel",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 098"
+ },
+ {
+  "t": 314.96,
+  "dauer": 4.0,
+  "id": "333415",
+  "suche": "crowd murmur",
+  "anlass": "men",
+  "kategorie": "menschen",
+  "titel": "Murmur 2.wav"
+ },
+ {
+  "t": 322.81,
+  "dauer": 5.0,
+  "id": "442641",
+  "suche": "ocean waves",
+  "anlass": "sea",
+  "kategorie": "wasser",
+  "titel": "Beach - Waves & People"
+ },
+ {
+  "t": 331.96,
+  "dauer": 5.0,
+  "id": "113175",
+  "suche": "wind howling",
+  "anlass": "wind",
+  "kategorie": "natur",
+  "titel": "wind_howling_03.wav"
+ },
+ {
+  "t": 336.12,
+  "dauer": 3.0,
+  "id": "434840",
+  "suche": "clock ticking",
+  "anlass": "computer",
+  "kategorie": "palast",
+  "titel": "Small Clock Ticking"
+ },
+ {
+  "t": 339.63,
+  "dauer": 4.0,
+  "id": "407026",
+  "suche": "storm",
+  "anlass": "wind",
+  "kategorie": "natur",
+  "titel": "Wind_Arctic_Storm_Breeze-015.wav"
+ },
+ {
+  "t": 351.66,
+  "dauer": 4.0,
+  "id": "438877",
+  "suche": "sandstorm",
+  "anlass": "desert",
+  "kategorie": "natur",
+  "titel": "G56-22-Sandstorm.wav"
+ },
+ {
+  "t": 353.12,
+  "dauer": 2.5,
+  "id": "437937",
+  "suche": "camel",
+  "anlass": "oasis",
+  "kategorie": "tiere",
+  "titel": "G12-05-Camel Grunt.wav"
+ },
+ {
+  "t": 357.86,
+  "dauer": 3.0,
+  "id": "710763",
+  "suche": "footsteps gravel",
+  "anlass": "archaeologists",
+  "kategorie": "menschen",
+  "titel": "multiple people walking on gravel"
+ },
+ {
+  "t": 372.78,
+  "dauer": 2.16,
+  "id": "435506",
+  "suche": "rooster",
+  "anlass": "villages",
+  "kategorie": "tiere",
+  "titel": "Rooster Crow 3"
+ },
+ {
+  "t": 373.74,
+  "dauer": 3.0,
+  "id": "266688",
+  "suche": "sheep",
+  "anlass": "hills",
+  "kategorie": "tiere",
+  "titel": "baby lamb calling his mother2.WAV"
+ },
+ {
+  "t": 376.18,
+  "dauer": 0.9,
+  "id": "51161",
+  "suche": "pottery",
+  "anlass": "pots",
+  "kategorie": "handwerk",
+  "titel": "Plate.wav"
+ },
+ {
+  "t": 385.37,
+  "dauer": 3.0,
+  "id": "591515",
+  "suche": "footsteps stone",
+  "anlass": "group",
+  "kategorie": "menschen",
+  "titel": "Footsteps - Exterior - walking slowly, dirty, stony path"
+ },
+ {
+  "t": 395.72,
+  "dauer": 3.0,
+  "id": "144904",
+  "suche": "whisper crowd",
+  "anlass": "story",
+  "kategorie": "menschen",
+  "titel": "CrowdWhisper.aiff"
+ },
+ {
+  "t": 408.13,
+  "dauer": 3.0,
+  "id": "757101",
+  "suche": "riser cinematic",
+  "anlass": "real",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 101"
+ },
+ {
+  "t": 422.43,
+  "dauer": 3.0,
+  "id": "497195",
+  "suche": "candle",
+  "anlass": "Passover",
+  "kategorie": "palast",
+  "titel": "burning candle in the wind.wav"
+ },
+ {
+  "t": 426.79,
+  "dauer": 4.0,
+  "id": "825228",
+  "suche": "choir hum",
+  "anlass": "sang",
+  "kategorie": "kirche",
+  "titel": "Choir Hum Loop for Game Loot"
+ },
+ {
+  "t": 432.24,
+  "dauer": 4.0,
+  "id": "549882",
+  "suche": "cobblestone street",
+  "anlass": "Sarajevo",
+  "kategorie": "stadt",
+  "titel": "Horses Pavement Then Cobblestone.m4a"
+ }
+]

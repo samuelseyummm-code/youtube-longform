@@ -95,3 +95,9 @@
 - Cloud-App https://schwarze-epochen-studio.pages.dev hat jetzt den Reiter „Themen“ (Vorschläge freigeben/ablehnen, schreibt `themenplan.json` auf main). Der Themenplan auf **main ist maßgeblich**; die Mac-App ist nicht mehr nötig.
 - Video 2 liegt in der Cloud-App (Status „Zur Prüfung“). Video 3: Stimme in der Cloud erzeugt (7:35, 0 auffällige Sätze), zweiter Cloud-Durchlauf baut die Szenen.
 - Netzwerk der Cloud-Umgebung: `*.wikipedia.org`, `pixabay.com` erlaubt (Nutzer).
+
+## Automatischer Durchlauf 27.12.2026: Video 8 „Moses and the Exodus: Did It Really Happen?“ (Zweig `claude/video-08-mose`)
+- Warteschlange vorher: 2 Videos nicht hochgeladen (06_pest, 07_konstantinopel), also produziert.
+- Themen-Nachschub: Plan 2 (Nr. 13–24) als **Vorschlag** angelegt (Bibel bei 16, 20, 24), Übersicht in `produktion/plan_4_wochen.md`. Wartet auf Freigabe in der App; erscheint dort, sobald „Video bauen“ den Themenplan nach main zusammenführt.
+- Video 8: Skript (1.180 Wörter, 7 Kapitel, Loop-Prüfung, Faktentabelle), Stimme 7:22 min ohne auffällige Sätze, Szenen (166 Standbilder geprüft), 54 Effekte ohne Fehler, Vorschaubild „LEGEND OR HISTORY?“, Beschreibung mit Quellen, 8 Kapitelmarken. Musik-Lizenzen auf Pixabay geprüft (unverändert frei).
+- `BAUEN` gepusht, „Video bauen“ legt es in die Studio-App.

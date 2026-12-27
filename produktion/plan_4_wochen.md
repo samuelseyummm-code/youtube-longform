@@ -35,3 +35,21 @@ Pest, Konstantinopel, Pompeji und Sarajevo: Verluste nur als Zahl und ohne Detai
 ## Wenn eine Woche schiefgeht
 Zuerst ein Video eine Woche nach hinten schieben, statt ein unfertiges hochzuladen. Die Reihenfolge der Bibelvideos bleibt (4, 8, 12).
 Video 5 (Napoleon) ist das schnellste, weil Skript-Kern und Quellen schon existieren. Es eignet sich als Puffer.
+
+## Plan 2 (Vorschlag vom 27.12.2026, wartet auf Freigabe in der App)
+Automatisch angelegt (CLAUDE.md „Themenplan automatisch nachfüllen“). Epochen wechseln sich ab, Bibel bei 16, 20, 24. Freigabe oder Ablehnung einzelner Themen in der Studio-App (Reiter Themen).
+
+| # | Thema | Arbeitstitel (Englisch) | Hauptfrage | Schulstoff |
+|---|---|---|---|---|
+| 13 | Kolumbus 1492 | Columbus 1492: The Voyage That Changed Two Worlds | Wohin glaubte Kolumbus zu fahren, und was fand er wirklich? | Kl. 7 Frühe Neuzeit |
+| 14 | Marathon 490 v. Chr. | Marathon: How Athens Beat the Persian Empire | Wie konnte Athen gewinnen, und stimmt die Geschichte vom Läufer? | Kl. 6 Antike |
+| 15 | Industrielle Revolution | The Industrial Revolution: Why Children Worked in Factories | Wie kam es zur Kinderarbeit, und was hat sie beendet? | Kl. 8 |
+| 16 | **Bibel:** Noah und die Sintflut | Noah's Ark: Is There Any Evidence for the Flood? | Was erzählt die Bibel, was sagen ältere Flutgeschichten und Geologen? | Religion |
+| 17 | Karl der Große 800 | Charlemagne: How One King Built an Empire | Wie wurde er so mächtig, und warum nennen ihn zwei Länder ihren Vater? | Kl. 7 Mittelalter |
+| 18 | Kubakrise 1962 | 13 Days: How Close Was Nuclear War in 1962? | Wie nah war der Atomkrieg, und wer hat ihn verhindert? | Kl. 10 Kalter Krieg |
+| 19 | Hannibal 218 v. Chr. | Hannibal: How Did He Cross the Alps With Elephants? | Wie schaffte er die Alpen, und warum eroberte er Rom nie? | Kl. 6 Antike |
+| 20 | **Bibel:** Turmbau zu Babel | The Tower of Babel: Was It a Real Building? | Gab es den Turm, und was fanden Archäologen in Babylon? | Religion |
+| 21 | Martin Luther 1517 | Martin Luther: How 95 Theses Split the Church | Wie spaltete ein Mönch die Kirche, und warum wurde er nicht verbrannt? | Kl. 7 Reformation |
+| 22 | Hyperinflation 1923 | 1923: When Money Became Worthless in Germany | Wie wurde das Geld so schnell wertlos, und wie wurde es gestoppt? | Kl. 9 Weimarer Republik |
+| 23 | Amerikanische Revolution 1776 | 1776: Why America Broke Away From Britain | Warum wagten die Kolonien den Bruch, und wie konnten sie gewinnen? | Kl. 8 |
+| 24 | **Bibel:** Die Geburt Jesu | The Birth of Jesus: What Do Historians Know? | Was erzählen die Evangelien, und was lässt sich historisch prüfen? | Religion |
