@@ -92,8 +92,10 @@
    "hauptfrage": "Was erzählt die Bibel, und was sagen Funde aus Ägypten dazu?",
    "schulstoff": "Religion",
    "bibel": true,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "08_mose",
+   "geaendert": "2026-12-27T01:20:16"
   },
   {
    "nr": 9,
@@ -134,6 +136,126 @@
    "bibel": true,
    "status": "freigegeben",
    "plan": "Plan 1 (16.12.2026)"
+  },
+  {
+   "nr": 13,
+   "thema": "Kolumbus 1492",
+   "titel": "Columbus 1492: The Voyage That Changed Two Worlds",
+   "hauptfrage": "Kolumbus segelt mit 90 Mann ins Unbekannte, die Vorräte schwinden und die Mannschaft droht mit Umkehr: Wohin glaubte er zu fahren, und was fand er wirklich?",
+   "schulstoff": "Kl. 7 Frühe Neuzeit",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 14,
+   "thema": "Marathon 490 v. Chr.",
+   "titel": "Marathon: How Athens Beat the Persian Empire",
+   "hauptfrage": "Ein kleines Athen gegen das größte Reich der Welt, und die Perser landen nur 40 km vor der Stadt: Wie konnten die Athener gewinnen, und stimmt die Geschichte vom Läufer?",
+   "schulstoff": "Kl. 6 Antike",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 15,
+   "thema": "Industrielle Revolution",
+   "titel": "The Industrial Revolution: Why Children Worked in Factories",
+   "hauptfrage": "Ein 9-jähriges Kind arbeitet 12 Stunden am Tag in einer Spinnerei in Manchester: Wie kam es dazu, und was hat es am Ende verändert?",
+   "schulstoff": "Kl. 8",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 16,
+   "thema": "Bibel: Noah und die Sintflut",
+   "titel": "Noah's Ark: Is There Any Evidence for the Flood?",
+   "hauptfrage": "Die Bibel erzählt von einer Flut, die die ganze Welt bedeckt: Was steht im Text, warum gibt es ältere Flutgeschichten aus Mesopotamien, und was finden Geologen?",
+   "schulstoff": "Religion",
+   "bibel": true,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 17,
+   "thema": "Karl der Große 800",
+   "titel": "Charlemagne: How One King Built an Empire",
+   "hauptfrage": "Am Weihnachtstag 800 wird ein Frankenkönig in Rom überraschend zum Kaiser gekrönt: Wie wurde er so mächtig, und warum nennen ihn heute zwei Länder ihren Vater?",
+   "schulstoff": "Kl. 7 Mittelalter",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 18,
+   "thema": "Kubakrise 1962",
+   "titel": "13 Days: How Close Was Nuclear War in 1962?",
+   "hauptfrage": "Sowjetische Raketen auf Kuba, und Präsident Kennedy hat nur wenige Tage Zeit: Wie nah stand die Welt am Atomkrieg, und wer hat ihn verhindert?",
+   "schulstoff": "Kl. 10 Kalter Krieg",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 19,
+   "thema": "Hannibal über die Alpen 218 v. Chr.",
+   "titel": "Hannibal: How Did He Cross the Alps With Elephants?",
+   "hauptfrage": "Hannibal führt ein Heer mit 37 Elefanten im Herbst über die Alpen, um Rom zu überraschen: Wie hat er das geschafft, und warum hat er Rom trotzdem nie erobert?",
+   "schulstoff": "Kl. 6 Antike",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 20,
+   "thema": "Bibel: Der Turmbau zu Babel",
+   "titel": "The Tower of Babel: Was It a Real Building?",
+   "hauptfrage": "Die Bibel erzählt von einem Turm bis zum Himmel und einer Stadt, die ihre Sprache verliert: Gab es diesen Turm wirklich, und was haben Archäologen in Babylon gefunden?",
+   "schulstoff": "Religion",
+   "bibel": true,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 21,
+   "thema": "Martin Luther 1517",
+   "titel": "Martin Luther: How 95 Theses Split the Church",
+   "hauptfrage": "Ein Mönch stellt sich gegen Papst und Kaiser und riskiert sein Leben: Wie konnte ein einzelner Mann die Kirche spalten, und warum wurde er nicht verbrannt?",
+   "schulstoff": "Kl. 7 Reformation",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 22,
+   "thema": "Hyperinflation 1923",
+   "titel": "1923: When Money Became Worthless in Germany",
+   "hauptfrage": "Im Herbst 1923 kostet ein Brot in Berlin Milliarden Mark, und Ersparnisse verschwinden über Nacht: Wie konnte das Geld so schnell wertlos werden, und wie wurde es gestoppt?",
+   "schulstoff": "Kl. 9 Weimarer Republik",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 23,
+   "thema": "Amerikanische Revolution 1776",
+   "titel": "1776: Why America Broke Away From Britain",
+   "hauptfrage": "13 Kolonien gegen die stärkste Seemacht der Welt, und wer unterschreibt, riskiert den Galgen: Warum wagten die Amerikaner den Bruch, und wie konnten sie gewinnen?",
+   "schulstoff": "Kl. 8",
+   "bibel": false,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
+  },
+  {
+   "nr": 24,
+   "thema": "Bibel: Die Geburt Jesu",
+   "titel": "The Birth of Jesus: What Do Historians Know?",
+   "hauptfrage": "Die Weihnachtsgeschichte nennt einen Kaiser, einen König und eine Volkszählung: Was erzählen die Evangelien, und was davon lässt sich historisch prüfen?",
+   "schulstoff": "Religion",
+   "bibel": true,
+   "status": "vorschlag",
+   "plan": "Plan 2 (27.12.2026)"
   }
  ]
 }
