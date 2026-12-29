@@ -1,0 +1,417 @@
+{
+ "dauer": 448.818,
+ "geminiAnfragen": 1,
+ "grenze": 0.72,
+ "neuErzeugt": [],
+ "nochAuffaellig": [],
+ "alle": [
+  {
+   "nr": 0,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 1,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 2,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 3,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 4,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 5,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 6,
+   "aehnlich": 0.96
+  },
+  {
+   "nr": 7,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 8,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 9,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 10,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 11,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 12,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 13,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 14,
+   "aehnlich": 0.9
+  },
+  {
+   "nr": 15,
+   "aehnlich": 0.94
+  },
+  {
+   "nr": 16,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 17,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 18,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 19,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 20,
+   "aehnlich": 0.92
+  },
+  {
+   "nr": 21,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 22,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 23,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 24,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 25,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 26,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 27,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 28,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 29,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 30,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 31,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 32,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 33,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 34,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 35,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 36,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 37,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 38,
+   "aehnlich": 0.96
+  },
+  {
+   "nr": 39,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 40,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 41,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 42,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 43,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 44,
+   "aehnlich": 0.94
+  },
+  {
+   "nr": 45,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 46,
+   "aehnlich": 0.9
+  },
+  {
+   "nr": 47,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 48,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 49,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 50,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 51,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 52,
+   "aehnlich": 0.92
+  },
+  {
+   "nr": 53,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 54,
+   "aehnlich": 0.86
+  },
+  {
+   "nr": 55,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 56,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 57,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 58,
+   "aehnlich": 0.94
+  },
+  {
+   "nr": 59,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 60,
+   "aehnlich": 0.96
+  },
+  {
+   "nr": 61,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 62,
+   "aehnlich": 0.9
+  },
+  {
+   "nr": 63,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 64,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 65,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 66,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 67,
+   "aehnlich": 0.94
+  },
+  {
+   "nr": 68,
+   "aehnlich": 0.92
+  },
+  {
+   "nr": 69,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 70,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 71,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 72,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 73,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 74,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 75,
+   "aehnlich": 0.93
+  },
+  {
+   "nr": 76,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 77,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 78,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 79,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 80,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 81,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 82,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 83,
+   "aehnlich": 0.8
+  },
+  {
+   "nr": 84,
+   "aehnlich": 0.92
+  },
+  {
+   "nr": 85,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 86,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 87,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 88,
+   "aehnlich": 0.95
+  },
+  {
+   "nr": 89,
+   "aehnlich": 0.96
+  },
+  {
+   "nr": 90,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 91,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 92,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 93,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 94,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 95,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 96,
+   "aehnlich": 1.0
+  },
+  {
+   "nr": 97,
+   "aehnlich": 0.97
+  },
+  {
+   "nr": 98,
+   "aehnlich": 0.98
+  },
+  {
+   "nr": 99,
+   "aehnlich": 0.99
+  },
+  {
+   "nr": 100,
+   "aehnlich": 0.96
+  },
+  {
+   "nr": 101,
+   "aehnlich": 0.92
+  }
+ ]
+}
