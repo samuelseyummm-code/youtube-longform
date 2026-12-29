@@ -95,3 +95,8 @@
 - Cloud-App https://schwarze-epochen-studio.pages.dev hat jetzt den Reiter „Themen“ (Vorschläge freigeben/ablehnen, schreibt `themenplan.json` auf main). Der Themenplan auf **main ist maßgeblich**; die Mac-App ist nicht mehr nötig.
 - Video 2 liegt in der Cloud-App (Status „Zur Prüfung“). Video 3: Stimme in der Cloud erzeugt (7:35, 0 auffällige Sätze), zweiter Cloud-Durchlauf baut die Szenen.
 - Netzwerk der Cloud-Umgebung: `*.wikipedia.org`, `pixabay.com` erlaubt (Nutzer).
+
+## Video 9 „One Wrong Turn in 1914: How World War I Began“ (29.12.2026, automatischer Durchlauf, Zweig `claude/video-09-sarajevo`)
+- Thema 9 (Sarajevo 1914) `in_arbeit`. Skript 102 Sätze / 1.379 Wörter, 8 Kapitel, Loop-Prüfung und Faktentabelle in `produktion/09_sarajevo/skript.md`.
+- Stimme in der Cloud: 7:29 min, keine auffälligen Sätze. Standbilder je Satz geprüft und korrigiert, 55 CC0-Effekte ohne Fehler, Pixabay-Titel am 29.12. geprüft.
+- `BAUEN` gepusht: „Video bauen“ legt das Video in die Studio-App. Warteschlange vorher: 2 Videos „pruefen“ (7, 8).
