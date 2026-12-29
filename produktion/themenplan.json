@@ -104,8 +104,10 @@
    "hauptfrage": "Wie konnte ein falsch abgebogenes Auto einen Weltkrieg auslösen?",
    "schulstoff": "Kl. 9",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "in_arbeit",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "09_sarajevo",
+   "geaendert": "2026-12-29T00:08:10"
   },
   {
    "nr": 10,
