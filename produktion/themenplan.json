@@ -116,8 +116,10 @@
    "hauptfrage": "Warum flohen so viele nicht rechtzeitig, und woher wissen wir das heute?",
    "schulstoff": "Kl. 6",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "in_arbeit",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "10_pompeji",
+   "geaendert": "2026-12-30T00:08:05"
   },
   {
    "nr": 11,
