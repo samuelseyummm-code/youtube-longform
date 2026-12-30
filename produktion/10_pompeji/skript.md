@@ -98,3 +98,16 @@ Geprüft per Websuche am 30.12.2026 (Wikipedia „Eruption of Mount Vesuvius in 
 - https://archaeology.org/news/2024/11/08/dna-from-pompeiis-dead-analyzed
 
 Hinweis: Plinius-Briefe über Wikipedia zitiert (Wikisource aus der Cloud nicht erreichbar), nicht im Original eingesehen.
+
+## Musik
+Pixabay-Titel laut `produktion/sounds/LIZENZEN.md`, Abschnitte in `ton.py`. Am 30.12.2026 alle fünf Seiten abgerufen (Web-Abruf aus der Cloud): weiterhin „Free for use under the Pixabay Content License“, kein „Content ID Registered“, keine KI-Kennzeichnung.
+
+## Stimme und Bild (30.12.2026)
+- Stimme (GitHub Actions „Stimme“, 1 Gemini-Anfrage): **9:25 min** (564,9 s) bei 1.520 Wörtern (ca. 161 Wörter/min, deutlich langsamer als bei Video 9 mit 184/min). Länger als die geplanten ca. 8 min; bewusst nicht neu erzeugt (Kontingent, Zeit). Satzprüfung: nichts auffällig, keine Sätze neu erzeugt (niedrigste Ähnlichkeit 0,89, Satz 5). Für die nächsten Videos: Wortzahl wieder eher bei 1.300–1.380 ansetzen.
+- Standbilder geprüft: je Satz eine Aufnahme in der Satzmitte (105, 9 Kontaktbögen) und je Satz eine am Satzende (105, 9 Kontaktbögen), dazu Nachkontrollen der korrigierten Stellen.
+- Korrigiert: Pinienwolke über dem Bildrand (niedriger), Überschrift und Unterzeile überlappt (Hauptfrage), Kartenbeschriftungen (Herculaneum, „≈ 30 km“, Vesuv unter Unterzeile, Windpfeil über „Vesuvius“), Höhenmaßstab an der Überschrift, Bimsschicht zu hell hinter den Untertiteln, Hauseinsturz unverständlich (neu gezeichnet: Wände, Dach, Bims), Galeere unsichtbar, Glutwolke als gerade Striche (rollt jetzt die Hänge hinab), Arbeiterfüße im Untertitelbereich, Text der Antwortliste zu nah am Rand, Text in Tafeln zu breit, leere Bilder bei Satz 77 und 78 (Frage bzw. schreibender Plinius), Zahl der Funde als Anteil (5 von 46 hervorgehoben ≈ 1.150 von ca. 11.000).
+- Keine erfundenen Zitate: Rectinas Bitte und der Rat des Steuermanns ohne Anführungszeichen; Plinius-Brief 6.20 als „in short“ gekennzeichnet. Echte Zitate (übersetzt): „Fortune favours the bold“, „like a closed room with the lamps put out“.
+- Gewalt altersgerecht: Tod nur als Lichtschein und Abdunklung, Gipsabgüsse als schlichte helle Formen ohne Details.
+- Effekte: 62 aus der CC0-Sammlung, 62 verschiedene, `sfx_pruefen.py` ohne Fehler (4 Hinweise: „stone drop“, „boom low“ schon in Video 4, „sub drop“ in Video 8).
+- Titel „Pompeii, AD 79: 18 Hours to Escape“ (title.py 100/100; Planungstitel „Pompeii: The City Frozen in Time“ 90/100, ohne Zahl). Vorschaubild „RUN OR STAY?“ (nicht aus dem Titel, title.py: verschiedene Wörter).
+- Kapitel aus den echten Satzzeiten (je 0,6 s vor Satzbeginn): 0:00, 0:53, 2:04, 2:47, 3:46, 5:01, 5:57, 7:10, 8:30.

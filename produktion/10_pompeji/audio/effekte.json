@@ -1,0 +1,560 @@
+[
+ {
+  "t": 2.38,
+  "dauer": 6.0,
+  "id": "93340",
+  "suche": "market crowd",
+  "anlass": "town",
+  "kategorie": "menschen",
+  "titel": "New Orleans ambience.wav"
+ },
+ {
+  "t": 12.47,
+  "dauer": 5.0,
+  "id": "385098",
+  "suche": "volcano rumble",
+  "anlass": "cloud",
+  "kategorie": "natur",
+  "titel": "Volcano.wav"
+ },
+ {
+  "t": 16.9,
+  "dauer": 3.0,
+  "id": "567249",
+  "suche": "stone drop",
+  "anlass": "stones",
+  "kategorie": "handwerk",
+  "titel": "Bricks/Stones/Rocks/Gravel Falling"
+ },
+ {
+  "t": 22.84,
+  "dauer": 3.5,
+  "id": "759501",
+  "suche": "clock ticking",
+  "anlass": "hours",
+  "kategorie": "palast",
+  "titel": "Tick Tock Dry"
+ },
+ {
+  "t": 26.97,
+  "dauer": 2.5,
+  "id": "272557",
+  "suche": "running footsteps",
+  "anlass": "run",
+  "kategorie": "menschen",
+  "titel": "lino_18c_trekkingboots_run.wav"
+ },
+ {
+  "t": 32.37,
+  "dauer": 2.0,
+  "id": "345629",
+  "suche": "hit deep",
+  "anlass": "remains",
+  "kategorie": "uebergang",
+  "titel": "Frame drum_oneshot_RAW_11.wav"
+ },
+ {
+  "t": 54.72,
+  "dauer": 5.0,
+  "id": "578072",
+  "suche": "medieval market",
+  "anlass": "busy",
+  "kategorie": "menschen",
+  "titel": "medieval_village_atmosphere.wav"
+ },
+ {
+  "t": 61.98,
+  "dauer": 3.0,
+  "id": "345846",
+  "suche": "grain mill",
+  "anlass": "bakeries",
+  "kategorie": "handwerk",
+  "titel": "Inside a traditional Dutch windmill, 2"
+ },
+ {
+  "t": 71.17,
+  "dauer": 2.5,
+  "id": "552483",
+  "suche": "stone scrape",
+  "anlass": "scratched",
+  "kategorie": "handwerk",
+  "titel": "Tomb_door.wav"
+ },
+ {
+  "t": 82.1,
+  "dauer": 4.0,
+  "id": "559956",
+  "suche": "forest birds",
+  "anlass": "vineyards",
+  "kategorie": "natur",
+  "titel": "Jogger in the forest"
+ },
+ {
+  "t": 102.54,
+  "dauer": 1.83,
+  "id": "666581",
+  "suche": "scroll unroll",
+  "anlass": "Strabo",
+  "kategorie": "krieg",
+  "titel": "Sword drawing"
+ },
+ {
+  "t": 111.51,
+  "dauer": 2.5,
+  "id": "511402",
+  "suche": "book pages",
+  "anlass": "books",
+  "kategorie": "palast",
+  "titel": "Turn Page"
+ },
+ {
+  "t": 128.45,
+  "dauer": 3.5,
+  "id": "258339",
+  "suche": "earthquake rumble",
+  "anlass": "earthquake",
+  "kategorie": "natur",
+  "titel": "Rumble · loop 10s"
+ },
+ {
+  "t": 133.06,
+  "dauer": 2.0,
+  "id": "154392",
+  "suche": "brick",
+  "anlass": "damaged",
+  "kategorie": "handwerk",
+  "titel": "bottle break 1.wav"
+ },
+ {
+  "t": 137.4,
+  "dauer": 3.0,
+  "id": "521469",
+  "suche": "wood chopping",
+  "anlass": "repairing",
+  "kategorie": "handwerk",
+  "titel": "Throwing_small_wood_pieces.wav"
+ },
+ {
+  "t": 141.52,
+  "dauer": 3.0,
+  "id": "473725",
+  "suche": "tension drone",
+  "anlass": "ignored",
+  "kategorie": "uebergang",
+  "titel": "20190530_low_noise_rumble.wav"
+ },
+ {
+  "t": 150.65,
+  "dauer": 2.5,
+  "id": "217657",
+  "suche": "earthquake rumble",
+  "anlass": "shook",
+  "kategorie": "natur",
+  "titel": "earth rumble.wav"
+ },
+ {
+  "t": 164.83,
+  "dauer": 3.0,
+  "id": "581124",
+  "suche": "boom low",
+  "anlass": "opened",
+  "kategorie": "uebergang",
+  "titel": "Distant Thunder 3"
+ },
+ {
+  "t": 176.72,
+  "dauer": 5.0,
+  "id": "558959",
+  "suche": "harbor ambience",
+  "anlass": "Misenum",
+  "kategorie": "wasser",
+  "titel": "Ambience_Lisboa_Center_Daytime_4824_02.wav"
+ },
+ {
+  "t": 188.19,
+  "dauer": 4.0,
+  "id": "623604",
+  "suche": "wind howling",
+  "anlass": "pine",
+  "kategorie": "natur",
+  "titel": "Strong Winds inside house 01"
+ },
+ {
+  "t": 204.51,
+  "dauer": 2.0,
+  "id": "418705",
+  "suche": "ship bell",
+  "anlass": "fleet",
+  "kategorie": "wasser",
+  "titel": "alarm bell.mp3"
+ },
+ {
+  "t": 211.29,
+  "dauer": 2.0,
+  "id": "574153",
+  "suche": "wax seal",
+  "anlass": "message",
+  "kategorie": "handwerk",
+  "titel": "Rope Pulling:Handling.wav"
+ },
+ {
+  "t": 218.88,
+  "dauer": 4.0,
+  "id": "693727",
+  "suche": "ocean waves",
+  "anlass": "boat",
+  "kategorie": "wasser",
+  "titel": "Ocean Sounds with Conch Shell"
+ },
+ {
+  "t": 223.53,
+  "dauer": 4.0,
+  "id": "588308",
+  "suche": "rowing oars",
+  "anlass": "rescue",
+  "kategorie": "wasser",
+  "titel": "rowing boat rear wave.wav"
+ },
+ {
+  "t": 232.92,
+  "dauer": 4.0,
+  "id": "645305",
+  "suche": "wind desert",
+  "anlass": "wind",
+  "kategorie": "natur",
+  "titel": "desert_wind.wav"
+ },
+ {
+  "t": 236.92,
+  "dauer": 2.0,
+  "id": "567250",
+  "suche": "stone drop",
+  "anlass": "pumice",
+  "kategorie": "handwerk",
+  "titel": "Dropping Rocks"
+ },
+ {
+  "t": 243.09,
+  "dauer": 5.0,
+  "id": "160154",
+  "suche": "rain",
+  "anlass": "hour",
+  "kategorie": "natur",
+  "titel": "Bike'n'Thunder 1"
+ },
+ {
+  "t": 249.85,
+  "dauer": 2.5,
+  "id": "499020",
+  "suche": "candle",
+  "anlass": "lamps",
+  "kategorie": "palast",
+  "titel": "04_Extinguishing of candle.wav"
+ },
+ {
+  "t": 262.43,
+  "dauer": 3.0,
+  "id": "437078",
+  "suche": "horse cart",
+  "anlass": "blocked",
+  "kategorie": "stadt",
+  "titel": "G52-05-Ox Cart.wav"
+ },
+ {
+  "t": 267.53,
+  "dauer": 3.0,
+  "id": "529017",
+  "suche": "storm",
+  "anlass": "storm",
+  "kategorie": "natur",
+  "titel": "Blowing storm.wav"
+ },
+ {
+  "t": 280.5,
+  "dauer": 2.5,
+  "id": "500652",
+  "suche": "impact cinematic",
+  "anlass": "collapse",
+  "kategorie": "uebergang",
+  "titel": "Boney.wav"
+ },
+ {
+  "t": 291.44,
+  "dauer": 3.0,
+  "id": "609173",
+  "suche": "footsteps gravel",
+  "anlass": "leave",
+  "kategorie": "menschen",
+  "titel": "Walking On Gravel"
+ },
+ {
+  "t": 304.19,
+  "dauer": 4.0,
+  "id": "456816",
+  "suche": "ship creaking",
+  "anlass": "coast",
+  "kategorie": "wasser",
+  "titel": "Creaky Steel and Wood Doors (open + closing)"
+ },
+ {
+  "t": 306.97,
+  "dauer": 3.0,
+  "id": "558983",
+  "suche": "fire crackling",
+  "anlass": "stones",
+  "kategorie": "natur",
+  "titel": "Fire crackling"
+ },
+ {
+  "t": 315.88,
+  "dauer": 3.0,
+  "id": "457658",
+  "suche": "gong",
+  "anlass": "bold",
+  "kategorie": "kirche",
+  "titel": "CymbalChatter.aif"
+ },
+ {
+  "t": 319.4,
+  "dauer": 0.88,
+  "id": "244982",
+  "suche": "sail flapping",
+  "anlass": "sailed",
+  "kategorie": "wasser",
+  "titel": "Wing Flap (Flag Flapping) 5a"
+ },
+ {
+  "t": 329.44,
+  "dauer": 4.0,
+  "id": "244177",
+  "suche": "night crickets",
+  "anlass": "snoring",
+  "kategorie": "natur",
+  "titel": "Suburb Crickets at Night"
+ },
+ {
+  "t": 340.15,
+  "dauer": 3.0,
+  "id": "637555",
+  "suche": "footsteps stone",
+  "anlass": "pillows",
+  "kategorie": "menschen",
+  "titel": "footsteps shoes walk hard floor stone patio nice.flac"
+ },
+ {
+  "t": 344.69,
+  "dauer": 4.0,
+  "id": "490340",
+  "suche": "ocean waves",
+  "anlass": "sea",
+  "kategorie": "wasser",
+  "titel": "OCEAN_NEAR.aif"
+ },
+ {
+  "t": 354.36,
+  "dauer": 4.0,
+  "id": "480756",
+  "suche": "whisper crowd",
+  "anlass": "boats",
+  "kategorie": "menschen",
+  "titel": "R07-45-Low Murmurs.wav"
+ },
+ {
+  "t": 365.85,
+  "dauer": 2.5,
+  "id": "394285",
+  "suche": "sub drop",
+  "anlass": "collapsed",
+  "kategorie": "uebergang",
+  "titel": "Bass Drop.mp3"
+ },
+ {
+  "t": 369.84,
+  "dauer": 2.5,
+  "id": "757146",
+  "suche": "riser cinematic",
+  "anlass": "surge",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 102"
+ },
+ {
+  "t": 378.75,
+  "dauer": 3.0,
+  "id": "175356",
+  "suche": "horse gallop",
+  "anlass": "horse",
+  "kategorie": "tiere",
+  "titel": "Horse Galloping.wav"
+ },
+ {
+  "t": 382.65,
+  "dauer": 4.0,
+  "id": "529462",
+  "suche": "volcano rumble",
+  "anlass": "night",
+  "kategorie": "tiere",
+  "titel": "T-Rex Calls"
+ },
+ {
+  "t": 386.25,
+  "dauer": 3.0,
+  "id": "615441",
+  "suche": "big fire burning",
+  "anlass": "heat",
+  "kategorie": "natur",
+  "titel": "Burning Bush"
+ },
+ {
+  "t": 390.7,
+  "dauer": 2.0,
+  "id": "724216",
+  "suche": "rooster",
+  "anlass": "morning",
+  "kategorie": "tiere",
+  "titel": "Chickens_waiting_to_be_fed_farm_light_wind_bird_song"
+ },
+ {
+  "t": 409.14,
+  "dauer": 3.0,
+  "id": "699979",
+  "suche": "seagulls",
+  "anlass": "beach",
+  "kategorie": "wasser",
+  "titel": "Seagull"
+ },
+ {
+  "t": 418.05,
+  "dauer": 1.8,
+  "id": "877805",
+  "suche": "heartbeat",
+  "anlass": "darkness",
+  "kategorie": "uebergang",
+  "titel": "Slow Heartbeat - Deep Steady Pulse"
+ },
+ {
+  "t": 425.61,
+  "dauer": 4.0,
+  "id": "145296",
+  "suche": "sandstorm",
+  "anlass": "ash",
+  "kategorie": "natur",
+  "titel": "AnalogSandstorm05a.wav"
+ },
+ {
+  "t": 440.85,
+  "dauer": 3.0,
+  "id": "466609",
+  "suche": "quill writing",
+  "anlass": "Tacitus",
+  "kategorie": "palast",
+  "titel": "librarysounds.mp3"
+ },
+ {
+  "t": 444.59,
+  "dauer": 1.87,
+  "id": "164640",
+  "suche": "page turn",
+  "anlass": "letters",
+  "kategorie": "uebergang",
+  "titel": "Paper_7.wav"
+ },
+ {
+  "t": 454.12,
+  "dauer": 2.0,
+  "id": "171320",
+  "suche": "paper rustle",
+  "anlass": "layers",
+  "kategorie": "palast",
+  "titel": "Paper Rustling 01.wav"
+ },
+ {
+  "t": 465.07,
+  "dauer": 3.0,
+  "id": "241351",
+  "suche": "sweeping",
+  "anlass": "dig",
+  "kategorie": "handwerk",
+  "titel": "Brush 01.wav"
+ },
+ {
+  "t": 477.14,
+  "dauer": 2.5,
+  "id": "264760",
+  "suche": "pottery",
+  "anlass": "plaster",
+  "kategorie": "handwerk",
+  "titel": "Ceramic jug, bowl and bottle clank"
+ },
+ {
+  "t": 490.14,
+  "dauer": 3.0,
+  "id": "196365",
+  "suche": "singing bowl",
+  "anlass": "DNA",
+  "kategorie": "kirche",
+  "titel": "Tibetan_singing_bowl.wav"
+ },
+ {
+  "t": 504.09,
+  "dauer": 2.0,
+  "id": "447934",
+  "suche": "map paper",
+  "anlass": "charcoal",
+  "kategorie": "uebergang",
+  "titel": "Paperwork / Churn through stacks of paper / documents"
+ },
+ {
+  "t": 517.45,
+  "dauer": 3.0,
+  "id": "243718",
+  "suche": "cobblestone street",
+  "anlass": "everyday",
+  "kategorie": "stadt",
+  "titel": "140619_Bike_01_R.wav"
+ },
+ {
+  "t": 526.43,
+  "dauer": 2.0,
+  "id": "391449",
+  "suche": "whoosh",
+  "anlass": "fast",
+  "kategorie": "uebergang",
+  "titel": "Ukulele Whoosh 3.wav"
+ },
+ {
+  "t": 539.05,
+  "dauer": 3.0,
+  "id": "486558",
+  "suche": "thunder",
+  "anlass": "erupted",
+  "kategorie": "natur",
+  "titel": "thunder.rumble.loop.ogg"
+ },
+ {
+  "t": 546.16,
+  "dauer": 3.0,
+  "id": "620795",
+  "suche": "clock ticking",
+  "anlass": "watch",
+  "kategorie": "palast",
+  "titel": "Cuckoo-clock"
+ },
+ {
+  "t": 551.64,
+  "dauer": 2.5,
+  "id": "381638",
+  "suche": "stone scrape",
+  "anlass": "buried",
+  "kategorie": "handwerk",
+  "titel": "Scraping of pottery sharts.WAV"
+ },
+ {
+  "t": 555.24,
+  "dauer": 4.0,
+  "id": "678542",
+  "suche": "crowd cheer",
+  "anlass": "Berlin",
+  "kategorie": "menschen",
+  "titel": "AF Crowd Cheer Clapping LOOP.wav"
+ }
+]
