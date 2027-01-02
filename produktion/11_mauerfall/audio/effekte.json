@@ -1,0 +1,515 @@
+[
+ {
+  "t": 1.22,
+  "dauer": 6.0,
+  "id": "521820",
+  "suche": "wind howling",
+  "anlass": "night",
+  "kategorie": "natur",
+  "titel": "Polar Wind"
+ },
+ {
+  "t": 15.86,
+  "dauer": 5.0,
+  "id": "455732",
+  "suche": "crowd murmur",
+  "anlass": "shouting",
+  "kategorie": "menschen",
+  "titel": "crowd int murmur bar pub comedy club roomy NYC.flac"
+ },
+ {
+  "t": 22.74,
+  "dauer": 2.5,
+  "id": "770072",
+  "suche": "armor movement",
+  "anlass": "weapons",
+  "kategorie": "krieg",
+  "titel": "Footsteps Knight - Fight, courtyard"
+ },
+ {
+  "t": 33.67,
+  "dauer": 3.0,
+  "id": "232257",
+  "suche": "clock ticking",
+  "anlass": "hours",
+  "kategorie": "palast",
+  "titel": "plasticclocktick03.wav"
+ },
+ {
+  "t": 43.02,
+  "dauer": 2.5,
+  "id": "367221",
+  "suche": "heavy door",
+  "anlass": "open",
+  "kategorie": "stadt",
+  "titel": "Heavy_wooden_door_close_mansion.wav"
+ },
+ {
+  "t": 63.14,
+  "dauer": 4.0,
+  "id": "481932",
+  "suche": "marching army",
+  "anlass": "soldiers",
+  "kategorie": "krieg",
+  "titel": "R27-43-Metal Gear Rattles on Army.wav"
+ },
+ {
+  "t": 65.55,
+  "dauer": 3.0,
+  "id": "108265",
+  "suche": "chains rattle",
+  "anlass": "wire",
+  "kategorie": "stadt",
+  "titel": "ChainsRattling.aif"
+ },
+ {
+  "t": 75.9,
+  "dauer": 2.5,
+  "id": "263619",
+  "suche": "brick",
+  "anlass": "concrete",
+  "kategorie": "stadt",
+  "titel": "metal on concrete"
+ },
+ {
+  "t": 94.51,
+  "dauer": 1.28,
+  "id": "348238",
+  "suche": "typewriter",
+  "anlass": "official",
+  "kategorie": "technik",
+  "titel": "MECH-KEYBOARD-02.wav"
+ },
+ {
+  "t": 107.13,
+  "dauer": 3.0,
+  "id": "635877",
+  "suche": "dog bark distant",
+  "anlass": "watchtowers",
+  "kategorie": "tiere",
+  "titel": "Small dog barking.wav"
+ },
+ {
+  "t": 109.89,
+  "dauer": 3.0,
+  "id": "730197",
+  "suche": "footsteps gravel",
+  "anlass": "sand",
+  "kategorie": "menschen",
+  "titel": "mudsteps"
+ },
+ {
+  "t": 147.15,
+  "dauer": 3.0,
+  "id": "244430",
+  "suche": "applause",
+  "anlass": "leader",
+  "kategorie": "menschen",
+  "titel": "aplauso iglesia.mp3"
+ },
+ {
+  "t": 166.73,
+  "dauer": 2.5,
+  "id": "611059",
+  "suche": "map paper",
+  "anlass": "Hungary",
+  "kategorie": "uebergang",
+  "titel": "Drawing a map or something....wav"
+ },
+ {
+  "t": 179.58,
+  "dauer": 3.0,
+  "id": "345070",
+  "suche": "chains rattle",
+  "anlass": "fence",
+  "kategorie": "stadt",
+  "titel": "CHAIN & LOCK ON FENCE SOUND.wav"
+ },
+ {
+  "t": 189.69,
+  "dauer": 3.0,
+  "id": "513682",
+  "suche": "running footsteps",
+  "anlass": "left",
+  "kategorie": "menschen",
+  "titel": "10 year old running closed parking lot quiet background_VSNR.wav"
+ },
+ {
+  "t": 196.86,
+  "dauer": 4.0,
+  "id": "671244",
+  "suche": "rain",
+  "anlass": "mud",
+  "kategorie": "natur",
+  "titel": "Rain on leaves.m4a"
+ },
+ {
+  "t": 204.02,
+  "dauer": 4.0,
+  "id": "678541",
+  "suche": "crowd cheer",
+  "anlass": "leave",
+  "kategorie": "menschen",
+  "titel": "AF Crowd Cheer  Natural Ending.wav"
+ },
+ {
+  "t": 215.25,
+  "dauer": 3.0,
+  "id": "438384",
+  "suche": "whisper crowd",
+  "anlass": "stayed",
+  "kategorie": "menschen",
+  "titel": "G28-24-Whispering Crowd Walla.wav"
+ },
+ {
+  "t": 220.7,
+  "dauer": 4.0,
+  "id": "466170",
+  "suche": "church bell",
+  "anlass": "church",
+  "kategorie": "stadt",
+  "titel": "Venice bells"
+ },
+ {
+  "t": 226.52,
+  "dauer": 4.0,
+  "id": "370964",
+  "suche": "church ambience",
+  "anlass": "prayers",
+  "kategorie": "kirche",
+  "titel": "Quiet church"
+ },
+ {
+  "t": 231.11,
+  "dauer": 4.0,
+  "id": "260124",
+  "suche": "crowd murmur",
+  "anlass": "people",
+  "kategorie": "menschen",
+  "titel": "Indoor adult murmur, couple.wav"
+ },
+ {
+  "t": 233.33,
+  "dauer": 3.5,
+  "id": "478946",
+  "suche": "heartbeat",
+  "anlass": "afraid",
+  "kategorie": "technik",
+  "titel": "Morse_Code_Radio_SS_HQ.wav"
+ },
+ {
+  "t": 234.89,
+  "dauer": 3.5,
+  "id": "240732",
+  "suche": "marching army",
+  "anlass": "soldiers",
+  "kategorie": "krieg",
+  "titel": "marching-concrete-loop.aif"
+ },
+ {
+  "t": 245.46,
+  "dauer": 3.0,
+  "id": "515938",
+  "suche": "tension drone",
+  "anlass": "Leipzig",
+  "kategorie": "uebergang",
+  "titel": "Tension Pad 1 - 48-24-mono.wav"
+ },
+ {
+  "t": 247.81,
+  "dauer": 3.0,
+  "id": "763938",
+  "suche": "riot crowd",
+  "anlass": "people",
+  "kategorie": "menschen",
+  "titel": "CRWDBatl_Crowd Commotion, Battle, Riot_ShaneVincent_GSC24_BIN-AmbeoVR.wav"
+ },
+ {
+  "t": 252.41,
+  "dauer": 3.0,
+  "id": "558472",
+  "suche": "footsteps stone",
+  "anlass": "back",
+  "kategorie": "menschen",
+  "titel": "Footsteps_Mountain_Boots_Rock_Walk_Sequence_Mono.wav"
+ },
+ {
+  "t": 269.67,
+  "dauer": 1.86,
+  "id": "245173",
+  "suche": "paper rustle",
+  "anlass": "paper",
+  "kategorie": "palast",
+  "titel": "book rustling.wav"
+ },
+ {
+  "t": 273.29,
+  "dauer": 3.0,
+  "id": "94713",
+  "suche": "printing press",
+  "anlass": "published",
+  "kategorie": "technik",
+  "titel": "Printing press room.wav"
+ },
+ {
+  "t": 276.86,
+  "dauer": 2.0,
+  "id": "684804",
+  "suche": "hit deep",
+  "anlass": "rejected",
+  "kategorie": "uebergang",
+  "titel": "Dark Hit 1"
+ },
+ {
+  "t": 280.3,
+  "dauer": 3.0,
+  "id": "194905",
+  "suche": "quill writing",
+  "anlass": "wrote",
+  "kategorie": "palast",
+  "titel": "Quill pen writing on hard paper various speed.wav"
+ },
+ {
+  "t": 293.99,
+  "dauer": 3.0,
+  "id": "790019",
+  "suche": "clock ticking",
+  "anlass": "morning",
+  "kategorie": "palast",
+  "titel": "Foley_Object_Clock_Old_Tick_Sequence_Stereo"
+ },
+ {
+  "t": 297.96,
+  "dauer": 0.9,
+  "id": "154378",
+  "suche": "wooden door knock",
+  "anlass": "office",
+  "kategorie": "stadt",
+  "titel": "door knock.wav"
+ },
+ {
+  "t": 304.38,
+  "dauer": 1.2,
+  "id": "596553",
+  "suche": "page turn",
+  "anlass": "note",
+  "kategorie": "uebergang",
+  "titel": "Papier blättern.mp3"
+ },
+ {
+  "t": 315.73,
+  "dauer": 3.0,
+  "id": "633174",
+  "suche": "old radio",
+  "anlass": "broadcast",
+  "kategorie": "technik",
+  "titel": "vintage TV static noise"
+ },
+ {
+  "t": 321.7,
+  "dauer": 3.0,
+  "id": "234268",
+  "suche": "old clock chime",
+  "anlass": "minutes",
+  "kategorie": "palast",
+  "titel": "Old Clock Chimes.wav"
+ },
+ {
+  "t": 327.23,
+  "dauer": 2.5,
+  "id": "658609",
+  "suche": "paper rustle",
+  "anlass": "papers",
+  "kategorie": "palast",
+  "titel": "Handling and opening a large brown paper padded envelope"
+ },
+ {
+  "t": 342.08,
+  "dauer": 2.5,
+  "id": "106237",
+  "suche": "crowd gasp",
+  "anlass": "immediately",
+  "kategorie": "menschen",
+  "titel": "reaction_moment.aif"
+ },
+ {
+  "t": 344.44,
+  "dauer": 2.5,
+  "id": "198117",
+  "suche": "sub drop",
+  "anlass": "mistake",
+  "kategorie": "uebergang",
+  "titel": "[SFX] creepy lead fx"
+ },
+ {
+  "t": 352.39,
+  "dauer": 2.5,
+  "id": "814881",
+  "suche": "heavy door",
+  "anlass": "closed",
+  "kategorie": "stadt",
+  "titel": "Closing large metal door-003"
+ },
+ {
+  "t": 359.34,
+  "dauer": 3.0,
+  "id": "257877",
+  "suche": "telegraph",
+  "anlass": "agency",
+  "kategorie": "technik",
+  "titel": "Short Wave Radio Noise 4"
+ },
+ {
+  "t": 364.02,
+  "dauer": 3.0,
+  "id": "615906",
+  "suche": "old radio",
+  "anlass": "news",
+  "kategorie": "technik",
+  "titel": "Scrambled Telecommunications"
+ },
+ {
+  "t": 370.73,
+  "dauer": 3.0,
+  "id": "57746",
+  "suche": "gramophone crackle",
+  "anlass": "presenter",
+  "kategorie": "technik",
+  "titel": "gramophone_crackle.wav"
+ },
+ {
+  "t": 378.44,
+  "dauer": 3.0,
+  "id": "558468",
+  "suche": "footsteps stone",
+  "anlass": "went",
+  "kategorie": "menschen",
+  "titel": "Footsteps_Mountain_Boots_Rock_Sprint_Sequence_Mono.wav"
+ },
+ {
+  "t": 389.15,
+  "dauer": 4.0,
+  "id": "139981",
+  "suche": "market crowd",
+  "anlass": "thousands",
+  "kategorie": "menschen",
+  "titel": "Market environment.wav"
+ },
+ {
+  "t": 400.08,
+  "dauer": 1.5,
+  "id": "567251",
+  "suche": "stone drop",
+  "anlass": "stamped",
+  "kategorie": "handwerk",
+  "titel": "Stones Falling"
+ },
+ {
+  "t": 410.73,
+  "dauer": 2.5,
+  "id": "749956",
+  "suche": "riser cinematic",
+  "anlass": "crush",
+  "kategorie": "uebergang",
+  "titel": "Riser Hit sfx 082"
+ },
+ {
+  "t": 418.68,
+  "dauer": 2.5,
+  "id": "104103",
+  "suche": "gate wooden",
+  "anlass": "gate",
+  "kategorie": "stadt",
+  "titel": "Wooden Door Squeaking 1.aif"
+ },
+ {
+  "t": 422.42,
+  "dauer": 5.0,
+  "id": "651645",
+  "suche": "crowd cheer",
+  "anlass": "walked",
+  "kategorie": "menschen",
+  "titel": "Crowd Cheer 6"
+ },
+ {
+  "t": 426.42,
+  "dauer": 4.0,
+  "id": "266525",
+  "suche": "town bell",
+  "anlass": "midnight",
+  "kategorie": "stadt",
+  "titel": "Bells_distant_in_town.wav"
+ },
+ {
+  "t": 432.75,
+  "dauer": 2.0,
+  "id": "186391",
+  "suche": "coins",
+  "anlass": "Deutschmarks",
+  "kategorie": "palast",
+  "titel": "coins insert.wav"
+ },
+ {
+  "t": 439.76,
+  "dauer": 3.0,
+  "id": "623368",
+  "suche": "fire crackling",
+  "anlass": "spark",
+  "kategorie": "natur",
+  "titel": "Bread Crackling Cooling Fresh from Oven"
+ },
+ {
+  "t": 445.6,
+  "dauer": 3.0,
+  "id": "524307",
+  "suche": "big fire burning",
+  "anlass": "fire",
+  "kategorie": "natur",
+  "titel": "Earthquake in cave"
+ },
+ {
+  "t": 459.76,
+  "dauer": 3.0,
+  "id": "449950",
+  "suche": "singing bowl",
+  "anlass": "shot",
+  "kategorie": "kirche",
+  "titel": "Singing Bowl singing"
+ },
+ {
+  "t": 464.64,
+  "dauer": 4.0,
+  "id": "481969",
+  "suche": "church bell",
+  "anlass": "united",
+  "kategorie": "stadt",
+  "titel": "church bells strike 12 midday"
+ },
+ {
+  "t": 468.17,
+  "dauer": 3.0,
+  "id": "695945",
+  "suche": "cobblestone street",
+  "anlass": "stones",
+  "kategorie": "stadt",
+  "titel": "accented steps .wav"
+ },
+ {
+  "t": 478.36,
+  "dauer": 3.0,
+  "id": "256128",
+  "suche": "fanfare trumpet",
+  "anlass": "Jericho",
+  "kategorie": "palast",
+  "titel": "TaDa!.aif"
+ },
+ {
+  "t": 481.02,
+  "dauer": 3.0,
+  "id": "617560",
+  "suche": "wind desert",
+  "anlass": "archaeologists",
+  "kategorie": "natur",
+  "titel": "city ambiance heavy snow wind.wav"
+ }
+]
