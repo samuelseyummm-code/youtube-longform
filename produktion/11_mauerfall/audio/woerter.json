@@ -1,0 +1,9234 @@
+{
+ "dauer": 488.085,
+ "stimme": "Gemini Algenib",
+ "tempo": 0.93,
+ "kapitelStart": [
+  9,
+  25,
+  37,
+  50,
+  61,
+  74,
+  95
+ ],
+ "saetze": [
+  {
+   "nr": 0,
+   "text": "Berlin, a border crossing on Bornholmer Street, November 9, 1989, half past 11 at night.",
+   "start": 1.021,
+   "end": 9.61
+  },
+  {
+   "nr": 1,
+   "text": "You are the officer in charge, and in front of your gate thousands of people are shouting: Open the gate!",
+   "start": 11.311,
+   "end": 18.038
+  },
+  {
+   "nr": 2,
+   "text": "Behind you stands the Berlin Wall, and your men carry weapons.",
+   "start": 19.379,
+   "end": 23.423
+  },
+  {
+   "nr": 3,
+   "text": "You have called your bosses again and again, but nobody tells you what to do.",
+   "start": 24.985,
+   "end": 29.649
+  },
+  {
+   "nr": 4,
+   "text": "What now?",
+   "start": 31.011,
+   "end": 31.431
+  },
+  {
+   "nr": 5,
+   "text": "Just 6 hours earlier, nobody expected this night.",
+   "start": 33.253,
+   "end": 36.817
+  },
+  {
+   "nr": 6,
+   "text": "By the next morning, a wall that had divided a city for 28 years was open.",
+   "start": 38.158,
+   "end": 43.443
+  },
+  {
+   "nr": 7,
+   "text": "So how could a wall like this fall in a single night, and why did it all begin with a mistake on live television?",
+   "start": 45.105,
+   "end": 51.932
+  },
+  {
+   "nr": 8,
+   "text": "To answer that, we have to go back to the night the Wall was built.",
+   "start": 53.553,
+   "end": 57.117
+  },
+  {
+   "nr": 9,
+   "text": "On the night of August 13, 1961, soldiers and workers rolled out barbed wire right through the middle of Berlin.",
+   "start": 59.92,
+   "end": 67.747
+  },
+  {
+   "nr": 10,
+   "text": "Streets were cut in half, and families woke up on different sides.",
+   "start": 69.149,
+   "end": 72.932
+  },
+  {
+   "nr": 11,
+   "text": "Soon the wire became a wall of concrete.",
+   "start": 74.294,
+   "end": 76.736
+  },
+  {
+   "nr": 12,
+   "text": "Berlin lay deep inside East Germany, a communist state ruled by one party and controlled by the Soviet Union.",
+   "start": 78.038,
+   "end": 85.125
+  },
+  {
+   "nr": 13,
+   "text": "But the western half of the city, West Berlin, was tied to free West Germany.",
+   "start": 86.526,
+   "end": 91.131
+  },
+  {
+   "nr": 14,
+   "text": "The East German government gave the Wall an official name: the Anti-Fascist Protection Rampart.",
+   "start": 92.552,
+   "end": 98.238
+  },
+  {
+   "nr": 15,
+   "text": "It claimed the Wall protected the country from enemies in the West.",
+   "start": 99.439,
+   "end": 102.642
+  },
+  {
+   "nr": 16,
+   "text": "But look at where the guards were pointing their guns.",
+   "start": 103.863,
+   "end": 106.045
+  },
+  {
+   "nr": 17,
+   "text": "The watchtowers, the alarms and the open strip of sand, called the death strip, all faced inwards.",
+   "start": 107.287,
+   "end": 113.112
+  },
+  {
+   "nr": 18,
+   "text": "The Wall was built to keep East Germany's own people from leaving.",
+   "start": 114.374,
+   "end": 118.017
+  },
+  {
+   "nr": 19,
+   "text": "Before 1961, about 3.5 million East Germans had gone to the West, around 1 in 5 of the population.",
+   "start": 119.399,
+   "end": 126.986
+  },
+  {
+   "nr": 20,
+   "text": "By 1989, the border around West Berlin was about 155 kilometres long, with 302 watchtowers.",
+   "start": 128.348,
+   "end": 136.115
+  },
+  {
+   "nr": 21,
+   "text": "Around 5,000 people still escaped over it, but at least 140 people died at the Wall.",
+   "start": 137.497,
+   "end": 143.282
+  },
+  {
+   "nr": 22,
+   "text": "In January 1989, East Germany's leader, Erich Honecker, said the Wall would still stand in 50 and even in 100 years, if the reasons for it remained.",
+   "start": 144.624,
+   "end": 154.373
+  },
+  {
+   "nr": 23,
+   "text": "Ten months later, it was open.",
+   "start": 155.575,
+   "end": 157.116
+  },
+  {
+   "nr": 24,
+   "text": "So what changed in 1989?",
+   "start": 158.377,
+   "end": 160.119
+  },
+  {
+   "nr": 25,
+   "text": "The first crack did not appear in Berlin at all, but hundreds of kilometres away, in Hungary.",
+   "start": 162.441,
+   "end": 167.386
+  },
+  {
+   "nr": 26,
+   "text": "In the Soviet Union, the new leader Mikhail Gorbachev had started reforms, and he no longer sent tanks to keep its allies in line.",
+   "start": 168.648,
+   "end": 175.735
+  },
+  {
+   "nr": 27,
+   "text": "And in May 1989, Hungary began to take down the fence on its border with Austria.",
+   "start": 176.816,
+   "end": 181.26
+  },
+  {
+   "nr": 28,
+   "text": "East Germans could travel to Hungary on holiday, and on September 11, Hungary opened its border to the West for them.",
+   "start": 182.341,
+   "end": 188.067
+  },
+  {
+   "nr": 29,
+   "text": "Tens of thousands left within days.",
+   "start": 189.008,
+   "end": 190.75
+  },
+  {
+   "nr": 30,
+   "text": "Others climbed into the garden of the West German embassy in Prague, thousands of them, living in tents in the mud.",
+   "start": 191.971,
+   "end": 197.356
+  },
+  {
+   "nr": 31,
+   "text": "On September 30, the West German foreign minister, Hans-Dietrich Genscher, stood on the balcony and told them they could leave.",
+   "start": 198.477,
+   "end": 204.443
+  },
+  {
+   "nr": 32,
+   "text": "You might think this solved the problem for the government.",
+   "start": 205.664,
+   "end": 207.786
+  },
+  {
+   "nr": 33,
+   "text": "If the unhappy people could simply go, the rest would stay quiet, right?",
+   "start": 208.747,
+   "end": 212.051
+  },
+  {
+   "nr": 34,
+   "text": "But the opposite happened.",
+   "start": 212.892,
+   "end": 213.873
+  },
+  {
+   "nr": 35,
+   "text": "Many of those who stayed began to say: We are not leaving, we want change here.",
+   "start": 214.773,
+   "end": 218.557
+  },
+  {
+   "nr": 36,
+   "text": "And the centre of that change was a church in Leipzig.",
+   "start": 219.618,
+   "end": 221.76
+  },
+  {
+   "nr": 37,
+   "text": "Since September 4, people had been gathering every Monday after prayers at St. Nicholas Church.",
+   "start": 223.882,
+   "end": 228.207
+  },
+  {
+   "nr": 38,
+   "text": "On Monday, October 9, around 70,000 people came.",
+   "start": 229.188,
+   "end": 231.89
+  },
+  {
+   "nr": 39,
+   "text": "And this time, they were afraid.",
+   "start": 232.651,
+   "end": 233.832
+  },
+  {
+   "nr": 40,
+   "text": "Police, soldiers and armed units were waiting in the city.",
+   "start": 234.613,
+   "end": 237.196
+  },
+  {
+   "nr": 41,
+   "text": "Just 4 months earlier, the army in China had violently crushed a protest in Beijing, and the East German leaders had defended it.",
+   "start": 238.037,
+   "end": 244.063
+  },
+  {
+   "nr": 42,
+   "text": "Would the same happen in Leipzig?",
+   "start": 244.883,
+   "end": 246.085
+  },
+  {
+   "nr": 43,
+   "text": "The crowd chanted: We are the people!",
+   "start": 246.965,
+   "end": 248.587
+  },
+  {
+   "nr": 44,
+   "text": "And the local leaders, without clear orders from Berlin, pulled their forces back.",
+   "start": 249.388,
+   "end": 252.891
+  },
+  {
+   "nr": 45,
+   "text": "Nobody was shot.",
+   "start": 253.732,
+   "end": 254.413
+  },
+  {
+   "nr": 46,
+   "text": "On October 18, Honecker was forced to resign, and a younger man, Egon Krenz, took over.",
+   "start": 255.354,
+   "end": 259.778
+  },
+  {
+   "nr": 47,
+   "text": "On November 4, hundreds of thousands gathered at Alexanderplatz in East Berlin.",
+   "start": 260.719,
+   "end": 264.443
+  },
+  {
+   "nr": 48,
+   "text": "Krenz needed something fast, something that would calm the people down.",
+   "start": 265.284,
+   "end": 268.026
+  },
+  {
+   "nr": 49,
+   "text": "His answer was a piece of paper.",
+   "start": 268.887,
+   "end": 270.249
+  },
+  {
+   "nr": 50,
+   "text": "On November 6, the government published a draft travel law.",
+   "start": 272.271,
+   "end": 274.793
+  },
+  {
+   "nr": 51,
+   "text": "But it was full of limits, and the people rejected it.",
+   "start": 275.574,
+   "end": 277.516
+  },
+  {
+   "nr": 52,
+   "text": "So on the morning of November 9, a few officials wrote a new, temporary rule in just a few hours.",
+   "start": 278.337,
+   "end": 282.841
+  },
+  {
+   "nr": 53,
+   "text": "East Germans would be allowed to apply for trips to the West, and for permanent exit, at all border crossings.",
+   "start": 283.762,
+   "end": 288.367
+  },
+  {
+   "nr": 54,
+   "text": "So was this the plan to open the Wall?",
+   "start": 289.227,
+   "end": 290.609
+  },
+  {
+   "nr": 55,
+   "text": "Not quite.",
+   "start": 291.41,
+   "end": 291.81
+  },
+  {
+   "nr": 56,
+   "text": "The rule was meant to be announced at 4 in the morning on November 10.",
+   "start": 292.691,
+   "end": 295.193
+  },
+  {
+   "nr": 57,
+   "text": "People would still have to apply for a visa at a police office first.",
+   "start": 296.054,
+   "end": 298.777
+  },
+  {
+   "nr": 58,
+   "text": "The government wanted an orderly queue, not an open gate.",
+   "start": 299.618,
+   "end": 302.06
+  },
+  {
+   "nr": 59,
+   "text": "That afternoon, Egon Krenz handed the note to Günter Schabowski, the party's spokesman.",
+   "start": 302.921,
+   "end": 306.765
+  },
+  {
+   "nr": 60,
+   "text": "But Schabowski had not been at the meetings, and nobody told him that the rule had to wait until the next morning.",
+   "start": 307.546,
+   "end": 311.77
+  },
+  {
+   "nr": 61,
+   "text": "At 6 in the evening, Schabowski began a press conference, broadcast live on East German television.",
+   "start": 313.812,
+   "end": 317.816
+  },
+  {
+   "nr": 62,
+   "text": "For almost an hour, he talked about party meetings.",
+   "start": 318.637,
+   "end": 320.478
+  },
+  {
+   "nr": 63,
+   "text": "Then, at 7 minutes to 7, the Italian journalist Riccardo Ehrman asked about the travel law.",
+   "start": 321.339,
+   "end": 325.604
+  },
+  {
+   "nr": 64,
+   "text": "Schabowski searched through his papers, found the note and started to read.",
+   "start": 326.464,
+   "end": 328.987
+  },
+  {
+   "nr": 65,
+   "text": "Permanent exit was now possible through all border crossings, even to West Berlin.",
+   "start": 329.888,
+   "end": 333.291
+  },
+  {
+   "nr": 66,
+   "text": "Someone in the room asked the obvious question: When does this start?",
+   "start": 334.192,
+   "end": 336.695
+  },
+  {
+   "nr": 67,
+   "text": "Schabowski looked at the paper, but he could not find an answer.",
+   "start": 337.555,
+   "end": 339.637
+  },
+  {
+   "nr": 68,
+   "text": "So he answered: As far as I know, immediately, without delay.",
+   "start": 340.438,
+   "end": 343.381
+  },
+  {
+   "nr": 69,
+   "text": "It was a mistake.",
+   "start": 344.342,
+   "end": 344.963
+  },
+  {
+   "nr": 70,
+   "text": "But was that one sentence enough to open the Wall?",
+   "start": 345.824,
+   "end": 347.826
+  },
+  {
+   "nr": 71,
+   "text": "Not on its own.",
+   "start": 348.686,
+   "end": 349.247
+  },
+  {
+   "nr": 72,
+   "text": "The rule had not been sent to the border guards, and the gates were still closed.",
+   "start": 350.108,
+   "end": 352.971
+  },
+  {
+   "nr": 73,
+   "text": "What turned his words into a crowd was television.",
+   "start": 353.812,
+   "end": 355.693
+  },
+  {
+   "nr": 74,
+   "text": "A few minutes after 7, the West German news agency reported that East Germany was opening its borders.",
+   "start": 357.695,
+   "end": 361.86
+  },
+  {
+   "nr": 75,
+   "text": "At 8, the main West German evening news led with the story.",
+   "start": 362.74,
+   "end": 365.243
+  },
+  {
+   "nr": 76,
+   "text": "Most East Germans watched West German television in the evening.",
+   "start": 366.164,
+   "end": 368.446
+  },
+  {
+   "nr": 77,
+   "text": "And at 18 minutes to 11, the news presenter Hanns Joachim Friedrichs said: The gates in the Wall stand wide open.",
+   "start": 369.287,
+   "end": 374.512
+  },
+  {
+   "nr": 78,
+   "text": "In that moment, it was not even true.",
+   "start": 375.393,
+   "end": 376.854
+  },
+  {
+   "nr": 79,
+   "text": "But people believed it, and they went to see for themselves.",
+   "start": 377.615,
+   "end": 379.657
+  },
+  {
+   "nr": 80,
+   "text": "And one of the places they went was Bornholmer Street.",
+   "start": 380.538,
+   "end": 382.4
+  },
+  {
+   "nr": 81,
+   "text": "The man in charge there was Harald Jäger, an officer of the Stasi, the secret police, who ran the passport control.",
+   "start": 383.201,
+   "end": 388.166
+  },
+  {
+   "nr": 82,
+   "text": "Soon, thousands of people were standing in front of his gate.",
+   "start": 389.067,
+   "end": 391.229
+  },
+  {
+   "nr": 83,
+   "text": "Jäger called his bosses.",
+   "start": 392.11,
+   "end": 393.031
+  },
+  {
+   "nr": 84,
+   "text": "They told him to send the people home.",
+   "start": 393.751,
+   "end": 394.932
+  },
+  {
+   "nr": 85,
+   "text": "At 20 past 9, to release some pressure, the guards let a few people through.",
+   "start": 395.813,
+   "end": 398.736
+  },
+  {
+   "nr": 86,
+   "text": "But Jäger's men stamped their passports in a special way.",
+   "start": 399.517,
+   "end": 401.639
+  },
+  {
+   "nr": 87,
+   "text": "Without knowing it, those people had lost their East German citizenship, and were not supposed to come back.",
+   "start": 402.52,
+   "end": 406.344
+  },
+  {
+   "nr": 88,
+   "text": "By half past 11, there were far too many people, and Jäger feared that people could get hurt in the crush, or that someone might panic.",
+   "start": 407.225,
+   "end": 412.55
+  },
+  {
+   "nr": 89,
+   "text": "Nobody above him gave an order.",
+   "start": 413.411,
+   "end": 414.512
+  },
+  {
+   "nr": 90,
+   "text": "So he made the decision himself.",
+   "start": 415.253,
+   "end": 416.354
+  },
+  {
+   "nr": 91,
+   "text": "He told his men to stop checking and to open the gate.",
+   "start": 417.255,
+   "end": 419.257
+  },
+  {
+   "nr": 92,
+   "text": "In the next 45 minutes, an estimated 20,000 people walked across the bridge into West Berlin, and strangers hugged each other.",
+   "start": 420.117,
+   "end": 425.623
+  },
+  {
+   "nr": 93,
+   "text": "By midnight, every crossing in Berlin was open.",
+   "start": 426.464,
+   "end": 428.306
+  },
+  {
+   "nr": 94,
+   "text": "On November 10, millions of East Germans visited the West, and each could collect 100 Deutschmarks of welcome money.",
+   "start": 429.186,
+   "end": 434.051
+  },
+  {
+   "nr": 95,
+   "text": "So, how could a wall like this fall in a single night?",
+   "start": 436.093,
+   "end": 437.995
+  },
+  {
+   "nr": 96,
+   "text": "The slip of the tongue was only the spark.",
+   "start": 438.796,
+   "end": 440.157
+  },
+  {
+   "nr": 97,
+   "text": "Without it, the gates would probably have opened in a slower, more orderly way, with visas and queues.",
+   "start": 441.038,
+   "end": 444.802
+  },
+  {
+   "nr": 98,
+   "text": "But the fire had been growing for months: the people who fled through Hungary, and the people who stayed and marched.",
+   "start": 445.583,
+   "end": 449.907
+  },
+  {
+   "nr": 99,
+   "text": "On that night, television spread one wrong sentence, thousands believed it, and one officer chose not to stop them.",
+   "start": 450.808,
+   "end": 455.693
+  },
+  {
+   "nr": 100,
+   "text": "Nobody at the top ever gave the order to open the Wall.",
+   "start": 456.594,
+   "end": 458.576
+  },
+  {
+   "nr": 101,
+   "text": "And not one shot was fired.",
+   "start": 459.396,
+   "end": 460.578
+  },
+  {
+   "nr": 102,
+   "text": "Less than a year later, on October 3, 1990, East and West Germany were united again.",
+   "start": 461.439,
+   "end": 465.443
+  },
+  {
+   "nr": 103,
+   "text": "Today, in many places in Berlin, a double row of stones in the street shows where the Wall once stood.",
+   "start": 466.323,
+   "end": 470.307
+  },
+  {
+   "nr": 104,
+   "text": "But Berlin's Wall was not the only wall in history said to have fallen in a single moment.",
+   "start": 471.188,
+   "end": 474.411
+  },
+  {
+   "nr": 105,
+   "text": "In the next video, we look at one of the oldest stories about falling walls: the walls of Jericho.",
+   "start": 475.292,
+   "end": 478.976
+  },
+  {
+   "nr": 106,
+   "text": "What does the Bible tell us, and what did archaeologists really find?",
+   "start": 479.857,
+   "end": 482.379
+  },
+  {
+   "nr": 107,
+   "text": "If you want to see it, subscribe so you don't miss it.",
+   "start": 483.26,
+   "end": 485.042
+  }
+ ],
+ "woerter": [
+  {
+   "word": "Berlin,",
+   "start": 1.021,
+   "end": 1.481,
+   "satz": 0
+  },
+  {
+   "word": "a",
+   "start": 2.202,
+   "end": 2.222,
+   "satz": 0
+  },
+  {
+   "word": "border",
+   "start": 2.282,
+   "end": 2.583,
+   "satz": 0
+  },
+  {
+   "word": "crossing",
+   "start": 2.683,
+   "end": 3.163,
+   "satz": 0
+  },
+  {
+   "word": "on",
+   "start": 3.343,
+   "end": 3.383,
+   "satz": 0
+  },
+  {
+   "word": "Bornholmer",
+   "start": 3.463,
+   "end": 4.104,
+   "satz": 0
+  },
+  {
+   "word": "Street,",
+   "start": 4.204,
+   "end": 4.504,
+   "satz": 0
+  },
+  {
+   "word": "November",
+   "start": 5.065,
+   "end": 5.465,
+   "satz": 0
+  },
+  {
+   "word": "9,",
+   "start": 5.586,
+   "end": 5.846,
+   "satz": 0
+  },
+  {
+   "word": "1989,",
+   "start": 6.286,
+   "end": 7.507,
+   "satz": 0
+  },
+  {
+   "word": "half",
+   "start": 8.088,
+   "end": 8.308,
+   "satz": 0
+  },
+  {
+   "word": "past",
+   "start": 8.428,
+   "end": 8.709,
+   "satz": 0
+  },
+  {
+   "word": "11",
+   "start": 8.809,
+   "end": 9.129,
+   "satz": 0
+  },
+  {
+   "word": "at",
+   "start": 9.209,
+   "end": 9.269,
+   "satz": 0
+  },
+  {
+   "word": "night.",
+   "start": 9.369,
+   "end": 9.61,
+   "satz": 0
+  },
+  {
+   "word": "You",
+   "start": 11.311,
+   "end": 11.471,
+   "satz": 1
+  },
+  {
+   "word": "are",
+   "start": 11.652,
+   "end": 11.732,
+   "satz": 1
+  },
+  {
+   "word": "the",
+   "start": 11.772,
+   "end": 11.872,
+   "satz": 1
+  },
+  {
+   "word": "officer",
+   "start": 11.972,
+   "end": 12.372,
+   "satz": 1
+  },
+  {
+   "word": "in",
+   "start": 12.472,
+   "end": 12.532,
+   "satz": 1
+  },
+  {
+   "word": "charge,",
+   "start": 12.633,
+   "end": 13.033,
+   "satz": 1
+  },
+  {
+   "word": "and",
+   "start": 13.473,
+   "end": 13.533,
+   "satz": 1
+  },
+  {
+   "word": "in",
+   "start": 13.614,
+   "end": 13.674,
+   "satz": 1
+  },
+  {
+   "word": "front",
+   "start": 13.754,
+   "end": 13.954,
+   "satz": 1
+  },
+  {
+   "word": "of",
+   "start": 14.014,
+   "end": 14.054,
+   "satz": 1
+  },
+  {
+   "word": "your",
+   "start": 14.114,
+   "end": 14.294,
+   "satz": 1
+  },
+  {
+   "word": "gate",
+   "start": 14.354,
+   "end": 14.595,
+   "satz": 1
+  },
+  {
+   "word": "thousands",
+   "start": 14.895,
+   "end": 15.415,
+   "satz": 1
+  },
+  {
+   "word": "of",
+   "start": 15.455,
+   "end": 15.515,
+   "satz": 1
+  },
+  {
+   "word": "people",
+   "start": 15.595,
+   "end": 15.916,
+   "satz": 1
+  },
+  {
+   "word": "are",
+   "start": 15.996,
+   "end": 16.076,
+   "satz": 1
+  },
+  {
+   "word": "shouting:",
+   "start": 16.156,
+   "end": 16.556,
+   "satz": 1
+  },
+  {
+   "word": "Open",
+   "start": 17.197,
+   "end": 17.437,
+   "satz": 1
+  },
+  {
+   "word": "the",
+   "start": 17.577,
+   "end": 17.658,
+   "satz": 1
+  },
+  {
+   "word": "gate!",
+   "start": 17.718,
+   "end": 18.038,
+   "satz": 1
+  },
+  {
+   "word": "Behind",
+   "start": 19.379,
+   "end": 19.78,
+   "satz": 2
+  },
+  {
+   "word": "you",
+   "start": 19.86,
+   "end": 19.98,
+   "satz": 2
+  },
+  {
+   "word": "stands",
+   "start": 20.1,
+   "end": 20.48,
+   "satz": 2
+  },
+  {
+   "word": "the",
+   "start": 20.56,
+   "end": 20.641,
+   "satz": 2
+  },
+  {
+   "word": "Berlin",
+   "start": 20.701,
+   "end": 21.061,
+   "satz": 2
+  },
+  {
+   "word": "Wall,",
+   "start": 21.141,
+   "end": 21.421,
+   "satz": 2
+  },
+  {
+   "word": "and",
+   "start": 21.862,
+   "end": 21.962,
+   "satz": 2
+  },
+  {
+   "word": "your",
+   "start": 22.022,
+   "end": 22.182,
+   "satz": 2
+  },
+  {
+   "word": "men",
+   "start": 22.242,
+   "end": 22.442,
+   "satz": 2
+  },
+  {
+   "word": "carry",
+   "start": 22.642,
+   "end": 22.923,
+   "satz": 2
+  },
+  {
+   "word": "weapons.",
+   "start": 23.043,
+   "end": 23.423,
+   "satz": 2
+  },
+  {
+   "word": "You",
+   "start": 24.985,
+   "end": 25.085,
+   "satz": 3
+  },
+  {
+   "word": "have",
+   "start": 25.165,
+   "end": 25.285,
+   "satz": 3
+  },
+  {
+   "word": "called",
+   "start": 25.345,
+   "end": 25.625,
+   "satz": 3
+  },
+  {
+   "word": "your",
+   "start": 25.645,
+   "end": 25.766,
+   "satz": 3
+  },
+  {
+   "word": "bosses",
+   "start": 25.826,
+   "end": 26.226,
+   "satz": 3
+  },
+  {
+   "word": "again",
+   "start": 26.426,
+   "end": 26.747,
+   "satz": 3
+  },
+  {
+   "word": "and",
+   "start": 26.947,
+   "end": 27.047,
+   "satz": 3
+  },
+  {
+   "word": "again,",
+   "start": 27.107,
+   "end": 27.387,
+   "satz": 3
+  },
+  {
+   "word": "but",
+   "start": 27.928,
+   "end": 28.048,
+   "satz": 3
+  },
+  {
+   "word": "nobody",
+   "start": 28.168,
+   "end": 28.568,
+   "satz": 3
+  },
+  {
+   "word": "tells",
+   "start": 28.668,
+   "end": 28.929,
+   "satz": 3
+  },
+  {
+   "word": "you",
+   "start": 28.989,
+   "end": 29.089,
+   "satz": 3
+  },
+  {
+   "word": "what",
+   "start": 29.149,
+   "end": 29.309,
+   "satz": 3
+  },
+  {
+   "word": "to",
+   "start": 29.369,
+   "end": 29.449,
+   "satz": 3
+  },
+  {
+   "word": "do.",
+   "start": 29.529,
+   "end": 29.649,
+   "satz": 3
+  },
+  {
+   "word": "What",
+   "start": 31.011,
+   "end": 31.131,
+   "satz": 4
+  },
+  {
+   "word": "now?",
+   "start": 31.251,
+   "end": 31.431,
+   "satz": 4
+  },
+  {
+   "word": "Just",
+   "start": 33.253,
+   "end": 33.453,
+   "satz": 5
+  },
+  {
+   "word": "6",
+   "start": 33.613,
+   "end": 33.794,
+   "satz": 5
+  },
+  {
+   "word": "hours",
+   "start": 33.974,
+   "end": 34.294,
+   "satz": 5
+  },
+  {
+   "word": "earlier,",
+   "start": 34.454,
+   "end": 34.795,
+   "satz": 5
+  },
+  {
+   "word": "nobody",
+   "start": 35.195,
+   "end": 35.575,
+   "satz": 5
+  },
+  {
+   "word": "expected",
+   "start": 35.715,
+   "end": 36.236,
+   "satz": 5
+  },
+  {
+   "word": "this",
+   "start": 36.316,
+   "end": 36.456,
+   "satz": 5
+  },
+  {
+   "word": "night.",
+   "start": 36.576,
+   "end": 36.817,
+   "satz": 5
+  },
+  {
+   "word": "By",
+   "start": 38.158,
+   "end": 38.258,
+   "satz": 6
+  },
+  {
+   "word": "the",
+   "start": 38.338,
+   "end": 38.418,
+   "satz": 6
+  },
+  {
+   "word": "next",
+   "start": 38.478,
+   "end": 38.698,
+   "satz": 6
+  },
+  {
+   "word": "morning,",
+   "start": 38.819,
+   "end": 39.119,
+   "satz": 6
+  },
+  {
+   "word": "a",
+   "start": 39.579,
+   "end": 39.599,
+   "satz": 6
+  },
+  {
+   "word": "wall",
+   "start": 39.679,
+   "end": 39.96,
+   "satz": 6
+  },
+  {
+   "word": "that",
+   "start": 40.0,
+   "end": 40.1,
+   "satz": 6
+  },
+  {
+   "word": "had",
+   "start": 40.18,
+   "end": 40.28,
+   "satz": 6
+  },
+  {
+   "word": "divided",
+   "start": 40.34,
+   "end": 40.801,
+   "satz": 6
+  },
+  {
+   "word": "a",
+   "start": 40.901,
+   "end": 40.921,
+   "satz": 6
+  },
+  {
+   "word": "city",
+   "start": 41.001,
+   "end": 41.241,
+   "satz": 6
+  },
+  {
+   "word": "for",
+   "start": 41.341,
+   "end": 41.461,
+   "satz": 6
+  },
+  {
+   "word": "28",
+   "start": 41.581,
+   "end": 42.242,
+   "satz": 6
+  },
+  {
+   "word": "years",
+   "start": 42.342,
+   "end": 42.682,
+   "satz": 6
+  },
+  {
+   "word": "was",
+   "start": 42.923,
+   "end": 43.043,
+   "satz": 6
+  },
+  {
+   "word": "open.",
+   "start": 43.223,
+   "end": 43.443,
+   "satz": 6
+  },
+  {
+   "word": "So",
+   "start": 45.105,
+   "end": 45.225,
+   "satz": 7
+  },
+  {
+   "word": "how",
+   "start": 45.345,
+   "end": 45.505,
+   "satz": 7
+  },
+  {
+   "word": "could",
+   "start": 45.605,
+   "end": 45.765,
+   "satz": 7
+  },
+  {
+   "word": "a",
+   "start": 45.826,
+   "end": 45.846,
+   "satz": 7
+  },
+  {
+   "word": "wall",
+   "start": 45.906,
+   "end": 46.126,
+   "satz": 7
+  },
+  {
+   "word": "like",
+   "start": 46.206,
+   "end": 46.366,
+   "satz": 7
+  },
+  {
+   "word": "this",
+   "start": 46.426,
+   "end": 46.586,
+   "satz": 7
+  },
+  {
+   "word": "fall",
+   "start": 46.746,
+   "end": 47.047,
+   "satz": 7
+  },
+  {
+   "word": "in",
+   "start": 47.227,
+   "end": 47.267,
+   "satz": 7
+  },
+  {
+   "word": "a",
+   "start": 47.347,
+   "end": 47.367,
+   "satz": 7
+  },
+  {
+   "word": "single",
+   "start": 47.487,
+   "end": 47.808,
+   "satz": 7
+  },
+  {
+   "word": "night,",
+   "start": 47.888,
+   "end": 48.128,
+   "satz": 7
+  },
+  {
+   "word": "and",
+   "start": 48.668,
+   "end": 48.748,
+   "satz": 7
+  },
+  {
+   "word": "why",
+   "start": 48.829,
+   "end": 48.949,
+   "satz": 7
+  },
+  {
+   "word": "did",
+   "start": 49.029,
+   "end": 49.149,
+   "satz": 7
+  },
+  {
+   "word": "it",
+   "start": 49.209,
+   "end": 49.249,
+   "satz": 7
+  },
+  {
+   "word": "all",
+   "start": 49.369,
+   "end": 49.489,
+   "satz": 7
+  },
+  {
+   "word": "begin",
+   "start": 49.549,
+   "end": 49.87,
+   "satz": 7
+  },
+  {
+   "word": "with",
+   "start": 50.05,
+   "end": 50.17,
+   "satz": 7
+  },
+  {
+   "word": "a",
+   "start": 50.25,
+   "end": 50.27,
+   "satz": 7
+  },
+  {
+   "word": "mistake",
+   "start": 50.33,
+   "end": 50.77,
+   "satz": 7
+  },
+  {
+   "word": "on",
+   "start": 51.011,
+   "end": 51.051,
+   "satz": 7
+  },
+  {
+   "word": "live",
+   "start": 51.151,
+   "end": 51.371,
+   "satz": 7
+  },
+  {
+   "word": "television?",
+   "start": 51.431,
+   "end": 51.932,
+   "satz": 7
+  },
+  {
+   "word": "To",
+   "start": 53.553,
+   "end": 53.633,
+   "satz": 8
+  },
+  {
+   "word": "answer",
+   "start": 53.793,
+   "end": 54.014,
+   "satz": 8
+  },
+  {
+   "word": "that,",
+   "start": 54.074,
+   "end": 54.254,
+   "satz": 8
+  },
+  {
+   "word": "we",
+   "start": 54.614,
+   "end": 54.694,
+   "satz": 8
+  },
+  {
+   "word": "have",
+   "start": 54.774,
+   "end": 54.935,
+   "satz": 8
+  },
+  {
+   "word": "to",
+   "start": 54.975,
+   "end": 55.055,
+   "satz": 8
+  },
+  {
+   "word": "go",
+   "start": 55.115,
+   "end": 55.195,
+   "satz": 8
+  },
+  {
+   "word": "back",
+   "start": 55.295,
+   "end": 55.475,
+   "satz": 8
+  },
+  {
+   "word": "to",
+   "start": 55.575,
+   "end": 55.655,
+   "satz": 8
+  },
+  {
+   "word": "the",
+   "start": 55.715,
+   "end": 55.795,
+   "satz": 8
+  },
+  {
+   "word": "night",
+   "start": 55.876,
+   "end": 56.076,
+   "satz": 8
+  },
+  {
+   "word": "the",
+   "start": 56.176,
+   "end": 56.276,
+   "satz": 8
+  },
+  {
+   "word": "Wall",
+   "start": 56.336,
+   "end": 56.576,
+   "satz": 8
+  },
+  {
+   "word": "was",
+   "start": 56.656,
+   "end": 56.796,
+   "satz": 8
+  },
+  {
+   "word": "built.",
+   "start": 56.877,
+   "end": 57.117,
+   "satz": 8
+  },
+  {
+   "word": "On",
+   "start": 59.92,
+   "end": 59.96,
+   "satz": 9
+  },
+  {
+   "word": "the",
+   "start": 60.0,
+   "end": 60.08,
+   "satz": 9
+  },
+  {
+   "word": "night",
+   "start": 60.14,
+   "end": 60.34,
+   "satz": 9
+  },
+  {
+   "word": "of",
+   "start": 60.42,
+   "end": 60.46,
+   "satz": 9
+  },
+  {
+   "word": "August",
+   "start": 60.64,
+   "end": 60.901,
+   "satz": 9
+  },
+  {
+   "word": "13,",
+   "start": 61.021,
+   "end": 61.481,
+   "satz": 9
+  },
+  {
+   "word": "1961,",
+   "start": 61.781,
+   "end": 62.923,
+   "satz": 9
+  },
+  {
+   "word": "soldiers",
+   "start": 63.443,
+   "end": 63.924,
+   "satz": 9
+  },
+  {
+   "word": "and",
+   "start": 64.064,
+   "end": 64.144,
+   "satz": 9
+  },
+  {
+   "word": "workers",
+   "start": 64.224,
+   "end": 64.624,
+   "satz": 9
+  },
+  {
+   "word": "rolled",
+   "start": 64.784,
+   "end": 65.065,
+   "satz": 9
+  },
+  {
+   "word": "out",
+   "start": 65.165,
+   "end": 65.245,
+   "satz": 9
+  },
+  {
+   "word": "barbed",
+   "start": 65.345,
+   "end": 65.685,
+   "satz": 9
+  },
+  {
+   "word": "wire",
+   "start": 65.745,
+   "end": 66.066,
+   "satz": 9
+  },
+  {
+   "word": "right",
+   "start": 66.286,
+   "end": 66.486,
+   "satz": 9
+  },
+  {
+   "word": "through",
+   "start": 66.546,
+   "end": 66.766,
+   "satz": 9
+  },
+  {
+   "word": "the",
+   "start": 66.806,
+   "end": 66.866,
+   "satz": 9
+  },
+  {
+   "word": "middle",
+   "start": 66.927,
+   "end": 67.147,
+   "satz": 9
+  },
+  {
+   "word": "of",
+   "start": 67.207,
+   "end": 67.267,
+   "satz": 9
+  },
+  {
+   "word": "Berlin.",
+   "start": 67.327,
+   "end": 67.747,
+   "satz": 9
+  },
+  {
+   "word": "Streets",
+   "start": 69.149,
+   "end": 69.529,
+   "satz": 10
+  },
+  {
+   "word": "were",
+   "start": 69.589,
+   "end": 69.729,
+   "satz": 10
+  },
+  {
+   "word": "cut",
+   "start": 69.769,
+   "end": 69.929,
+   "satz": 10
+  },
+  {
+   "word": "in",
+   "start": 69.99,
+   "end": 70.03,
+   "satz": 10
+  },
+  {
+   "word": "half,",
+   "start": 70.11,
+   "end": 70.35,
+   "satz": 10
+  },
+  {
+   "word": "and",
+   "start": 70.73,
+   "end": 70.81,
+   "satz": 10
+  },
+  {
+   "word": "families",
+   "start": 70.91,
+   "end": 71.391,
+   "satz": 10
+  },
+  {
+   "word": "woke",
+   "start": 71.471,
+   "end": 71.691,
+   "satz": 10
+  },
+  {
+   "word": "up",
+   "start": 71.791,
+   "end": 71.831,
+   "satz": 10
+  },
+  {
+   "word": "on",
+   "start": 72.032,
+   "end": 72.072,
+   "satz": 10
+  },
+  {
+   "word": "different",
+   "start": 72.172,
+   "end": 72.472,
+   "satz": 10
+  },
+  {
+   "word": "sides.",
+   "start": 72.552,
+   "end": 72.932,
+   "satz": 10
+  },
+  {
+   "word": "Soon",
+   "start": 74.294,
+   "end": 74.554,
+   "satz": 11
+  },
+  {
+   "word": "the",
+   "start": 74.674,
+   "end": 74.754,
+   "satz": 11
+  },
+  {
+   "word": "wire",
+   "start": 74.814,
+   "end": 75.135,
+   "satz": 11
+  },
+  {
+   "word": "became",
+   "start": 75.195,
+   "end": 75.515,
+   "satz": 11
+  },
+  {
+   "word": "a",
+   "start": 75.575,
+   "end": 75.595,
+   "satz": 11
+  },
+  {
+   "word": "wall",
+   "start": 75.655,
+   "end": 75.935,
+   "satz": 11
+  },
+  {
+   "word": "of",
+   "start": 76.036,
+   "end": 76.096,
+   "satz": 11
+  },
+  {
+   "word": "concrete.",
+   "start": 76.196,
+   "end": 76.736,
+   "satz": 11
+  },
+  {
+   "word": "Berlin",
+   "start": 78.038,
+   "end": 78.438,
+   "satz": 12
+  },
+  {
+   "word": "lay",
+   "start": 78.578,
+   "end": 78.718,
+   "satz": 12
+  },
+  {
+   "word": "deep",
+   "start": 78.878,
+   "end": 79.099,
+   "satz": 12
+  },
+  {
+   "word": "inside",
+   "start": 79.199,
+   "end": 79.619,
+   "satz": 12
+  },
+  {
+   "word": "East",
+   "start": 79.759,
+   "end": 79.919,
+   "satz": 12
+  },
+  {
+   "word": "Germany,",
+   "start": 80.04,
+   "end": 80.4,
+   "satz": 12
+  },
+  {
+   "word": "a",
+   "start": 80.8,
+   "end": 80.82,
+   "satz": 12
+  },
+  {
+   "word": "communist",
+   "start": 80.92,
+   "end": 81.381,
+   "satz": 12
+  },
+  {
+   "word": "state",
+   "start": 81.501,
+   "end": 81.801,
+   "satz": 12
+  },
+  {
+   "word": "ruled",
+   "start": 82.001,
+   "end": 82.282,
+   "satz": 12
+  },
+  {
+   "word": "by",
+   "start": 82.322,
+   "end": 82.442,
+   "satz": 12
+  },
+  {
+   "word": "one",
+   "start": 82.642,
+   "end": 82.742,
+   "satz": 12
+  },
+  {
+   "word": "party",
+   "start": 82.822,
+   "end": 83.143,
+   "satz": 12
+  },
+  {
+   "word": "and",
+   "start": 83.443,
+   "end": 83.523,
+   "satz": 12
+  },
+  {
+   "word": "controlled",
+   "start": 83.603,
+   "end": 84.064,
+   "satz": 12
+  },
+  {
+   "word": "by",
+   "start": 84.124,
+   "end": 84.224,
+   "satz": 12
+  },
+  {
+   "word": "the",
+   "start": 84.284,
+   "end": 84.364,
+   "satz": 12
+  },
+  {
+   "word": "Soviet",
+   "start": 84.424,
+   "end": 84.764,
+   "satz": 12
+  },
+  {
+   "word": "Union.",
+   "start": 84.924,
+   "end": 85.125,
+   "satz": 12
+  },
+  {
+   "word": "But",
+   "start": 86.526,
+   "end": 86.666,
+   "satz": 13
+  },
+  {
+   "word": "the",
+   "start": 86.706,
+   "end": 86.806,
+   "satz": 13
+  },
+  {
+   "word": "western",
+   "start": 86.846,
+   "end": 87.227,
+   "satz": 13
+  },
+  {
+   "word": "half",
+   "start": 87.287,
+   "end": 87.447,
+   "satz": 13
+  },
+  {
+   "word": "of",
+   "start": 87.507,
+   "end": 87.547,
+   "satz": 13
+  },
+  {
+   "word": "the",
+   "start": 87.607,
+   "end": 87.687,
+   "satz": 13
+  },
+  {
+   "word": "city,",
+   "start": 87.747,
+   "end": 87.947,
+   "satz": 13
+  },
+  {
+   "word": "West",
+   "start": 88.268,
+   "end": 88.488,
+   "satz": 13
+  },
+  {
+   "word": "Berlin,",
+   "start": 88.548,
+   "end": 88.908,
+   "satz": 13
+  },
+  {
+   "word": "was",
+   "start": 89.229,
+   "end": 89.349,
+   "satz": 13
+  },
+  {
+   "word": "tied",
+   "start": 89.429,
+   "end": 89.709,
+   "satz": 13
+  },
+  {
+   "word": "to",
+   "start": 89.769,
+   "end": 89.869,
+   "satz": 13
+  },
+  {
+   "word": "free",
+   "start": 90.029,
+   "end": 90.27,
+   "satz": 13
+  },
+  {
+   "word": "West",
+   "start": 90.43,
+   "end": 90.67,
+   "satz": 13
+  },
+  {
+   "word": "Germany.",
+   "start": 90.77,
+   "end": 91.131,
+   "satz": 13
+  },
+  {
+   "word": "The",
+   "start": 92.552,
+   "end": 92.652,
+   "satz": 14
+  },
+  {
+   "word": "East",
+   "start": 92.792,
+   "end": 92.952,
+   "satz": 14
+  },
+  {
+   "word": "German",
+   "start": 93.052,
+   "end": 93.353,
+   "satz": 14
+  },
+  {
+   "word": "government",
+   "start": 93.413,
+   "end": 93.833,
+   "satz": 14
+  },
+  {
+   "word": "gave",
+   "start": 93.913,
+   "end": 94.134,
+   "satz": 14
+  },
+  {
+   "word": "the",
+   "start": 94.194,
+   "end": 94.274,
+   "satz": 14
+  },
+  {
+   "word": "Wall",
+   "start": 94.314,
+   "end": 94.554,
+   "satz": 14
+  },
+  {
+   "word": "an",
+   "start": 94.694,
+   "end": 94.754,
+   "satz": 14
+  },
+  {
+   "word": "official",
+   "start": 94.814,
+   "end": 95.195,
+   "satz": 14
+  },
+  {
+   "word": "name:",
+   "start": 95.255,
+   "end": 95.455,
+   "satz": 14
+  },
+  {
+   "word": "the",
+   "start": 95.815,
+   "end": 95.915,
+   "satz": 14
+  },
+  {
+   "word": "Anti-Fascist",
+   "start": 96.075,
+   "end": 97.036,
+   "satz": 14
+  },
+  {
+   "word": "Protection",
+   "start": 97.157,
+   "end": 97.717,
+   "satz": 14
+  },
+  {
+   "word": "Rampart.",
+   "start": 97.797,
+   "end": 98.238,
+   "satz": 14
+  },
+  {
+   "word": "It",
+   "start": 99.439,
+   "end": 99.479,
+   "satz": 15
+  },
+  {
+   "word": "claimed",
+   "start": 99.579,
+   "end": 99.899,
+   "satz": 15
+  },
+  {
+   "word": "the",
+   "start": 99.939,
+   "end": 100.019,
+   "satz": 15
+  },
+  {
+   "word": "Wall",
+   "start": 100.059,
+   "end": 100.28,
+   "satz": 15
+  },
+  {
+   "word": "protected",
+   "start": 100.38,
+   "end": 100.84,
+   "satz": 15
+  },
+  {
+   "word": "the",
+   "start": 100.92,
+   "end": 100.98,
+   "satz": 15
+  },
+  {
+   "word": "country",
+   "start": 101.04,
+   "end": 101.341,
+   "satz": 15
+  },
+  {
+   "word": "from",
+   "start": 101.421,
+   "end": 101.541,
+   "satz": 15
+  },
+  {
+   "word": "enemies",
+   "start": 101.701,
+   "end": 102.021,
+   "satz": 15
+  },
+  {
+   "word": "in",
+   "start": 102.141,
+   "end": 102.182,
+   "satz": 15
+  },
+  {
+   "word": "the",
+   "start": 102.242,
+   "end": 102.322,
+   "satz": 15
+  },
+  {
+   "word": "West.",
+   "start": 102.362,
+   "end": 102.642,
+   "satz": 15
+  },
+  {
+   "word": "But",
+   "start": 103.863,
+   "end": 103.983,
+   "satz": 16
+  },
+  {
+   "word": "look",
+   "start": 104.023,
+   "end": 104.184,
+   "satz": 16
+  },
+  {
+   "word": "at",
+   "start": 104.264,
+   "end": 104.304,
+   "satz": 16
+  },
+  {
+   "word": "where",
+   "start": 104.344,
+   "end": 104.504,
+   "satz": 16
+  },
+  {
+   "word": "the",
+   "start": 104.564,
+   "end": 104.644,
+   "satz": 16
+  },
+  {
+   "word": "guards",
+   "start": 104.684,
+   "end": 104.964,
+   "satz": 16
+  },
+  {
+   "word": "were",
+   "start": 105.004,
+   "end": 105.144,
+   "satz": 16
+  },
+  {
+   "word": "pointing",
+   "start": 105.205,
+   "end": 105.525,
+   "satz": 16
+  },
+  {
+   "word": "their",
+   "start": 105.565,
+   "end": 105.705,
+   "satz": 16
+  },
+  {
+   "word": "guns.",
+   "start": 105.745,
+   "end": 106.045,
+   "satz": 16
+  },
+  {
+   "word": "The",
+   "start": 107.287,
+   "end": 107.387,
+   "satz": 17
+  },
+  {
+   "word": "watchtowers,",
+   "start": 107.427,
+   "end": 108.167,
+   "satz": 17
+  },
+  {
+   "word": "the",
+   "start": 108.288,
+   "end": 108.388,
+   "satz": 17
+  },
+  {
+   "word": "alarms",
+   "start": 108.468,
+   "end": 108.928,
+   "satz": 17
+  },
+  {
+   "word": "and",
+   "start": 109.068,
+   "end": 109.148,
+   "satz": 17
+  },
+  {
+   "word": "the",
+   "start": 109.188,
+   "end": 109.249,
+   "satz": 17
+  },
+  {
+   "word": "open",
+   "start": 109.389,
+   "end": 109.589,
+   "satz": 17
+  },
+  {
+   "word": "strip",
+   "start": 109.669,
+   "end": 109.889,
+   "satz": 17
+  },
+  {
+   "word": "of",
+   "start": 109.949,
+   "end": 109.989,
+   "satz": 17
+  },
+  {
+   "word": "sand,",
+   "start": 110.089,
+   "end": 110.41,
+   "satz": 17
+  },
+  {
+   "word": "called",
+   "start": 110.61,
+   "end": 110.83,
+   "satz": 17
+  },
+  {
+   "word": "the",
+   "start": 110.87,
+   "end": 110.93,
+   "satz": 17
+  },
+  {
+   "word": "death",
+   "start": 110.97,
+   "end": 111.17,
+   "satz": 17
+  },
+  {
+   "word": "strip,",
+   "start": 111.231,
+   "end": 111.451,
+   "satz": 17
+  },
+  {
+   "word": "all",
+   "start": 111.991,
+   "end": 112.131,
+   "satz": 17
+  },
+  {
+   "word": "faced",
+   "start": 112.272,
+   "end": 112.552,
+   "satz": 17
+  },
+  {
+   "word": "inwards.",
+   "start": 112.732,
+   "end": 113.112,
+   "satz": 17
+  },
+  {
+   "word": "The",
+   "start": 114.374,
+   "end": 114.454,
+   "satz": 18
+  },
+  {
+   "word": "Wall",
+   "start": 114.514,
+   "end": 114.754,
+   "satz": 18
+  },
+  {
+   "word": "was",
+   "start": 114.834,
+   "end": 114.954,
+   "satz": 18
+  },
+  {
+   "word": "built",
+   "start": 115.034,
+   "end": 115.255,
+   "satz": 18
+  },
+  {
+   "word": "to",
+   "start": 115.395,
+   "end": 115.475,
+   "satz": 18
+  },
+  {
+   "word": "keep",
+   "start": 115.555,
+   "end": 115.735,
+   "satz": 18
+  },
+  {
+   "word": "East",
+   "start": 115.935,
+   "end": 116.095,
+   "satz": 18
+  },
+  {
+   "word": "Germany's",
+   "start": 116.215,
+   "end": 116.636,
+   "satz": 18
+  },
+  {
+   "word": "own",
+   "start": 116.896,
+   "end": 117.016,
+   "satz": 18
+  },
+  {
+   "word": "people",
+   "start": 117.116,
+   "end": 117.417,
+   "satz": 18
+  },
+  {
+   "word": "from",
+   "start": 117.477,
+   "end": 117.617,
+   "satz": 18
+  },
+  {
+   "word": "leaving.",
+   "start": 117.697,
+   "end": 118.017,
+   "satz": 18
+  },
+  {
+   "word": "Before",
+   "start": 119.399,
+   "end": 119.739,
+   "satz": 19
+  },
+  {
+   "word": "1961,",
+   "start": 119.819,
+   "end": 120.78,
+   "satz": 19
+  },
+  {
+   "word": "about",
+   "start": 121.16,
+   "end": 121.381,
+   "satz": 19
+  },
+  {
+   "word": "3.5",
+   "start": 121.501,
+   "end": 122.402,
+   "satz": 19
+  },
+  {
+   "word": "million",
+   "start": 122.562,
+   "end": 122.922,
+   "satz": 19
+  },
+  {
+   "word": "East",
+   "start": 123.082,
+   "end": 123.242,
+   "satz": 19
+  },
+  {
+   "word": "Germans",
+   "start": 123.363,
+   "end": 123.723,
+   "satz": 19
+  },
+  {
+   "word": "had",
+   "start": 123.783,
+   "end": 123.883,
+   "satz": 19
+  },
+  {
+   "word": "gone",
+   "start": 123.943,
+   "end": 124.143,
+   "satz": 19
+  },
+  {
+   "word": "to",
+   "start": 124.203,
+   "end": 124.263,
+   "satz": 19
+  },
+  {
+   "word": "the",
+   "start": 124.324,
+   "end": 124.384,
+   "satz": 19
+  },
+  {
+   "word": "West,",
+   "start": 124.424,
+   "end": 124.704,
+   "satz": 19
+  },
+  {
+   "word": "around",
+   "start": 125.104,
+   "end": 125.365,
+   "satz": 19
+  },
+  {
+   "word": "1",
+   "start": 125.525,
+   "end": 125.625,
+   "satz": 19
+  },
+  {
+   "word": "in",
+   "start": 125.665,
+   "end": 125.705,
+   "satz": 19
+  },
+  {
+   "word": "5",
+   "start": 125.825,
+   "end": 126.105,
+   "satz": 19
+  },
+  {
+   "word": "of",
+   "start": 126.165,
+   "end": 126.205,
+   "satz": 19
+  },
+  {
+   "word": "the",
+   "start": 126.265,
+   "end": 126.326,
+   "satz": 19
+  },
+  {
+   "word": "population.",
+   "start": 126.366,
+   "end": 126.986,
+   "satz": 19
+  },
+  {
+   "word": "By",
+   "start": 128.348,
+   "end": 128.468,
+   "satz": 20
+  },
+  {
+   "word": "1989,",
+   "start": 128.548,
+   "end": 129.509,
+   "satz": 20
+  },
+  {
+   "word": "the",
+   "start": 129.849,
+   "end": 129.929,
+   "satz": 20
+  },
+  {
+   "word": "border",
+   "start": 129.989,
+   "end": 130.269,
+   "satz": 20
+  },
+  {
+   "word": "around",
+   "start": 130.37,
+   "end": 130.63,
+   "satz": 20
+  },
+  {
+   "word": "West",
+   "start": 130.71,
+   "end": 130.91,
+   "satz": 20
+  },
+  {
+   "word": "Berlin",
+   "start": 130.99,
+   "end": 131.31,
+   "satz": 20
+  },
+  {
+   "word": "was",
+   "start": 131.411,
+   "end": 131.531,
+   "satz": 20
+  },
+  {
+   "word": "about",
+   "start": 131.591,
+   "end": 131.811,
+   "satz": 20
+  },
+  {
+   "word": "155",
+   "start": 131.991,
+   "end": 133.152,
+   "satz": 20
+  },
+  {
+   "word": "kilometres",
+   "start": 133.212,
+   "end": 133.693,
+   "satz": 20
+  },
+  {
+   "word": "long,",
+   "start": 133.773,
+   "end": 134.033,
+   "satz": 20
+  },
+  {
+   "word": "with",
+   "start": 134.374,
+   "end": 134.494,
+   "satz": 20
+  },
+  {
+   "word": "302",
+   "start": 134.594,
+   "end": 135.334,
+   "satz": 20
+  },
+  {
+   "word": "watchtowers.",
+   "start": 135.475,
+   "end": 136.115,
+   "satz": 20
+  },
+  {
+   "word": "Around",
+   "start": 137.497,
+   "end": 137.757,
+   "satz": 21
+  },
+  {
+   "word": "5,000",
+   "start": 137.877,
+   "end": 138.658,
+   "satz": 21
+  },
+  {
+   "word": "people",
+   "start": 138.718,
+   "end": 138.998,
+   "satz": 21
+  },
+  {
+   "word": "still",
+   "start": 139.098,
+   "end": 139.318,
+   "satz": 21
+  },
+  {
+   "word": "escaped",
+   "start": 139.399,
+   "end": 139.739,
+   "satz": 21
+  },
+  {
+   "word": "over",
+   "start": 139.819,
+   "end": 139.959,
+   "satz": 21
+  },
+  {
+   "word": "it,",
+   "start": 140.039,
+   "end": 140.099,
+   "satz": 21
+  },
+  {
+   "word": "but",
+   "start": 140.48,
+   "end": 140.58,
+   "satz": 21
+  },
+  {
+   "word": "at",
+   "start": 140.64,
+   "end": 140.68,
+   "satz": 21
+  },
+  {
+   "word": "least",
+   "start": 140.74,
+   "end": 140.94,
+   "satz": 21
+  },
+  {
+   "word": "140",
+   "start": 141.16,
+   "end": 142.001,
+   "satz": 21
+  },
+  {
+   "word": "people",
+   "start": 142.061,
+   "end": 142.341,
+   "satz": 21
+  },
+  {
+   "word": "died",
+   "start": 142.482,
+   "end": 142.762,
+   "satz": 21
+  },
+  {
+   "word": "at",
+   "start": 142.802,
+   "end": 142.842,
+   "satz": 21
+  },
+  {
+   "word": "the",
+   "start": 142.902,
+   "end": 142.962,
+   "satz": 21
+  },
+  {
+   "word": "Wall.",
+   "start": 143.002,
+   "end": 143.282,
+   "satz": 21
+  },
+  {
+   "word": "In",
+   "start": 144.624,
+   "end": 144.684,
+   "satz": 22
+  },
+  {
+   "word": "January",
+   "start": 144.764,
+   "end": 145.264,
+   "satz": 22
+  },
+  {
+   "word": "1989,",
+   "start": 145.344,
+   "end": 146.205,
+   "satz": 22
+  },
+  {
+   "word": "East",
+   "start": 146.626,
+   "end": 146.766,
+   "satz": 22
+  },
+  {
+   "word": "Germany's",
+   "start": 146.886,
+   "end": 147.286,
+   "satz": 22
+  },
+  {
+   "word": "leader,",
+   "start": 147.346,
+   "end": 147.587,
+   "satz": 22
+  },
+  {
+   "word": "Erich",
+   "start": 147.927,
+   "end": 148.147,
+   "satz": 22
+  },
+  {
+   "word": "Honecker,",
+   "start": 148.187,
+   "end": 148.608,
+   "satz": 22
+  },
+  {
+   "word": "said",
+   "start": 148.988,
+   "end": 149.128,
+   "satz": 22
+  },
+  {
+   "word": "the",
+   "start": 149.168,
+   "end": 149.248,
+   "satz": 22
+  },
+  {
+   "word": "Wall",
+   "start": 149.288,
+   "end": 149.509,
+   "satz": 22
+  },
+  {
+   "word": "would",
+   "start": 149.569,
+   "end": 149.709,
+   "satz": 22
+  },
+  {
+   "word": "still",
+   "start": 149.749,
+   "end": 149.989,
+   "satz": 22
+  },
+  {
+   "word": "stand",
+   "start": 150.069,
+   "end": 150.369,
+   "satz": 22
+  },
+  {
+   "word": "in",
+   "start": 150.49,
+   "end": 150.53,
+   "satz": 22
+  },
+  {
+   "word": "50",
+   "start": 150.67,
+   "end": 150.97,
+   "satz": 22
+  },
+  {
+   "word": "and",
+   "start": 151.15,
+   "end": 151.21,
+   "satz": 22
+  },
+  {
+   "word": "even",
+   "start": 151.39,
+   "end": 151.571,
+   "satz": 22
+  },
+  {
+   "word": "in",
+   "start": 151.671,
+   "end": 151.711,
+   "satz": 22
+  },
+  {
+   "word": "100",
+   "start": 151.911,
+   "end": 152.411,
+   "satz": 22
+  },
+  {
+   "word": "years,",
+   "start": 152.492,
+   "end": 152.732,
+   "satz": 22
+  },
+  {
+   "word": "if",
+   "start": 153.052,
+   "end": 153.092,
+   "satz": 22
+  },
+  {
+   "word": "the",
+   "start": 153.152,
+   "end": 153.232,
+   "satz": 22
+  },
+  {
+   "word": "reasons",
+   "start": 153.312,
+   "end": 153.633,
+   "satz": 22
+  },
+  {
+   "word": "for",
+   "start": 153.693,
+   "end": 153.813,
+   "satz": 22
+  },
+  {
+   "word": "it",
+   "start": 153.873,
+   "end": 153.933,
+   "satz": 22
+  },
+  {
+   "word": "remained.",
+   "start": 153.993,
+   "end": 154.373,
+   "satz": 22
+  },
+  {
+   "word": "Ten",
+   "start": 155.575,
+   "end": 155.715,
+   "satz": 23
+  },
+  {
+   "word": "months",
+   "start": 155.795,
+   "end": 155.975,
+   "satz": 23
+  },
+  {
+   "word": "later,",
+   "start": 156.035,
+   "end": 156.295,
+   "satz": 23
+  },
+  {
+   "word": "it",
+   "start": 156.596,
+   "end": 156.656,
+   "satz": 23
+  },
+  {
+   "word": "was",
+   "start": 156.716,
+   "end": 156.796,
+   "satz": 23
+  },
+  {
+   "word": "open.",
+   "start": 156.916,
+   "end": 157.116,
+   "satz": 23
+  },
+  {
+   "word": "So",
+   "start": 158.377,
+   "end": 158.457,
+   "satz": 24
+  },
+  {
+   "word": "what",
+   "start": 158.538,
+   "end": 158.658,
+   "satz": 24
+  },
+  {
+   "word": "changed",
+   "start": 158.738,
+   "end": 159.098,
+   "satz": 24
+  },
+  {
+   "word": "in",
+   "start": 159.238,
+   "end": 159.278,
+   "satz": 24
+  },
+  {
+   "word": "1989?",
+   "start": 159.338,
+   "end": 160.119,
+   "satz": 24
+  },
+  {
+   "word": "The",
+   "start": 162.441,
+   "end": 162.521,
+   "satz": 25
+  },
+  {
+   "word": "first",
+   "start": 162.602,
+   "end": 162.842,
+   "satz": 25
+  },
+  {
+   "word": "crack",
+   "start": 162.942,
+   "end": 163.162,
+   "satz": 25
+  },
+  {
+   "word": "did",
+   "start": 163.262,
+   "end": 163.362,
+   "satz": 25
+  },
+  {
+   "word": "not",
+   "start": 163.442,
+   "end": 163.583,
+   "satz": 25
+  },
+  {
+   "word": "appear",
+   "start": 163.623,
+   "end": 163.903,
+   "satz": 25
+  },
+  {
+   "word": "in",
+   "start": 164.023,
+   "end": 164.063,
+   "satz": 25
+  },
+  {
+   "word": "Berlin",
+   "start": 164.123,
+   "end": 164.423,
+   "satz": 25
+  },
+  {
+   "word": "at",
+   "start": 164.483,
+   "end": 164.523,
+   "satz": 25
+  },
+  {
+   "word": "all,",
+   "start": 164.644,
+   "end": 164.764,
+   "satz": 25
+  },
+  {
+   "word": "but",
+   "start": 165.044,
+   "end": 165.144,
+   "satz": 25
+  },
+  {
+   "word": "hundreds",
+   "start": 165.264,
+   "end": 165.625,
+   "satz": 25
+  },
+  {
+   "word": "of",
+   "start": 165.665,
+   "end": 165.705,
+   "satz": 25
+  },
+  {
+   "word": "kilometres",
+   "start": 165.785,
+   "end": 166.285,
+   "satz": 25
+  },
+  {
+   "word": "away,",
+   "start": 166.345,
+   "end": 166.586,
+   "satz": 25
+  },
+  {
+   "word": "in",
+   "start": 166.866,
+   "end": 166.906,
+   "satz": 25
+  },
+  {
+   "word": "Hungary.",
+   "start": 167.026,
+   "end": 167.386,
+   "satz": 25
+  },
+  {
+   "word": "In",
+   "start": 168.648,
+   "end": 168.708,
+   "satz": 26
+  },
+  {
+   "word": "the",
+   "start": 168.748,
+   "end": 168.808,
+   "satz": 26
+  },
+  {
+   "word": "Soviet",
+   "start": 168.868,
+   "end": 169.168,
+   "satz": 26
+  },
+  {
+   "word": "Union,",
+   "start": 169.308,
+   "end": 169.508,
+   "satz": 26
+  },
+  {
+   "word": "the",
+   "start": 169.789,
+   "end": 169.889,
+   "satz": 26
+  },
+  {
+   "word": "new",
+   "start": 169.969,
+   "end": 170.089,
+   "satz": 26
+  },
+  {
+   "word": "leader",
+   "start": 170.169,
+   "end": 170.409,
+   "satz": 26
+  },
+  {
+   "word": "Mikhail",
+   "start": 170.529,
+   "end": 170.87,
+   "satz": 26
+  },
+  {
+   "word": "Gorbachev",
+   "start": 170.95,
+   "end": 171.45,
+   "satz": 26
+  },
+  {
+   "word": "had",
+   "start": 171.691,
+   "end": 171.791,
+   "satz": 26
+  },
+  {
+   "word": "started",
+   "start": 171.871,
+   "end": 172.151,
+   "satz": 26
+  },
+  {
+   "word": "reforms,",
+   "start": 172.211,
+   "end": 172.692,
+   "satz": 26
+  },
+  {
+   "word": "and",
+   "start": 173.052,
+   "end": 173.132,
+   "satz": 26
+  },
+  {
+   "word": "he",
+   "start": 173.172,
+   "end": 173.252,
+   "satz": 26
+  },
+  {
+   "word": "no",
+   "start": 173.312,
+   "end": 173.432,
+   "satz": 26
+  },
+  {
+   "word": "longer",
+   "start": 173.492,
+   "end": 173.733,
+   "satz": 26
+  },
+  {
+   "word": "sent",
+   "start": 173.813,
+   "end": 173.993,
+   "satz": 26
+  },
+  {
+   "word": "tanks",
+   "start": 174.073,
+   "end": 174.393,
+   "satz": 26
+  },
+  {
+   "word": "to",
+   "start": 174.473,
+   "end": 174.533,
+   "satz": 26
+  },
+  {
+   "word": "keep",
+   "start": 174.593,
+   "end": 174.734,
+   "satz": 26
+  },
+  {
+   "word": "its",
+   "start": 174.794,
+   "end": 174.894,
+   "satz": 26
+  },
+  {
+   "word": "allies",
+   "start": 175.014,
+   "end": 175.294,
+   "satz": 26
+  },
+  {
+   "word": "in",
+   "start": 175.374,
+   "end": 175.414,
+   "satz": 26
+  },
+  {
+   "word": "line.",
+   "start": 175.494,
+   "end": 175.735,
+   "satz": 26
+  },
+  {
+   "word": "And",
+   "start": 176.816,
+   "end": 176.896,
+   "satz": 27
+  },
+  {
+   "word": "in",
+   "start": 176.956,
+   "end": 177.016,
+   "satz": 27
+  },
+  {
+   "word": "May",
+   "start": 177.076,
+   "end": 177.216,
+   "satz": 27
+  },
+  {
+   "word": "1989,",
+   "start": 177.296,
+   "end": 178.097,
+   "satz": 27
+  },
+  {
+   "word": "Hungary",
+   "start": 178.377,
+   "end": 178.718,
+   "satz": 27
+  },
+  {
+   "word": "began",
+   "start": 178.798,
+   "end": 179.038,
+   "satz": 27
+  },
+  {
+   "word": "to",
+   "start": 179.098,
+   "end": 179.158,
+   "satz": 27
+  },
+  {
+   "word": "take",
+   "start": 179.218,
+   "end": 179.398,
+   "satz": 27
+  },
+  {
+   "word": "down",
+   "start": 179.458,
+   "end": 179.618,
+   "satz": 27
+  },
+  {
+   "word": "the",
+   "start": 179.659,
+   "end": 179.739,
+   "satz": 27
+  },
+  {
+   "word": "fence",
+   "start": 179.779,
+   "end": 180.019,
+   "satz": 27
+  },
+  {
+   "word": "on",
+   "start": 180.179,
+   "end": 180.219,
+   "satz": 27
+  },
+  {
+   "word": "its",
+   "start": 180.279,
+   "end": 180.379,
+   "satz": 27
+  },
+  {
+   "word": "border",
+   "start": 180.419,
+   "end": 180.66,
+   "satz": 27
+  },
+  {
+   "word": "with",
+   "start": 180.7,
+   "end": 180.82,
+   "satz": 27
+  },
+  {
+   "word": "Austria.",
+   "start": 180.92,
+   "end": 181.26,
+   "satz": 27
+  },
+  {
+   "word": "East",
+   "start": 182.341,
+   "end": 182.481,
+   "satz": 28
+  },
+  {
+   "word": "Germans",
+   "start": 182.601,
+   "end": 182.902,
+   "satz": 28
+  },
+  {
+   "word": "could",
+   "start": 182.962,
+   "end": 183.082,
+   "satz": 28
+  },
+  {
+   "word": "travel",
+   "start": 183.122,
+   "end": 183.382,
+   "satz": 28
+  },
+  {
+   "word": "to",
+   "start": 183.442,
+   "end": 183.502,
+   "satz": 28
+  },
+  {
+   "word": "Hungary",
+   "start": 183.582,
+   "end": 183.863,
+   "satz": 28
+  },
+  {
+   "word": "on",
+   "start": 183.983,
+   "end": 184.023,
+   "satz": 28
+  },
+  {
+   "word": "holiday,",
+   "start": 184.103,
+   "end": 184.463,
+   "satz": 28
+  },
+  {
+   "word": "and",
+   "start": 184.844,
+   "end": 184.924,
+   "satz": 28
+  },
+  {
+   "word": "on",
+   "start": 185.004,
+   "end": 185.044,
+   "satz": 28
+  },
+  {
+   "word": "September",
+   "start": 185.104,
+   "end": 185.524,
+   "satz": 28
+  },
+  {
+   "word": "11,",
+   "start": 185.584,
+   "end": 185.865,
+   "satz": 28
+  },
+  {
+   "word": "Hungary",
+   "start": 186.205,
+   "end": 186.485,
+   "satz": 28
+  },
+  {
+   "word": "opened",
+   "start": 186.645,
+   "end": 186.866,
+   "satz": 28
+  },
+  {
+   "word": "its",
+   "start": 186.906,
+   "end": 187.006,
+   "satz": 28
+  },
+  {
+   "word": "border",
+   "start": 187.046,
+   "end": 187.286,
+   "satz": 28
+  },
+  {
+   "word": "to",
+   "start": 187.346,
+   "end": 187.406,
+   "satz": 28
+  },
+  {
+   "word": "the",
+   "start": 187.446,
+   "end": 187.526,
+   "satz": 28
+  },
+  {
+   "word": "West",
+   "start": 187.566,
+   "end": 187.747,
+   "satz": 28
+  },
+  {
+   "word": "for",
+   "start": 187.787,
+   "end": 187.887,
+   "satz": 28
+  },
+  {
+   "word": "them.",
+   "start": 187.927,
+   "end": 188.067,
+   "satz": 28
+  },
+  {
+   "word": "Tens",
+   "start": 189.008,
+   "end": 189.288,
+   "satz": 29
+  },
+  {
+   "word": "of",
+   "start": 189.328,
+   "end": 189.388,
+   "satz": 29
+  },
+  {
+   "word": "thousands",
+   "start": 189.448,
+   "end": 189.829,
+   "satz": 29
+  },
+  {
+   "word": "left",
+   "start": 189.889,
+   "end": 190.089,
+   "satz": 29
+  },
+  {
+   "word": "within",
+   "start": 190.169,
+   "end": 190.389,
+   "satz": 29
+  },
+  {
+   "word": "days.",
+   "start": 190.469,
+   "end": 190.75,
+   "satz": 29
+  },
+  {
+   "word": "Others",
+   "start": 191.971,
+   "end": 192.171,
+   "satz": 30
+  },
+  {
+   "word": "climbed",
+   "start": 192.251,
+   "end": 192.551,
+   "satz": 30
+  },
+  {
+   "word": "into",
+   "start": 192.611,
+   "end": 192.752,
+   "satz": 30
+  },
+  {
+   "word": "the",
+   "start": 192.792,
+   "end": 192.872,
+   "satz": 30
+  },
+  {
+   "word": "garden",
+   "start": 192.912,
+   "end": 193.172,
+   "satz": 30
+  },
+  {
+   "word": "of",
+   "start": 193.272,
+   "end": 193.312,
+   "satz": 30
+  },
+  {
+   "word": "the",
+   "start": 193.352,
+   "end": 193.432,
+   "satz": 30
+  },
+  {
+   "word": "West",
+   "start": 193.472,
+   "end": 193.672,
+   "satz": 30
+  },
+  {
+   "word": "German",
+   "start": 193.773,
+   "end": 194.033,
+   "satz": 30
+  },
+  {
+   "word": "embassy",
+   "start": 194.113,
+   "end": 194.413,
+   "satz": 30
+  },
+  {
+   "word": "in",
+   "start": 194.473,
+   "end": 194.513,
+   "satz": 30
+  },
+  {
+   "word": "Prague,",
+   "start": 194.593,
+   "end": 194.934,
+   "satz": 30
+  },
+  {
+   "word": "thousands",
+   "start": 195.294,
+   "end": 195.694,
+   "satz": 30
+  },
+  {
+   "word": "of",
+   "start": 195.734,
+   "end": 195.775,
+   "satz": 30
+  },
+  {
+   "word": "them,",
+   "start": 195.835,
+   "end": 195.955,
+   "satz": 30
+  },
+  {
+   "word": "living",
+   "start": 196.235,
+   "end": 196.475,
+   "satz": 30
+  },
+  {
+   "word": "in",
+   "start": 196.535,
+   "end": 196.575,
+   "satz": 30
+  },
+  {
+   "word": "tents",
+   "start": 196.635,
+   "end": 196.876,
+   "satz": 30
+  },
+  {
+   "word": "in",
+   "start": 196.956,
+   "end": 196.996,
+   "satz": 30
+  },
+  {
+   "word": "the",
+   "start": 197.056,
+   "end": 197.136,
+   "satz": 30
+  },
+  {
+   "word": "mud.",
+   "start": 197.156,
+   "end": 197.356,
+   "satz": 30
+  },
+  {
+   "word": "On",
+   "start": 198.477,
+   "end": 198.517,
+   "satz": 31
+  },
+  {
+   "word": "September",
+   "start": 198.577,
+   "end": 198.978,
+   "satz": 31
+  },
+  {
+   "word": "30,",
+   "start": 199.038,
+   "end": 199.278,
+   "satz": 31
+  },
+  {
+   "word": "the",
+   "start": 199.578,
+   "end": 199.658,
+   "satz": 31
+  },
+  {
+   "word": "West",
+   "start": 199.698,
+   "end": 199.899,
+   "satz": 31
+  },
+  {
+   "word": "German",
+   "start": 199.999,
+   "end": 200.199,
+   "satz": 31
+  },
+  {
+   "word": "foreign",
+   "start": 200.299,
+   "end": 200.519,
+   "satz": 31
+  },
+  {
+   "word": "minister,",
+   "start": 200.559,
+   "end": 200.9,
+   "satz": 31
+  },
+  {
+   "word": "Hans-Dietrich",
+   "start": 201.12,
+   "end": 201.74,
+   "satz": 31
+  },
+  {
+   "word": "Genscher,",
+   "start": 201.781,
+   "end": 202.081,
+   "satz": 31
+  },
+  {
+   "word": "stood",
+   "start": 202.481,
+   "end": 202.701,
+   "satz": 31
+  },
+  {
+   "word": "on",
+   "start": 202.761,
+   "end": 202.802,
+   "satz": 31
+  },
+  {
+   "word": "the",
+   "start": 202.842,
+   "end": 202.902,
+   "satz": 31
+  },
+  {
+   "word": "balcony",
+   "start": 202.942,
+   "end": 203.302,
+   "satz": 31
+  },
+  {
+   "word": "and",
+   "start": 203.422,
+   "end": 203.502,
+   "satz": 31
+  },
+  {
+   "word": "told",
+   "start": 203.562,
+   "end": 203.742,
+   "satz": 31
+  },
+  {
+   "word": "them",
+   "start": 203.762,
+   "end": 203.863,
+   "satz": 31
+  },
+  {
+   "word": "they",
+   "start": 203.923,
+   "end": 204.003,
+   "satz": 31
+  },
+  {
+   "word": "could",
+   "start": 204.043,
+   "end": 204.183,
+   "satz": 31
+  },
+  {
+   "word": "leave.",
+   "start": 204.223,
+   "end": 204.443,
+   "satz": 31
+  },
+  {
+   "word": "You",
+   "start": 205.664,
+   "end": 205.764,
+   "satz": 32
+  },
+  {
+   "word": "might",
+   "start": 205.825,
+   "end": 206.005,
+   "satz": 32
+  },
+  {
+   "word": "think",
+   "start": 206.065,
+   "end": 206.225,
+   "satz": 32
+  },
+  {
+   "word": "this",
+   "start": 206.285,
+   "end": 206.425,
+   "satz": 32
+  },
+  {
+   "word": "solved",
+   "start": 206.485,
+   "end": 206.705,
+   "satz": 32
+  },
+  {
+   "word": "the",
+   "start": 206.745,
+   "end": 206.805,
+   "satz": 32
+  },
+  {
+   "word": "problem",
+   "start": 206.866,
+   "end": 207.166,
+   "satz": 32
+  },
+  {
+   "word": "for",
+   "start": 207.206,
+   "end": 207.286,
+   "satz": 32
+  },
+  {
+   "word": "the",
+   "start": 207.326,
+   "end": 207.406,
+   "satz": 32
+  },
+  {
+   "word": "government.",
+   "start": 207.446,
+   "end": 207.786,
+   "satz": 32
+  },
+  {
+   "word": "If",
+   "start": 208.747,
+   "end": 208.787,
+   "satz": 33
+  },
+  {
+   "word": "the",
+   "start": 208.848,
+   "end": 208.928,
+   "satz": 33
+  },
+  {
+   "word": "unhappy",
+   "start": 208.988,
+   "end": 209.348,
+   "satz": 33
+  },
+  {
+   "word": "people",
+   "start": 209.388,
+   "end": 209.628,
+   "satz": 33
+  },
+  {
+   "word": "could",
+   "start": 209.668,
+   "end": 209.788,
+   "satz": 33
+  },
+  {
+   "word": "simply",
+   "start": 209.829,
+   "end": 210.109,
+   "satz": 33
+  },
+  {
+   "word": "go,",
+   "start": 210.149,
+   "end": 210.309,
+   "satz": 33
+  },
+  {
+   "word": "the",
+   "start": 210.609,
+   "end": 210.709,
+   "satz": 33
+  },
+  {
+   "word": "rest",
+   "start": 210.769,
+   "end": 210.93,
+   "satz": 33
+  },
+  {
+   "word": "would",
+   "start": 210.99,
+   "end": 211.11,
+   "satz": 33
+  },
+  {
+   "word": "stay",
+   "start": 211.15,
+   "end": 211.31,
+   "satz": 33
+  },
+  {
+   "word": "quiet,",
+   "start": 211.37,
+   "end": 211.67,
+   "satz": 33
+  },
+  {
+   "word": "right?",
+   "start": 211.851,
+   "end": 212.051,
+   "satz": 33
+  },
+  {
+   "word": "But",
+   "start": 212.892,
+   "end": 212.992,
+   "satz": 34
+  },
+  {
+   "word": "the",
+   "start": 213.012,
+   "end": 213.092,
+   "satz": 34
+  },
+  {
+   "word": "opposite",
+   "start": 213.212,
+   "end": 213.532,
+   "satz": 34
+  },
+  {
+   "word": "happened.",
+   "start": 213.592,
+   "end": 213.873,
+   "satz": 34
+  },
+  {
+   "word": "Many",
+   "start": 214.773,
+   "end": 214.954,
+   "satz": 35
+  },
+  {
+   "word": "of",
+   "start": 215.014,
+   "end": 215.054,
+   "satz": 35
+  },
+  {
+   "word": "those",
+   "start": 215.094,
+   "end": 215.254,
+   "satz": 35
+  },
+  {
+   "word": "who",
+   "start": 215.314,
+   "end": 215.394,
+   "satz": 35
+  },
+  {
+   "word": "stayed",
+   "start": 215.454,
+   "end": 215.734,
+   "satz": 35
+  },
+  {
+   "word": "began",
+   "start": 215.794,
+   "end": 215.995,
+   "satz": 35
+  },
+  {
+   "word": "to",
+   "start": 216.055,
+   "end": 216.115,
+   "satz": 35
+  },
+  {
+   "word": "say:",
+   "start": 216.175,
+   "end": 216.335,
+   "satz": 35
+  },
+  {
+   "word": "We",
+   "start": 216.515,
+   "end": 216.615,
+   "satz": 35
+  },
+  {
+   "word": "are",
+   "start": 216.695,
+   "end": 216.775,
+   "satz": 35
+  },
+  {
+   "word": "not",
+   "start": 216.855,
+   "end": 217.036,
+   "satz": 35
+  },
+  {
+   "word": "leaving,",
+   "start": 217.116,
+   "end": 217.376,
+   "satz": 35
+  },
+  {
+   "word": "we",
+   "start": 217.596,
+   "end": 217.676,
+   "satz": 35
+  },
+  {
+   "word": "want",
+   "start": 217.756,
+   "end": 217.937,
+   "satz": 35
+  },
+  {
+   "word": "change",
+   "start": 217.997,
+   "end": 218.257,
+   "satz": 35
+  },
+  {
+   "word": "here.",
+   "start": 218.357,
+   "end": 218.557,
+   "satz": 35
+  },
+  {
+   "word": "And",
+   "start": 219.618,
+   "end": 219.678,
+   "satz": 36
+  },
+  {
+   "word": "the",
+   "start": 219.738,
+   "end": 219.798,
+   "satz": 36
+  },
+  {
+   "word": "centre",
+   "start": 219.858,
+   "end": 220.119,
+   "satz": 36
+  },
+  {
+   "word": "of",
+   "start": 220.139,
+   "end": 220.179,
+   "satz": 36
+  },
+  {
+   "word": "that",
+   "start": 220.219,
+   "end": 220.359,
+   "satz": 36
+  },
+  {
+   "word": "change",
+   "start": 220.399,
+   "end": 220.659,
+   "satz": 36
+  },
+  {
+   "word": "was",
+   "start": 220.739,
+   "end": 220.859,
+   "satz": 36
+  },
+  {
+   "word": "a",
+   "start": 220.92,
+   "end": 220.94,
+   "satz": 36
+  },
+  {
+   "word": "church",
+   "start": 221.0,
+   "end": 221.24,
+   "satz": 36
+  },
+  {
+   "word": "in",
+   "start": 221.3,
+   "end": 221.34,
+   "satz": 36
+  },
+  {
+   "word": "Leipzig.",
+   "start": 221.42,
+   "end": 221.76,
+   "satz": 36
+  },
+  {
+   "word": "Since",
+   "start": 223.882,
+   "end": 224.043,
+   "satz": 37
+  },
+  {
+   "word": "September",
+   "start": 224.063,
+   "end": 224.423,
+   "satz": 37
+  },
+  {
+   "word": "4,",
+   "start": 224.483,
+   "end": 224.683,
+   "satz": 37
+  },
+  {
+   "word": "people",
+   "start": 224.984,
+   "end": 225.204,
+   "satz": 37
+  },
+  {
+   "word": "had",
+   "start": 225.244,
+   "end": 225.324,
+   "satz": 37
+  },
+  {
+   "word": "been",
+   "start": 225.344,
+   "end": 225.484,
+   "satz": 37
+  },
+  {
+   "word": "gathering",
+   "start": 225.504,
+   "end": 225.824,
+   "satz": 37
+  },
+  {
+   "word": "every",
+   "start": 225.985,
+   "end": 226.145,
+   "satz": 37
+  },
+  {
+   "word": "Monday",
+   "start": 226.225,
+   "end": 226.465,
+   "satz": 37
+  },
+  {
+   "word": "after",
+   "start": 226.565,
+   "end": 226.765,
+   "satz": 37
+  },
+  {
+   "word": "prayers",
+   "start": 226.825,
+   "end": 227.146,
+   "satz": 37
+  },
+  {
+   "word": "at",
+   "start": 227.266,
+   "end": 227.306,
+   "satz": 37
+  },
+  {
+   "word": "St.",
+   "start": 227.366,
+   "end": 227.566,
+   "satz": 37
+  },
+  {
+   "word": "Nicholas",
+   "start": 227.606,
+   "end": 227.906,
+   "satz": 37
+  },
+  {
+   "word": "Church.",
+   "start": 227.947,
+   "end": 228.207,
+   "satz": 37
+  },
+  {
+   "word": "On",
+   "start": 229.188,
+   "end": 229.228,
+   "satz": 38
+  },
+  {
+   "word": "Monday,",
+   "start": 229.308,
+   "end": 229.548,
+   "satz": 38
+  },
+  {
+   "word": "October",
+   "start": 229.628,
+   "end": 229.969,
+   "satz": 38
+  },
+  {
+   "word": "9,",
+   "start": 230.029,
+   "end": 230.249,
+   "satz": 38
+  },
+  {
+   "word": "around",
+   "start": 230.389,
+   "end": 230.609,
+   "satz": 38
+  },
+  {
+   "word": "70,000",
+   "start": 230.709,
+   "end": 231.31,
+   "satz": 38
+  },
+  {
+   "word": "people",
+   "start": 231.41,
+   "end": 231.65,
+   "satz": 38
+  },
+  {
+   "word": "came.",
+   "start": 231.69,
+   "end": 231.89,
+   "satz": 38
+  },
+  {
+   "word": "And",
+   "start": 232.651,
+   "end": 232.731,
+   "satz": 39
+  },
+  {
+   "word": "this",
+   "start": 232.791,
+   "end": 232.931,
+   "satz": 39
+  },
+  {
+   "word": "time,",
+   "start": 232.992,
+   "end": 233.172,
+   "satz": 39
+  },
+  {
+   "word": "they",
+   "start": 233.252,
+   "end": 233.352,
+   "satz": 39
+  },
+  {
+   "word": "were",
+   "start": 233.372,
+   "end": 233.492,
+   "satz": 39
+  },
+  {
+   "word": "afraid.",
+   "start": 233.532,
+   "end": 233.832,
+   "satz": 39
+  },
+  {
+   "word": "Police,",
+   "start": 234.613,
+   "end": 234.953,
+   "satz": 40
+  },
+  {
+   "word": "soldiers",
+   "start": 235.194,
+   "end": 235.554,
+   "satz": 40
+  },
+  {
+   "word": "and",
+   "start": 235.634,
+   "end": 235.714,
+   "satz": 40
+  },
+  {
+   "word": "armed",
+   "start": 235.854,
+   "end": 236.015,
+   "satz": 40
+  },
+  {
+   "word": "units",
+   "start": 236.095,
+   "end": 236.295,
+   "satz": 40
+  },
+  {
+   "word": "were",
+   "start": 236.335,
+   "end": 236.455,
+   "satz": 40
+  },
+  {
+   "word": "waiting",
+   "start": 236.515,
+   "end": 236.755,
+   "satz": 40
+  },
+  {
+   "word": "in",
+   "start": 236.775,
+   "end": 236.835,
+   "satz": 40
+  },
+  {
+   "word": "the",
+   "start": 236.875,
+   "end": 236.935,
+   "satz": 40
+  },
+  {
+   "word": "city.",
+   "start": 236.995,
+   "end": 237.196,
+   "satz": 40
+  },
+  {
+   "word": "Just",
+   "start": 238.037,
+   "end": 238.197,
+   "satz": 41
+  },
+  {
+   "word": "4",
+   "start": 238.297,
+   "end": 238.477,
+   "satz": 41
+  },
+  {
+   "word": "months",
+   "start": 238.537,
+   "end": 238.717,
+   "satz": 41
+  },
+  {
+   "word": "earlier,",
+   "start": 238.777,
+   "end": 239.058,
+   "satz": 41
+  },
+  {
+   "word": "the",
+   "start": 239.298,
+   "end": 239.398,
+   "satz": 41
+  },
+  {
+   "word": "army",
+   "start": 239.498,
+   "end": 239.698,
+   "satz": 41
+  },
+  {
+   "word": "in",
+   "start": 239.758,
+   "end": 239.798,
+   "satz": 41
+  },
+  {
+   "word": "China",
+   "start": 239.858,
+   "end": 240.119,
+   "satz": 41
+  },
+  {
+   "word": "had",
+   "start": 240.199,
+   "end": 240.299,
+   "satz": 41
+  },
+  {
+   "word": "violently",
+   "start": 240.419,
+   "end": 240.839,
+   "satz": 41
+  },
+  {
+   "word": "crushed",
+   "start": 240.899,
+   "end": 241.14,
+   "satz": 41
+  },
+  {
+   "word": "a",
+   "start": 241.2,
+   "end": 241.22,
+   "satz": 41
+  },
+  {
+   "word": "protest",
+   "start": 241.26,
+   "end": 241.62,
+   "satz": 41
+  },
+  {
+   "word": "in",
+   "start": 241.68,
+   "end": 241.72,
+   "satz": 41
+  },
+  {
+   "word": "Beijing,",
+   "start": 241.78,
+   "end": 242.121,
+   "satz": 41
+  },
+  {
+   "word": "and",
+   "start": 242.441,
+   "end": 242.521,
+   "satz": 41
+  },
+  {
+   "word": "the",
+   "start": 242.541,
+   "end": 242.601,
+   "satz": 41
+  },
+  {
+   "word": "East",
+   "start": 242.701,
+   "end": 242.821,
+   "satz": 41
+  },
+  {
+   "word": "German",
+   "start": 242.861,
+   "end": 243.102,
+   "satz": 41
+  },
+  {
+   "word": "leaders",
+   "start": 243.142,
+   "end": 243.402,
+   "satz": 41
+  },
+  {
+   "word": "had",
+   "start": 243.462,
+   "end": 243.542,
+   "satz": 41
+  },
+  {
+   "word": "defended",
+   "start": 243.602,
+   "end": 243.942,
+   "satz": 41
+  },
+  {
+   "word": "it.",
+   "start": 244.022,
+   "end": 244.063,
+   "satz": 41
+  },
+  {
+   "word": "Would",
+   "start": 244.883,
+   "end": 245.003,
+   "satz": 42
+  },
+  {
+   "word": "the",
+   "start": 245.043,
+   "end": 245.104,
+   "satz": 42
+  },
+  {
+   "word": "same",
+   "start": 245.144,
+   "end": 245.324,
+   "satz": 42
+  },
+  {
+   "word": "happen",
+   "start": 245.364,
+   "end": 245.604,
+   "satz": 42
+  },
+  {
+   "word": "in",
+   "start": 245.664,
+   "end": 245.704,
+   "satz": 42
+  },
+  {
+   "word": "Leipzig?",
+   "start": 245.764,
+   "end": 246.085,
+   "satz": 42
+  },
+  {
+   "word": "The",
+   "start": 246.965,
+   "end": 247.025,
+   "satz": 43
+  },
+  {
+   "word": "crowd",
+   "start": 247.086,
+   "end": 247.266,
+   "satz": 43
+  },
+  {
+   "word": "chanted:",
+   "start": 247.326,
+   "end": 247.606,
+   "satz": 43
+  },
+  {
+   "word": "We",
+   "start": 247.826,
+   "end": 247.926,
+   "satz": 43
+  },
+  {
+   "word": "are",
+   "start": 248.066,
+   "end": 248.147,
+   "satz": 43
+  },
+  {
+   "word": "the",
+   "start": 248.207,
+   "end": 248.267,
+   "satz": 43
+  },
+  {
+   "word": "people!",
+   "start": 248.307,
+   "end": 248.587,
+   "satz": 43
+  },
+  {
+   "word": "And",
+   "start": 249.388,
+   "end": 249.448,
+   "satz": 44
+  },
+  {
+   "word": "the",
+   "start": 249.488,
+   "end": 249.548,
+   "satz": 44
+  },
+  {
+   "word": "local",
+   "start": 249.608,
+   "end": 249.828,
+   "satz": 44
+  },
+  {
+   "word": "leaders,",
+   "start": 249.888,
+   "end": 250.149,
+   "satz": 44
+  },
+  {
+   "word": "without",
+   "start": 250.269,
+   "end": 250.549,
+   "satz": 44
+  },
+  {
+   "word": "clear",
+   "start": 250.629,
+   "end": 250.829,
+   "satz": 44
+  },
+  {
+   "word": "orders",
+   "start": 250.909,
+   "end": 251.13,
+   "satz": 44
+  },
+  {
+   "word": "from",
+   "start": 251.17,
+   "end": 251.29,
+   "satz": 44
+  },
+  {
+   "word": "Berlin,",
+   "start": 251.33,
+   "end": 251.63,
+   "satz": 44
+  },
+  {
+   "word": "pulled",
+   "start": 251.93,
+   "end": 252.171,
+   "satz": 44
+  },
+  {
+   "word": "their",
+   "start": 252.191,
+   "end": 252.311,
+   "satz": 44
+  },
+  {
+   "word": "forces",
+   "start": 252.351,
+   "end": 252.651,
+   "satz": 44
+  },
+  {
+   "word": "back.",
+   "start": 252.711,
+   "end": 252.891,
+   "satz": 44
+  },
+  {
+   "word": "Nobody",
+   "start": 253.732,
+   "end": 254.012,
+   "satz": 45
+  },
+  {
+   "word": "was",
+   "start": 254.052,
+   "end": 254.153,
+   "satz": 45
+  },
+  {
+   "word": "shot.",
+   "start": 254.193,
+   "end": 254.413,
+   "satz": 45
+  },
+  {
+   "word": "On",
+   "start": 255.354,
+   "end": 255.394,
+   "satz": 46
+  },
+  {
+   "word": "October",
+   "start": 255.434,
+   "end": 255.774,
+   "satz": 46
+  },
+  {
+   "word": "18,",
+   "start": 255.814,
+   "end": 256.135,
+   "satz": 46
+  },
+  {
+   "word": "Honecker",
+   "start": 256.395,
+   "end": 256.735,
+   "satz": 46
+  },
+  {
+   "word": "was",
+   "start": 256.775,
+   "end": 256.855,
+   "satz": 46
+  },
+  {
+   "word": "forced",
+   "start": 256.935,
+   "end": 257.176,
+   "satz": 46
+  },
+  {
+   "word": "to",
+   "start": 257.196,
+   "end": 257.256,
+   "satz": 46
+  },
+  {
+   "word": "resign,",
+   "start": 257.296,
+   "end": 257.596,
+   "satz": 46
+  },
+  {
+   "word": "and",
+   "start": 257.896,
+   "end": 257.976,
+   "satz": 46
+  },
+  {
+   "word": "a",
+   "start": 258.016,
+   "end": 258.056,
+   "satz": 46
+  },
+  {
+   "word": "younger",
+   "start": 258.096,
+   "end": 258.317,
+   "satz": 46
+  },
+  {
+   "word": "man,",
+   "start": 258.357,
+   "end": 258.497,
+   "satz": 46
+  },
+  {
+   "word": "Egon",
+   "start": 258.717,
+   "end": 258.917,
+   "satz": 46
+  },
+  {
+   "word": "Krenz,",
+   "start": 258.997,
+   "end": 259.278,
+   "satz": 46
+  },
+  {
+   "word": "took",
+   "start": 259.378,
+   "end": 259.518,
+   "satz": 46
+  },
+  {
+   "word": "over.",
+   "start": 259.618,
+   "end": 259.778,
+   "satz": 46
+  },
+  {
+   "word": "On",
+   "start": 260.719,
+   "end": 260.759,
+   "satz": 47
+  },
+  {
+   "word": "November",
+   "start": 260.819,
+   "end": 261.099,
+   "satz": 47
+  },
+  {
+   "word": "4,",
+   "start": 261.16,
+   "end": 261.34,
+   "satz": 47
+  },
+  {
+   "word": "hundreds",
+   "start": 261.7,
+   "end": 261.96,
+   "satz": 47
+  },
+  {
+   "word": "of",
+   "start": 262.0,
+   "end": 262.04,
+   "satz": 47
+  },
+  {
+   "word": "thousands",
+   "start": 262.08,
+   "end": 262.441,
+   "satz": 47
+  },
+  {
+   "word": "gathered",
+   "start": 262.481,
+   "end": 262.781,
+   "satz": 47
+  },
+  {
+   "word": "at",
+   "start": 262.821,
+   "end": 262.861,
+   "satz": 47
+  },
+  {
+   "word": "Alexanderplatz",
+   "start": 262.981,
+   "end": 263.702,
+   "satz": 47
+  },
+  {
+   "word": "in",
+   "start": 263.742,
+   "end": 263.782,
+   "satz": 47
+  },
+  {
+   "word": "East",
+   "start": 263.922,
+   "end": 264.062,
+   "satz": 47
+  },
+  {
+   "word": "Berlin.",
+   "start": 264.122,
+   "end": 264.443,
+   "satz": 47
+  },
+  {
+   "word": "Krenz",
+   "start": 265.284,
+   "end": 265.544,
+   "satz": 48
+  },
+  {
+   "word": "needed",
+   "start": 265.604,
+   "end": 265.804,
+   "satz": 48
+  },
+  {
+   "word": "something",
+   "start": 265.844,
+   "end": 266.084,
+   "satz": 48
+  },
+  {
+   "word": "fast,",
+   "start": 266.164,
+   "end": 266.445,
+   "satz": 48
+  },
+  {
+   "word": "something",
+   "start": 266.705,
+   "end": 266.965,
+   "satz": 48
+  },
+  {
+   "word": "that",
+   "start": 266.985,
+   "end": 267.065,
+   "satz": 48
+  },
+  {
+   "word": "would",
+   "start": 267.085,
+   "end": 267.206,
+   "satz": 48
+  },
+  {
+   "word": "calm",
+   "start": 267.246,
+   "end": 267.406,
+   "satz": 48
+  },
+  {
+   "word": "the",
+   "start": 267.486,
+   "end": 267.546,
+   "satz": 48
+  },
+  {
+   "word": "people",
+   "start": 267.586,
+   "end": 267.786,
+   "satz": 48
+  },
+  {
+   "word": "down.",
+   "start": 267.846,
+   "end": 268.026,
+   "satz": 48
+  },
+  {
+   "word": "His",
+   "start": 268.887,
+   "end": 268.987,
+   "satz": 49
+  },
+  {
+   "word": "answer",
+   "start": 269.107,
+   "end": 269.368,
+   "satz": 49
+  },
+  {
+   "word": "was",
+   "start": 269.448,
+   "end": 269.548,
+   "satz": 49
+  },
+  {
+   "word": "a",
+   "start": 269.608,
+   "end": 269.628,
+   "satz": 49
+  },
+  {
+   "word": "piece",
+   "start": 269.668,
+   "end": 269.848,
+   "satz": 49
+  },
+  {
+   "word": "of",
+   "start": 269.888,
+   "end": 269.928,
+   "satz": 49
+  },
+  {
+   "word": "paper.",
+   "start": 269.968,
+   "end": 270.249,
+   "satz": 49
+  },
+  {
+   "word": "On",
+   "start": 272.271,
+   "end": 272.311,
+   "satz": 50
+  },
+  {
+   "word": "November",
+   "start": 272.371,
+   "end": 272.651,
+   "satz": 50
+  },
+  {
+   "word": "6,",
+   "start": 272.711,
+   "end": 272.871,
+   "satz": 50
+  },
+  {
+   "word": "the",
+   "start": 273.131,
+   "end": 273.211,
+   "satz": 50
+  },
+  {
+   "word": "government",
+   "start": 273.232,
+   "end": 273.532,
+   "satz": 50
+  },
+  {
+   "word": "published",
+   "start": 273.592,
+   "end": 273.892,
+   "satz": 50
+  },
+  {
+   "word": "a",
+   "start": 273.952,
+   "end": 273.972,
+   "satz": 50
+  },
+  {
+   "word": "draft",
+   "start": 274.012,
+   "end": 274.253,
+   "satz": 50
+  },
+  {
+   "word": "travel",
+   "start": 274.373,
+   "end": 274.633,
+   "satz": 50
+  },
+  {
+   "word": "law.",
+   "start": 274.653,
+   "end": 274.793,
+   "satz": 50
+  },
+  {
+   "word": "But",
+   "start": 275.574,
+   "end": 275.654,
+   "satz": 51
+  },
+  {
+   "word": "it",
+   "start": 275.674,
+   "end": 275.734,
+   "satz": 51
+  },
+  {
+   "word": "was",
+   "start": 275.754,
+   "end": 275.834,
+   "satz": 51
+  },
+  {
+   "word": "full",
+   "start": 275.894,
+   "end": 276.034,
+   "satz": 51
+  },
+  {
+   "word": "of",
+   "start": 276.074,
+   "end": 276.134,
+   "satz": 51
+  },
+  {
+   "word": "limits,",
+   "start": 276.194,
+   "end": 276.455,
+   "satz": 51
+  },
+  {
+   "word": "and",
+   "start": 276.595,
+   "end": 276.675,
+   "satz": 51
+  },
+  {
+   "word": "the",
+   "start": 276.715,
+   "end": 276.775,
+   "satz": 51
+  },
+  {
+   "word": "people",
+   "start": 276.795,
+   "end": 276.995,
+   "satz": 51
+  },
+  {
+   "word": "rejected",
+   "start": 277.055,
+   "end": 277.396,
+   "satz": 51
+  },
+  {
+   "word": "it.",
+   "start": 277.456,
+   "end": 277.516,
+   "satz": 51
+  },
+  {
+   "word": "So",
+   "start": 278.337,
+   "end": 278.397,
+   "satz": 52
+  },
+  {
+   "word": "on",
+   "start": 278.477,
+   "end": 278.517,
+   "satz": 52
+  },
+  {
+   "word": "the",
+   "start": 278.557,
+   "end": 278.617,
+   "satz": 52
+  },
+  {
+   "word": "morning",
+   "start": 278.657,
+   "end": 278.857,
+   "satz": 52
+  },
+  {
+   "word": "of",
+   "start": 278.917,
+   "end": 278.957,
+   "satz": 52
+  },
+  {
+   "word": "November",
+   "start": 279.017,
+   "end": 279.318,
+   "satz": 52
+  },
+  {
+   "word": "9,",
+   "start": 279.378,
+   "end": 279.598,
+   "satz": 52
+  },
+  {
+   "word": "a",
+   "start": 279.858,
+   "end": 279.878,
+   "satz": 52
+  },
+  {
+   "word": "few",
+   "start": 279.938,
+   "end": 280.038,
+   "satz": 52
+  },
+  {
+   "word": "officials",
+   "start": 280.118,
+   "end": 280.459,
+   "satz": 52
+  },
+  {
+   "word": "wrote",
+   "start": 280.499,
+   "end": 280.659,
+   "satz": 52
+  },
+  {
+   "word": "a",
+   "start": 280.719,
+   "end": 280.739,
+   "satz": 52
+  },
+  {
+   "word": "new,",
+   "start": 280.839,
+   "end": 280.979,
+   "satz": 52
+  },
+  {
+   "word": "temporary",
+   "start": 281.119,
+   "end": 281.58,
+   "satz": 52
+  },
+  {
+   "word": "rule",
+   "start": 281.66,
+   "end": 281.86,
+   "satz": 52
+  },
+  {
+   "word": "in",
+   "start": 281.98,
+   "end": 282.02,
+   "satz": 52
+  },
+  {
+   "word": "just",
+   "start": 282.08,
+   "end": 282.26,
+   "satz": 52
+  },
+  {
+   "word": "a",
+   "start": 282.301,
+   "end": 282.341,
+   "satz": 52
+  },
+  {
+   "word": "few",
+   "start": 282.361,
+   "end": 282.481,
+   "satz": 52
+  },
+  {
+   "word": "hours.",
+   "start": 282.541,
+   "end": 282.841,
+   "satz": 52
+  },
+  {
+   "word": "East",
+   "start": 283.762,
+   "end": 283.902,
+   "satz": 53
+  },
+  {
+   "word": "Germans",
+   "start": 283.982,
+   "end": 284.282,
+   "satz": 53
+  },
+  {
+   "word": "would",
+   "start": 284.303,
+   "end": 284.423,
+   "satz": 53
+  },
+  {
+   "word": "be",
+   "start": 284.443,
+   "end": 284.503,
+   "satz": 53
+  },
+  {
+   "word": "allowed",
+   "start": 284.543,
+   "end": 284.763,
+   "satz": 53
+  },
+  {
+   "word": "to",
+   "start": 284.783,
+   "end": 284.863,
+   "satz": 53
+  },
+  {
+   "word": "apply",
+   "start": 284.923,
+   "end": 285.143,
+   "satz": 53
+  },
+  {
+   "word": "for",
+   "start": 285.223,
+   "end": 285.324,
+   "satz": 53
+  },
+  {
+   "word": "trips",
+   "start": 285.364,
+   "end": 285.564,
+   "satz": 53
+  },
+  {
+   "word": "to",
+   "start": 285.604,
+   "end": 285.684,
+   "satz": 53
+  },
+  {
+   "word": "the",
+   "start": 285.724,
+   "end": 285.784,
+   "satz": 53
+  },
+  {
+   "word": "West,",
+   "start": 285.824,
+   "end": 286.044,
+   "satz": 53
+  },
+  {
+   "word": "and",
+   "start": 286.304,
+   "end": 286.365,
+   "satz": 53
+  },
+  {
+   "word": "for",
+   "start": 286.405,
+   "end": 286.505,
+   "satz": 53
+  },
+  {
+   "word": "permanent",
+   "start": 286.565,
+   "end": 286.885,
+   "satz": 53
+  },
+  {
+   "word": "exit,",
+   "start": 286.985,
+   "end": 287.225,
+   "satz": 53
+  },
+  {
+   "word": "at",
+   "start": 287.326,
+   "end": 287.386,
+   "satz": 53
+  },
+  {
+   "word": "all",
+   "start": 287.526,
+   "end": 287.646,
+   "satz": 53
+  },
+  {
+   "word": "border",
+   "start": 287.706,
+   "end": 287.926,
+   "satz": 53
+  },
+  {
+   "word": "crossings.",
+   "start": 287.986,
+   "end": 288.367,
+   "satz": 53
+  },
+  {
+   "word": "So",
+   "start": 289.227,
+   "end": 289.307,
+   "satz": 54
+  },
+  {
+   "word": "was",
+   "start": 289.368,
+   "end": 289.448,
+   "satz": 54
+  },
+  {
+   "word": "this",
+   "start": 289.488,
+   "end": 289.608,
+   "satz": 54
+  },
+  {
+   "word": "the",
+   "start": 289.668,
+   "end": 289.728,
+   "satz": 54
+  },
+  {
+   "word": "plan",
+   "start": 289.768,
+   "end": 289.948,
+   "satz": 54
+  },
+  {
+   "word": "to",
+   "start": 290.008,
+   "end": 290.068,
+   "satz": 54
+  },
+  {
+   "word": "open",
+   "start": 290.128,
+   "end": 290.288,
+   "satz": 54
+  },
+  {
+   "word": "the",
+   "start": 290.328,
+   "end": 290.389,
+   "satz": 54
+  },
+  {
+   "word": "Wall?",
+   "start": 290.429,
+   "end": 290.609,
+   "satz": 54
+  },
+  {
+   "word": "Not",
+   "start": 291.41,
+   "end": 291.53,
+   "satz": 55
+  },
+  {
+   "word": "quite.",
+   "start": 291.61,
+   "end": 291.81,
+   "satz": 55
+  },
+  {
+   "word": "The",
+   "start": 292.691,
+   "end": 292.771,
+   "satz": 56
+  },
+  {
+   "word": "rule",
+   "start": 292.811,
+   "end": 292.991,
+   "satz": 56
+  },
+  {
+   "word": "was",
+   "start": 293.011,
+   "end": 293.111,
+   "satz": 56
+  },
+  {
+   "word": "meant",
+   "start": 293.151,
+   "end": 293.271,
+   "satz": 56
+  },
+  {
+   "word": "to",
+   "start": 293.311,
+   "end": 293.351,
+   "satz": 56
+  },
+  {
+   "word": "be",
+   "start": 293.392,
+   "end": 293.452,
+   "satz": 56
+  },
+  {
+   "word": "announced",
+   "start": 293.492,
+   "end": 293.772,
+   "satz": 56
+  },
+  {
+   "word": "at",
+   "start": 293.812,
+   "end": 293.852,
+   "satz": 56
+  },
+  {
+   "word": "4",
+   "start": 293.952,
+   "end": 294.112,
+   "satz": 56
+  },
+  {
+   "word": "in",
+   "start": 294.132,
+   "end": 294.172,
+   "satz": 56
+  },
+  {
+   "word": "the",
+   "start": 294.212,
+   "end": 294.272,
+   "satz": 56
+  },
+  {
+   "word": "morning",
+   "start": 294.292,
+   "end": 294.513,
+   "satz": 56
+  },
+  {
+   "word": "on",
+   "start": 294.593,
+   "end": 294.633,
+   "satz": 56
+  },
+  {
+   "word": "November",
+   "start": 294.693,
+   "end": 294.973,
+   "satz": 56
+  },
+  {
+   "word": "10.",
+   "start": 295.033,
+   "end": 295.193,
+   "satz": 56
+  },
+  {
+   "word": "People",
+   "start": 296.054,
+   "end": 296.274,
+   "satz": 57
+  },
+  {
+   "word": "would",
+   "start": 296.294,
+   "end": 296.415,
+   "satz": 57
+  },
+  {
+   "word": "still",
+   "start": 296.455,
+   "end": 296.635,
+   "satz": 57
+  },
+  {
+   "word": "have",
+   "start": 296.655,
+   "end": 296.775,
+   "satz": 57
+  },
+  {
+   "word": "to",
+   "start": 296.795,
+   "end": 296.855,
+   "satz": 57
+  },
+  {
+   "word": "apply",
+   "start": 296.915,
+   "end": 297.115,
+   "satz": 57
+  },
+  {
+   "word": "for",
+   "start": 297.195,
+   "end": 297.275,
+   "satz": 57
+  },
+  {
+   "word": "a",
+   "start": 297.335,
+   "end": 297.355,
+   "satz": 57
+  },
+  {
+   "word": "visa",
+   "start": 297.416,
+   "end": 297.656,
+   "satz": 57
+  },
+  {
+   "word": "at",
+   "start": 297.776,
+   "end": 297.816,
+   "satz": 57
+  },
+  {
+   "word": "a",
+   "start": 297.856,
+   "end": 297.876,
+   "satz": 57
+  },
+  {
+   "word": "police",
+   "start": 297.936,
+   "end": 298.176,
+   "satz": 57
+  },
+  {
+   "word": "office",
+   "start": 298.256,
+   "end": 298.477,
+   "satz": 57
+  },
+  {
+   "word": "first.",
+   "start": 298.517,
+   "end": 298.777,
+   "satz": 57
+  },
+  {
+   "word": "The",
+   "start": 299.618,
+   "end": 299.678,
+   "satz": 58
+  },
+  {
+   "word": "government",
+   "start": 299.718,
+   "end": 299.998,
+   "satz": 58
+  },
+  {
+   "word": "wanted",
+   "start": 300.018,
+   "end": 300.258,
+   "satz": 58
+  },
+  {
+   "word": "an",
+   "start": 300.298,
+   "end": 300.358,
+   "satz": 58
+  },
+  {
+   "word": "orderly",
+   "start": 300.499,
+   "end": 300.799,
+   "satz": 58
+  },
+  {
+   "word": "queue,",
+   "start": 300.859,
+   "end": 301.059,
+   "satz": 58
+  },
+  {
+   "word": "not",
+   "start": 301.299,
+   "end": 301.44,
+   "satz": 58
+  },
+  {
+   "word": "an",
+   "start": 301.5,
+   "end": 301.54,
+   "satz": 58
+  },
+  {
+   "word": "open",
+   "start": 301.62,
+   "end": 301.8,
+   "satz": 58
+  },
+  {
+   "word": "gate.",
+   "start": 301.86,
+   "end": 302.06,
+   "satz": 58
+  },
+  {
+   "word": "That",
+   "start": 302.921,
+   "end": 303.041,
+   "satz": 59
+  },
+  {
+   "word": "afternoon,",
+   "start": 303.101,
+   "end": 303.462,
+   "satz": 59
+  },
+  {
+   "word": "Egon",
+   "start": 303.662,
+   "end": 303.862,
+   "satz": 59
+  },
+  {
+   "word": "Krenz",
+   "start": 303.902,
+   "end": 304.162,
+   "satz": 59
+  },
+  {
+   "word": "handed",
+   "start": 304.262,
+   "end": 304.503,
+   "satz": 59
+  },
+  {
+   "word": "the",
+   "start": 304.543,
+   "end": 304.623,
+   "satz": 59
+  },
+  {
+   "word": "note",
+   "start": 304.683,
+   "end": 304.823,
+   "satz": 59
+  },
+  {
+   "word": "to",
+   "start": 304.863,
+   "end": 304.923,
+   "satz": 59
+  },
+  {
+   "word": "Günter",
+   "start": 304.983,
+   "end": 305.223,
+   "satz": 59
+  },
+  {
+   "word": "Schabowski,",
+   "start": 305.263,
+   "end": 305.704,
+   "satz": 59
+  },
+  {
+   "word": "the",
+   "start": 306.004,
+   "end": 306.084,
+   "satz": 59
+  },
+  {
+   "word": "party's",
+   "start": 306.124,
+   "end": 306.364,
+   "satz": 59
+  },
+  {
+   "word": "spokesman.",
+   "start": 306.384,
+   "end": 306.765,
+   "satz": 59
+  },
+  {
+   "word": "But",
+   "start": 307.546,
+   "end": 307.646,
+   "satz": 60
+  },
+  {
+   "word": "Schabowski",
+   "start": 307.666,
+   "end": 308.086,
+   "satz": 60
+  },
+  {
+   "word": "had",
+   "start": 308.146,
+   "end": 308.246,
+   "satz": 60
+  },
+  {
+   "word": "not",
+   "start": 308.306,
+   "end": 308.446,
+   "satz": 60
+  },
+  {
+   "word": "been",
+   "start": 308.487,
+   "end": 308.607,
+   "satz": 60
+  },
+  {
+   "word": "at",
+   "start": 308.627,
+   "end": 308.667,
+   "satz": 60
+  },
+  {
+   "word": "the",
+   "start": 308.707,
+   "end": 308.767,
+   "satz": 60
+  },
+  {
+   "word": "meetings,",
+   "start": 308.807,
+   "end": 309.087,
+   "satz": 60
+  },
+  {
+   "word": "and",
+   "start": 309.367,
+   "end": 309.447,
+   "satz": 60
+  },
+  {
+   "word": "nobody",
+   "start": 309.488,
+   "end": 309.748,
+   "satz": 60
+  },
+  {
+   "word": "told",
+   "start": 309.808,
+   "end": 309.988,
+   "satz": 60
+  },
+  {
+   "word": "him",
+   "start": 310.028,
+   "end": 310.108,
+   "satz": 60
+  },
+  {
+   "word": "that",
+   "start": 310.148,
+   "end": 310.228,
+   "satz": 60
+  },
+  {
+   "word": "the",
+   "start": 310.268,
+   "end": 310.328,
+   "satz": 60
+  },
+  {
+   "word": "rule",
+   "start": 310.368,
+   "end": 310.529,
+   "satz": 60
+  },
+  {
+   "word": "had",
+   "start": 310.589,
+   "end": 310.689,
+   "satz": 60
+  },
+  {
+   "word": "to",
+   "start": 310.729,
+   "end": 310.769,
+   "satz": 60
+  },
+  {
+   "word": "wait",
+   "start": 310.829,
+   "end": 310.969,
+   "satz": 60
+  },
+  {
+   "word": "until",
+   "start": 311.029,
+   "end": 311.189,
+   "satz": 60
+  },
+  {
+   "word": "the",
+   "start": 311.229,
+   "end": 311.309,
+   "satz": 60
+  },
+  {
+   "word": "next",
+   "start": 311.329,
+   "end": 311.47,
+   "satz": 60
+  },
+  {
+   "word": "morning.",
+   "start": 311.53,
+   "end": 311.77,
+   "satz": 60
+  },
+  {
+   "word": "At",
+   "start": 313.812,
+   "end": 313.852,
+   "satz": 61
+  },
+  {
+   "word": "6",
+   "start": 313.932,
+   "end": 314.032,
+   "satz": 61
+  },
+  {
+   "word": "in",
+   "start": 314.112,
+   "end": 314.152,
+   "satz": 61
+  },
+  {
+   "word": "the",
+   "start": 314.192,
+   "end": 314.272,
+   "satz": 61
+  },
+  {
+   "word": "evening,",
+   "start": 314.332,
+   "end": 314.553,
+   "satz": 61
+  },
+  {
+   "word": "Schabowski",
+   "start": 314.653,
+   "end": 315.033,
+   "satz": 61
+  },
+  {
+   "word": "began",
+   "start": 315.093,
+   "end": 315.273,
+   "satz": 61
+  },
+  {
+   "word": "a",
+   "start": 315.313,
+   "end": 315.333,
+   "satz": 61
+  },
+  {
+   "word": "press",
+   "start": 315.373,
+   "end": 315.554,
+   "satz": 61
+  },
+  {
+   "word": "conference,",
+   "start": 315.594,
+   "end": 315.914,
+   "satz": 61
+  },
+  {
+   "word": "broadcast",
+   "start": 316.034,
+   "end": 316.454,
+   "satz": 61
+  },
+  {
+   "word": "live",
+   "start": 316.535,
+   "end": 316.755,
+   "satz": 61
+  },
+  {
+   "word": "on",
+   "start": 316.815,
+   "end": 316.855,
+   "satz": 61
+  },
+  {
+   "word": "East",
+   "start": 316.975,
+   "end": 317.095,
+   "satz": 61
+  },
+  {
+   "word": "German",
+   "start": 317.135,
+   "end": 317.355,
+   "satz": 61
+  },
+  {
+   "word": "television.",
+   "start": 317.415,
+   "end": 317.816,
+   "satz": 61
+  },
+  {
+   "word": "For",
+   "start": 318.637,
+   "end": 318.717,
+   "satz": 62
+  },
+  {
+   "word": "almost",
+   "start": 318.777,
+   "end": 318.977,
+   "satz": 62
+  },
+  {
+   "word": "an",
+   "start": 319.037,
+   "end": 319.077,
+   "satz": 62
+  },
+  {
+   "word": "hour,",
+   "start": 319.117,
+   "end": 319.357,
+   "satz": 62
+  },
+  {
+   "word": "he",
+   "start": 319.437,
+   "end": 319.497,
+   "satz": 62
+  },
+  {
+   "word": "talked",
+   "start": 319.558,
+   "end": 319.758,
+   "satz": 62
+  },
+  {
+   "word": "about",
+   "start": 319.798,
+   "end": 319.938,
+   "satz": 62
+  },
+  {
+   "word": "party",
+   "start": 319.978,
+   "end": 320.178,
+   "satz": 62
+  },
+  {
+   "word": "meetings.",
+   "start": 320.218,
+   "end": 320.478,
+   "satz": 62
+  },
+  {
+   "word": "Then,",
+   "start": 321.339,
+   "end": 321.479,
+   "satz": 63
+  },
+  {
+   "word": "at",
+   "start": 321.64,
+   "end": 321.68,
+   "satz": 63
+  },
+  {
+   "word": "7",
+   "start": 321.76,
+   "end": 321.98,
+   "satz": 63
+  },
+  {
+   "word": "minutes",
+   "start": 322.0,
+   "end": 322.22,
+   "satz": 63
+  },
+  {
+   "word": "to",
+   "start": 322.26,
+   "end": 322.34,
+   "satz": 63
+  },
+  {
+   "word": "7,",
+   "start": 322.38,
+   "end": 322.641,
+   "satz": 63
+  },
+  {
+   "word": "the",
+   "start": 322.901,
+   "end": 323.001,
+   "satz": 63
+  },
+  {
+   "word": "Italian",
+   "start": 323.061,
+   "end": 323.401,
+   "satz": 63
+  },
+  {
+   "word": "journalist",
+   "start": 323.461,
+   "end": 323.802,
+   "satz": 63
+  },
+  {
+   "word": "Riccardo",
+   "start": 323.882,
+   "end": 324.182,
+   "satz": 63
+  },
+  {
+   "word": "Ehrman",
+   "start": 324.302,
+   "end": 324.522,
+   "satz": 63
+  },
+  {
+   "word": "asked",
+   "start": 324.743,
+   "end": 324.903,
+   "satz": 63
+  },
+  {
+   "word": "about",
+   "start": 324.943,
+   "end": 325.083,
+   "satz": 63
+  },
+  {
+   "word": "the",
+   "start": 325.103,
+   "end": 325.163,
+   "satz": 63
+  },
+  {
+   "word": "travel",
+   "start": 325.203,
+   "end": 325.443,
+   "satz": 63
+  },
+  {
+   "word": "law.",
+   "start": 325.483,
+   "end": 325.604,
+   "satz": 63
+  },
+  {
+   "word": "Schabowski",
+   "start": 326.464,
+   "end": 326.845,
+   "satz": 64
+  },
+  {
+   "word": "searched",
+   "start": 326.905,
+   "end": 327.125,
+   "satz": 64
+  },
+  {
+   "word": "through",
+   "start": 327.145,
+   "end": 327.285,
+   "satz": 64
+  },
+  {
+   "word": "his",
+   "start": 327.325,
+   "end": 327.385,
+   "satz": 64
+  },
+  {
+   "word": "papers,",
+   "start": 327.425,
+   "end": 327.706,
+   "satz": 64
+  },
+  {
+   "word": "found",
+   "start": 327.826,
+   "end": 327.986,
+   "satz": 64
+  },
+  {
+   "word": "the",
+   "start": 328.026,
+   "end": 328.086,
+   "satz": 64
+  },
+  {
+   "word": "note",
+   "start": 328.126,
+   "end": 328.246,
+   "satz": 64
+  },
+  {
+   "word": "and",
+   "start": 328.326,
+   "end": 328.406,
+   "satz": 64
+  },
+  {
+   "word": "started",
+   "start": 328.446,
+   "end": 328.687,
+   "satz": 64
+  },
+  {
+   "word": "to",
+   "start": 328.727,
+   "end": 328.787,
+   "satz": 64
+  },
+  {
+   "word": "read.",
+   "start": 328.827,
+   "end": 328.987,
+   "satz": 64
+  },
+  {
+   "word": "Permanent",
+   "start": 329.888,
+   "end": 330.188,
+   "satz": 65
+  },
+  {
+   "word": "exit",
+   "start": 330.268,
+   "end": 330.488,
+   "satz": 65
+  },
+  {
+   "word": "was",
+   "start": 330.528,
+   "end": 330.609,
+   "satz": 65
+  },
+  {
+   "word": "now",
+   "start": 330.669,
+   "end": 330.769,
+   "satz": 65
+  },
+  {
+   "word": "possible",
+   "start": 330.849,
+   "end": 331.189,
+   "satz": 65
+  },
+  {
+   "word": "through",
+   "start": 331.229,
+   "end": 331.389,
+   "satz": 65
+  },
+  {
+   "word": "all",
+   "start": 331.469,
+   "end": 331.569,
+   "satz": 65
+  },
+  {
+   "word": "border",
+   "start": 331.63,
+   "end": 331.85,
+   "satz": 65
+  },
+  {
+   "word": "crossings,",
+   "start": 331.89,
+   "end": 332.23,
+   "satz": 65
+  },
+  {
+   "word": "even",
+   "start": 332.49,
+   "end": 332.651,
+   "satz": 65
+  },
+  {
+   "word": "to",
+   "start": 332.691,
+   "end": 332.751,
+   "satz": 65
+  },
+  {
+   "word": "West",
+   "start": 332.791,
+   "end": 332.951,
+   "satz": 65
+  },
+  {
+   "word": "Berlin.",
+   "start": 332.991,
+   "end": 333.291,
+   "satz": 65
+  },
+  {
+   "word": "Someone",
+   "start": 334.192,
+   "end": 334.412,
+   "satz": 66
+  },
+  {
+   "word": "in",
+   "start": 334.432,
+   "end": 334.472,
+   "satz": 66
+  },
+  {
+   "word": "the",
+   "start": 334.512,
+   "end": 334.572,
+   "satz": 66
+  },
+  {
+   "word": "room",
+   "start": 334.592,
+   "end": 334.713,
+   "satz": 66
+  },
+  {
+   "word": "asked",
+   "start": 334.833,
+   "end": 335.013,
+   "satz": 66
+  },
+  {
+   "word": "the",
+   "start": 335.053,
+   "end": 335.133,
+   "satz": 66
+  },
+  {
+   "word": "obvious",
+   "start": 335.213,
+   "end": 335.473,
+   "satz": 66
+  },
+  {
+   "word": "question:",
+   "start": 335.513,
+   "end": 335.814,
+   "satz": 66
+  },
+  {
+   "word": "When",
+   "start": 336.034,
+   "end": 336.154,
+   "satz": 66
+  },
+  {
+   "word": "does",
+   "start": 336.194,
+   "end": 336.314,
+   "satz": 66
+  },
+  {
+   "word": "this",
+   "start": 336.334,
+   "end": 336.434,
+   "satz": 66
+  },
+  {
+   "word": "start?",
+   "start": 336.474,
+   "end": 336.695,
+   "satz": 66
+  },
+  {
+   "word": "Schabowski",
+   "start": 337.555,
+   "end": 337.896,
+   "satz": 67
+  },
+  {
+   "word": "looked",
+   "start": 337.936,
+   "end": 338.096,
+   "satz": 67
+  },
+  {
+   "word": "at",
+   "start": 338.116,
+   "end": 338.156,
+   "satz": 67
+  },
+  {
+   "word": "the",
+   "start": 338.176,
+   "end": 338.256,
+   "satz": 67
+  },
+  {
+   "word": "paper,",
+   "start": 338.276,
+   "end": 338.496,
+   "satz": 67
+  },
+  {
+   "word": "but",
+   "start": 338.616,
+   "end": 338.717,
+   "satz": 67
+  },
+  {
+   "word": "he",
+   "start": 338.737,
+   "end": 338.797,
+   "satz": 67
+  },
+  {
+   "word": "could",
+   "start": 338.817,
+   "end": 338.937,
+   "satz": 67
+  },
+  {
+   "word": "not",
+   "start": 338.977,
+   "end": 339.077,
+   "satz": 67
+  },
+  {
+   "word": "find",
+   "start": 339.117,
+   "end": 339.277,
+   "satz": 67
+  },
+  {
+   "word": "an",
+   "start": 339.317,
+   "end": 339.357,
+   "satz": 67
+  },
+  {
+   "word": "answer.",
+   "start": 339.437,
+   "end": 339.637,
+   "satz": 67
+  },
+  {
+   "word": "So",
+   "start": 340.438,
+   "end": 340.518,
+   "satz": 68
+  },
+  {
+   "word": "he",
+   "start": 340.598,
+   "end": 340.638,
+   "satz": 68
+  },
+  {
+   "word": "answered:",
+   "start": 340.719,
+   "end": 340.959,
+   "satz": 68
+  },
+  {
+   "word": "As",
+   "start": 341.279,
+   "end": 341.339,
+   "satz": 68
+  },
+  {
+   "word": "far",
+   "start": 341.399,
+   "end": 341.519,
+   "satz": 68
+  },
+  {
+   "word": "as",
+   "start": 341.579,
+   "end": 341.619,
+   "satz": 68
+  },
+  {
+   "word": "I",
+   "start": 341.7,
+   "end": 341.72,
+   "satz": 68
+  },
+  {
+   "word": "know,",
+   "start": 341.78,
+   "end": 341.92,
+   "satz": 68
+  },
+  {
+   "word": "immediately,",
+   "start": 342.18,
+   "end": 342.66,
+   "satz": 68
+  },
+  {
+   "word": "without",
+   "start": 342.801,
+   "end": 343.081,
+   "satz": 68
+  },
+  {
+   "word": "delay.",
+   "start": 343.121,
+   "end": 343.381,
+   "satz": 68
+  },
+  {
+   "word": "It",
+   "start": 344.342,
+   "end": 344.382,
+   "satz": 69
+  },
+  {
+   "word": "was",
+   "start": 344.422,
+   "end": 344.522,
+   "satz": 69
+  },
+  {
+   "word": "a",
+   "start": 344.582,
+   "end": 344.602,
+   "satz": 69
+  },
+  {
+   "word": "mistake.",
+   "start": 344.642,
+   "end": 344.963,
+   "satz": 69
+  },
+  {
+   "word": "But",
+   "start": 345.824,
+   "end": 345.924,
+   "satz": 70
+  },
+  {
+   "word": "was",
+   "start": 345.964,
+   "end": 346.044,
+   "satz": 70
+  },
+  {
+   "word": "that",
+   "start": 346.084,
+   "end": 346.224,
+   "satz": 70
+  },
+  {
+   "word": "one",
+   "start": 346.364,
+   "end": 346.464,
+   "satz": 70
+  },
+  {
+   "word": "sentence",
+   "start": 346.544,
+   "end": 346.845,
+   "satz": 70
+  },
+  {
+   "word": "enough",
+   "start": 346.945,
+   "end": 347.145,
+   "satz": 70
+  },
+  {
+   "word": "to",
+   "start": 347.185,
+   "end": 347.245,
+   "satz": 70
+  },
+  {
+   "word": "open",
+   "start": 347.325,
+   "end": 347.485,
+   "satz": 70
+  },
+  {
+   "word": "the",
+   "start": 347.545,
+   "end": 347.605,
+   "satz": 70
+  },
+  {
+   "word": "Wall?",
+   "start": 347.645,
+   "end": 347.826,
+   "satz": 70
+  },
+  {
+   "word": "Not",
+   "start": 348.686,
+   "end": 348.827,
+   "satz": 71
+  },
+  {
+   "word": "on",
+   "start": 348.887,
+   "end": 348.927,
+   "satz": 71
+  },
+  {
+   "word": "its",
+   "start": 348.987,
+   "end": 349.067,
+   "satz": 71
+  },
+  {
+   "word": "own.",
+   "start": 349.167,
+   "end": 349.247,
+   "satz": 71
+  },
+  {
+   "word": "The",
+   "start": 350.108,
+   "end": 350.188,
+   "satz": 72
+  },
+  {
+   "word": "rule",
+   "start": 350.228,
+   "end": 350.408,
+   "satz": 72
+  },
+  {
+   "word": "had",
+   "start": 350.448,
+   "end": 350.528,
+   "satz": 72
+  },
+  {
+   "word": "not",
+   "start": 350.608,
+   "end": 350.729,
+   "satz": 72
+  },
+  {
+   "word": "been",
+   "start": 350.769,
+   "end": 350.909,
+   "satz": 72
+  },
+  {
+   "word": "sent",
+   "start": 350.949,
+   "end": 351.109,
+   "satz": 72
+  },
+  {
+   "word": "to",
+   "start": 351.129,
+   "end": 351.189,
+   "satz": 72
+  },
+  {
+   "word": "the",
+   "start": 351.209,
+   "end": 351.289,
+   "satz": 72
+  },
+  {
+   "word": "border",
+   "start": 351.309,
+   "end": 351.509,
+   "satz": 72
+  },
+  {
+   "word": "guards,",
+   "start": 351.549,
+   "end": 351.77,
+   "satz": 72
+  },
+  {
+   "word": "and",
+   "start": 351.95,
+   "end": 352.01,
+   "satz": 72
+  },
+  {
+   "word": "the",
+   "start": 352.05,
+   "end": 352.11,
+   "satz": 72
+  },
+  {
+   "word": "gates",
+   "start": 352.13,
+   "end": 352.33,
+   "satz": 72
+  },
+  {
+   "word": "were",
+   "start": 352.35,
+   "end": 352.47,
+   "satz": 72
+  },
+  {
+   "word": "still",
+   "start": 352.49,
+   "end": 352.65,
+   "satz": 72
+  },
+  {
+   "word": "closed.",
+   "start": 352.69,
+   "end": 352.971,
+   "satz": 72
+  },
+  {
+   "word": "What",
+   "start": 353.812,
+   "end": 353.932,
+   "satz": 73
+  },
+  {
+   "word": "turned",
+   "start": 353.972,
+   "end": 354.152,
+   "satz": 73
+  },
+  {
+   "word": "his",
+   "start": 354.192,
+   "end": 354.272,
+   "satz": 73
+  },
+  {
+   "word": "words",
+   "start": 354.312,
+   "end": 354.492,
+   "satz": 73
+  },
+  {
+   "word": "into",
+   "start": 354.532,
+   "end": 354.672,
+   "satz": 73
+  },
+  {
+   "word": "a",
+   "start": 354.753,
+   "end": 354.773,
+   "satz": 73
+  },
+  {
+   "word": "crowd",
+   "start": 354.813,
+   "end": 355.033,
+   "satz": 73
+  },
+  {
+   "word": "was",
+   "start": 355.113,
+   "end": 355.213,
+   "satz": 73
+  },
+  {
+   "word": "television.",
+   "start": 355.253,
+   "end": 355.693,
+   "satz": 73
+  },
+  {
+   "word": "A",
+   "start": 357.695,
+   "end": 357.715,
+   "satz": 74
+  },
+  {
+   "word": "few",
+   "start": 357.755,
+   "end": 357.876,
+   "satz": 74
+  },
+  {
+   "word": "minutes",
+   "start": 357.896,
+   "end": 358.116,
+   "satz": 74
+  },
+  {
+   "word": "after",
+   "start": 358.156,
+   "end": 358.336,
+   "satz": 74
+  },
+  {
+   "word": "7,",
+   "start": 358.376,
+   "end": 358.616,
+   "satz": 74
+  },
+  {
+   "word": "the",
+   "start": 358.877,
+   "end": 358.957,
+   "satz": 74
+  },
+  {
+   "word": "West",
+   "start": 358.997,
+   "end": 359.137,
+   "satz": 74
+  },
+  {
+   "word": "German",
+   "start": 359.177,
+   "end": 359.397,
+   "satz": 74
+  },
+  {
+   "word": "news",
+   "start": 359.457,
+   "end": 359.577,
+   "satz": 74
+  },
+  {
+   "word": "agency",
+   "start": 359.637,
+   "end": 359.918,
+   "satz": 74
+  },
+  {
+   "word": "reported",
+   "start": 359.998,
+   "end": 360.278,
+   "satz": 74
+  },
+  {
+   "word": "that",
+   "start": 360.318,
+   "end": 360.398,
+   "satz": 74
+  },
+  {
+   "word": "East",
+   "start": 360.498,
+   "end": 360.638,
+   "satz": 74
+  },
+  {
+   "word": "Germany",
+   "start": 360.658,
+   "end": 360.939,
+   "satz": 74
+  },
+  {
+   "word": "was",
+   "start": 360.979,
+   "end": 361.079,
+   "satz": 74
+  },
+  {
+   "word": "opening",
+   "start": 361.179,
+   "end": 361.419,
+   "satz": 74
+  },
+  {
+   "word": "its",
+   "start": 361.459,
+   "end": 361.539,
+   "satz": 74
+  },
+  {
+   "word": "borders.",
+   "start": 361.559,
+   "end": 361.86,
+   "satz": 74
+  },
+  {
+   "word": "At",
+   "start": 362.74,
+   "end": 362.78,
+   "satz": 75
+  },
+  {
+   "word": "8,",
+   "start": 362.881,
+   "end": 363.021,
+   "satz": 75
+  },
+  {
+   "word": "the",
+   "start": 363.181,
+   "end": 363.261,
+   "satz": 75
+  },
+  {
+   "word": "main",
+   "start": 363.321,
+   "end": 363.461,
+   "satz": 75
+  },
+  {
+   "word": "West",
+   "start": 363.521,
+   "end": 363.681,
+   "satz": 75
+  },
+  {
+   "word": "German",
+   "start": 363.721,
+   "end": 363.942,
+   "satz": 75
+  },
+  {
+   "word": "evening",
+   "start": 364.062,
+   "end": 364.282,
+   "satz": 75
+  },
+  {
+   "word": "news",
+   "start": 364.322,
+   "end": 364.522,
+   "satz": 75
+  },
+  {
+   "word": "led",
+   "start": 364.582,
+   "end": 364.722,
+   "satz": 75
+  },
+  {
+   "word": "with",
+   "start": 364.762,
+   "end": 364.863,
+   "satz": 75
+  },
+  {
+   "word": "the",
+   "start": 364.883,
+   "end": 364.943,
+   "satz": 75
+  },
+  {
+   "word": "story.",
+   "start": 364.983,
+   "end": 365.243,
+   "satz": 75
+  },
+  {
+   "word": "Most",
+   "start": 366.164,
+   "end": 366.344,
+   "satz": 76
+  },
+  {
+   "word": "East",
+   "start": 366.444,
+   "end": 366.544,
+   "satz": 76
+  },
+  {
+   "word": "Germans",
+   "start": 366.564,
+   "end": 366.845,
+   "satz": 76
+  },
+  {
+   "word": "watched",
+   "start": 366.885,
+   "end": 367.105,
+   "satz": 76
+  },
+  {
+   "word": "West",
+   "start": 367.165,
+   "end": 367.325,
+   "satz": 76
+  },
+  {
+   "word": "German",
+   "start": 367.345,
+   "end": 367.565,
+   "satz": 76
+  },
+  {
+   "word": "television",
+   "start": 367.625,
+   "end": 367.986,
+   "satz": 76
+  },
+  {
+   "word": "in",
+   "start": 368.026,
+   "end": 368.066,
+   "satz": 76
+  },
+  {
+   "word": "the",
+   "start": 368.086,
+   "end": 368.166,
+   "satz": 76
+  },
+  {
+   "word": "evening.",
+   "start": 368.226,
+   "end": 368.446,
+   "satz": 76
+  },
+  {
+   "word": "And",
+   "start": 369.287,
+   "end": 369.367,
+   "satz": 77
+  },
+  {
+   "word": "at",
+   "start": 369.407,
+   "end": 369.447,
+   "satz": 77
+  },
+  {
+   "word": "18",
+   "start": 369.527,
+   "end": 369.807,
+   "satz": 77
+  },
+  {
+   "word": "minutes",
+   "start": 369.848,
+   "end": 370.068,
+   "satz": 77
+  },
+  {
+   "word": "to",
+   "start": 370.088,
+   "end": 370.148,
+   "satz": 77
+  },
+  {
+   "word": "11,",
+   "start": 370.208,
+   "end": 370.468,
+   "satz": 77
+  },
+  {
+   "word": "the",
+   "start": 370.728,
+   "end": 370.808,
+   "satz": 77
+  },
+  {
+   "word": "news",
+   "start": 370.849,
+   "end": 370.989,
+   "satz": 77
+  },
+  {
+   "word": "presenter",
+   "start": 371.029,
+   "end": 371.369,
+   "satz": 77
+  },
+  {
+   "word": "Hanns",
+   "start": 371.429,
+   "end": 371.669,
+   "satz": 77
+  },
+  {
+   "word": "Joachim",
+   "start": 371.709,
+   "end": 372.07,
+   "satz": 77
+  },
+  {
+   "word": "Friedrichs",
+   "start": 372.13,
+   "end": 372.41,
+   "satz": 77
+  },
+  {
+   "word": "said:",
+   "start": 372.49,
+   "end": 372.63,
+   "satz": 77
+  },
+  {
+   "word": "The",
+   "start": 372.971,
+   "end": 373.051,
+   "satz": 77
+  },
+  {
+   "word": "gates",
+   "start": 373.091,
+   "end": 373.311,
+   "satz": 77
+  },
+  {
+   "word": "in",
+   "start": 373.351,
+   "end": 373.391,
+   "satz": 77
+  },
+  {
+   "word": "the",
+   "start": 373.431,
+   "end": 373.491,
+   "satz": 77
+  },
+  {
+   "word": "Wall",
+   "start": 373.531,
+   "end": 373.691,
+   "satz": 77
+  },
+  {
+   "word": "stand",
+   "start": 373.771,
+   "end": 373.992,
+   "satz": 77
+  },
+  {
+   "word": "wide",
+   "start": 374.072,
+   "end": 374.272,
+   "satz": 77
+  },
+  {
+   "word": "open.",
+   "start": 374.332,
+   "end": 374.512,
+   "satz": 77
+  },
+  {
+   "word": "In",
+   "start": 375.393,
+   "end": 375.433,
+   "satz": 78
+  },
+  {
+   "word": "that",
+   "start": 375.493,
+   "end": 375.633,
+   "satz": 78
+  },
+  {
+   "word": "moment,",
+   "start": 375.693,
+   "end": 375.934,
+   "satz": 78
+  },
+  {
+   "word": "it",
+   "start": 376.034,
+   "end": 376.074,
+   "satz": 78
+  },
+  {
+   "word": "was",
+   "start": 376.114,
+   "end": 376.214,
+   "satz": 78
+  },
+  {
+   "word": "not",
+   "start": 376.274,
+   "end": 376.414,
+   "satz": 78
+  },
+  {
+   "word": "even",
+   "start": 376.454,
+   "end": 376.614,
+   "satz": 78
+  },
+  {
+   "word": "true.",
+   "start": 376.654,
+   "end": 376.854,
+   "satz": 78
+  },
+  {
+   "word": "But",
+   "start": 377.615,
+   "end": 377.715,
+   "satz": 79
+  },
+  {
+   "word": "people",
+   "start": 377.755,
+   "end": 377.976,
+   "satz": 79
+  },
+  {
+   "word": "believed",
+   "start": 378.016,
+   "end": 378.296,
+   "satz": 79
+  },
+  {
+   "word": "it,",
+   "start": 378.336,
+   "end": 378.376,
+   "satz": 79
+  },
+  {
+   "word": "and",
+   "start": 378.516,
+   "end": 378.596,
+   "satz": 79
+  },
+  {
+   "word": "they",
+   "start": 378.616,
+   "end": 378.716,
+   "satz": 79
+  },
+  {
+   "word": "went",
+   "start": 378.736,
+   "end": 378.856,
+   "satz": 79
+  },
+  {
+   "word": "to",
+   "start": 378.897,
+   "end": 378.957,
+   "satz": 79
+  },
+  {
+   "word": "see",
+   "start": 378.997,
+   "end": 379.117,
+   "satz": 79
+  },
+  {
+   "word": "for",
+   "start": 379.157,
+   "end": 379.217,
+   "satz": 79
+  },
+  {
+   "word": "themselves.",
+   "start": 379.257,
+   "end": 379.657,
+   "satz": 79
+  },
+  {
+   "word": "And",
+   "start": 380.538,
+   "end": 380.598,
+   "satz": 80
+  },
+  {
+   "word": "one",
+   "start": 380.678,
+   "end": 380.758,
+   "satz": 80
+  },
+  {
+   "word": "of",
+   "start": 380.778,
+   "end": 380.818,
+   "satz": 80
+  },
+  {
+   "word": "the",
+   "start": 380.858,
+   "end": 380.919,
+   "satz": 80
+  },
+  {
+   "word": "places",
+   "start": 380.959,
+   "end": 381.219,
+   "satz": 80
+  },
+  {
+   "word": "they",
+   "start": 381.259,
+   "end": 381.339,
+   "satz": 80
+  },
+  {
+   "word": "went",
+   "start": 381.379,
+   "end": 381.519,
+   "satz": 80
+  },
+  {
+   "word": "was",
+   "start": 381.559,
+   "end": 381.639,
+   "satz": 80
+  },
+  {
+   "word": "Bornholmer",
+   "start": 381.699,
+   "end": 382.14,
+   "satz": 80
+  },
+  {
+   "word": "Street.",
+   "start": 382.2,
+   "end": 382.4,
+   "satz": 80
+  },
+  {
+   "word": "The",
+   "start": 383.201,
+   "end": 383.281,
+   "satz": 81
+  },
+  {
+   "word": "man",
+   "start": 383.321,
+   "end": 383.441,
+   "satz": 81
+  },
+  {
+   "word": "in",
+   "start": 383.501,
+   "end": 383.541,
+   "satz": 81
+  },
+  {
+   "word": "charge",
+   "start": 383.601,
+   "end": 383.821,
+   "satz": 81
+  },
+  {
+   "word": "there",
+   "start": 383.861,
+   "end": 384.002,
+   "satz": 81
+  },
+  {
+   "word": "was",
+   "start": 384.062,
+   "end": 384.162,
+   "satz": 81
+  },
+  {
+   "word": "Harald",
+   "start": 384.222,
+   "end": 384.462,
+   "satz": 81
+  },
+  {
+   "word": "Jäger,",
+   "start": 384.482,
+   "end": 384.742,
+   "satz": 81
+  },
+  {
+   "word": "an",
+   "start": 385.043,
+   "end": 385.083,
+   "satz": 81
+  },
+  {
+   "word": "officer",
+   "start": 385.183,
+   "end": 385.463,
+   "satz": 81
+  },
+  {
+   "word": "of",
+   "start": 385.503,
+   "end": 385.563,
+   "satz": 81
+  },
+  {
+   "word": "the",
+   "start": 385.583,
+   "end": 385.643,
+   "satz": 81
+  },
+  {
+   "word": "Stasi,",
+   "start": 385.683,
+   "end": 386.024,
+   "satz": 81
+  },
+  {
+   "word": "the",
+   "start": 386.144,
+   "end": 386.224,
+   "satz": 81
+  },
+  {
+   "word": "secret",
+   "start": 386.264,
+   "end": 386.504,
+   "satz": 81
+  },
+  {
+   "word": "police,",
+   "start": 386.544,
+   "end": 386.804,
+   "satz": 81
+  },
+  {
+   "word": "who",
+   "start": 387.085,
+   "end": 387.165,
+   "satz": 81
+  },
+  {
+   "word": "ran",
+   "start": 387.225,
+   "end": 387.345,
+   "satz": 81
+  },
+  {
+   "word": "the",
+   "start": 387.405,
+   "end": 387.465,
+   "satz": 81
+  },
+  {
+   "word": "passport",
+   "start": 387.505,
+   "end": 387.825,
+   "satz": 81
+  },
+  {
+   "word": "control.",
+   "start": 387.865,
+   "end": 388.166,
+   "satz": 81
+  },
+  {
+   "word": "Soon,",
+   "start": 389.067,
+   "end": 389.267,
+   "satz": 82
+  },
+  {
+   "word": "thousands",
+   "start": 389.447,
+   "end": 389.807,
+   "satz": 82
+  },
+  {
+   "word": "of",
+   "start": 389.847,
+   "end": 389.887,
+   "satz": 82
+  },
+  {
+   "word": "people",
+   "start": 389.927,
+   "end": 390.148,
+   "satz": 82
+  },
+  {
+   "word": "were",
+   "start": 390.188,
+   "end": 390.288,
+   "satz": 82
+  },
+  {
+   "word": "standing",
+   "start": 390.328,
+   "end": 390.588,
+   "satz": 82
+  },
+  {
+   "word": "in",
+   "start": 390.608,
+   "end": 390.648,
+   "satz": 82
+  },
+  {
+   "word": "front",
+   "start": 390.688,
+   "end": 390.808,
+   "satz": 82
+  },
+  {
+   "word": "of",
+   "start": 390.848,
+   "end": 390.888,
+   "satz": 82
+  },
+  {
+   "word": "his",
+   "start": 390.908,
+   "end": 390.989,
+   "satz": 82
+  },
+  {
+   "word": "gate.",
+   "start": 391.029,
+   "end": 391.229,
+   "satz": 82
+  },
+  {
+   "word": "Jäger",
+   "start": 392.11,
+   "end": 392.35,
+   "satz": 83
+  },
+  {
+   "word": "called",
+   "start": 392.39,
+   "end": 392.55,
+   "satz": 83
+  },
+  {
+   "word": "his",
+   "start": 392.59,
+   "end": 392.65,
+   "satz": 83
+  },
+  {
+   "word": "bosses.",
+   "start": 392.71,
+   "end": 393.031,
+   "satz": 83
+  },
+  {
+   "word": "They",
+   "start": 393.751,
+   "end": 393.851,
+   "satz": 84
+  },
+  {
+   "word": "told",
+   "start": 393.891,
+   "end": 394.052,
+   "satz": 84
+  },
+  {
+   "word": "him",
+   "start": 394.092,
+   "end": 394.152,
+   "satz": 84
+  },
+  {
+   "word": "to",
+   "start": 394.192,
+   "end": 394.232,
+   "satz": 84
+  },
+  {
+   "word": "send",
+   "start": 394.272,
+   "end": 394.392,
+   "satz": 84
+  },
+  {
+   "word": "the",
+   "start": 394.432,
+   "end": 394.492,
+   "satz": 84
+  },
+  {
+   "word": "people",
+   "start": 394.512,
+   "end": 394.712,
+   "satz": 84
+  },
+  {
+   "word": "home.",
+   "start": 394.772,
+   "end": 394.932,
+   "satz": 84
+  },
+  {
+   "word": "At",
+   "start": 395.813,
+   "end": 395.853,
+   "satz": 85
+  },
+  {
+   "word": "20",
+   "start": 395.893,
+   "end": 396.114,
+   "satz": 85
+  },
+  {
+   "word": "past",
+   "start": 396.154,
+   "end": 396.314,
+   "satz": 85
+  },
+  {
+   "word": "9,",
+   "start": 396.394,
+   "end": 396.574,
+   "satz": 85
+  },
+  {
+   "word": "to",
+   "start": 396.674,
+   "end": 396.754,
+   "satz": 85
+  },
+  {
+   "word": "release",
+   "start": 396.794,
+   "end": 397.015,
+   "satz": 85
+  },
+  {
+   "word": "some",
+   "start": 397.035,
+   "end": 397.155,
+   "satz": 85
+  },
+  {
+   "word": "pressure,",
+   "start": 397.195,
+   "end": 397.475,
+   "satz": 85
+  },
+  {
+   "word": "the",
+   "start": 397.575,
+   "end": 397.655,
+   "satz": 85
+  },
+  {
+   "word": "guards",
+   "start": 397.695,
+   "end": 397.895,
+   "satz": 85
+  },
+  {
+   "word": "let",
+   "start": 397.935,
+   "end": 398.056,
+   "satz": 85
+  },
+  {
+   "word": "a",
+   "start": 398.096,
+   "end": 398.116,
+   "satz": 85
+  },
+  {
+   "word": "few",
+   "start": 398.136,
+   "end": 398.236,
+   "satz": 85
+  },
+  {
+   "word": "people",
+   "start": 398.296,
+   "end": 398.476,
+   "satz": 85
+  },
+  {
+   "word": "through.",
+   "start": 398.516,
+   "end": 398.736,
+   "satz": 85
+  },
+  {
+   "word": "But",
+   "start": 399.517,
+   "end": 399.597,
+   "satz": 86
+  },
+  {
+   "word": "Jäger's",
+   "start": 399.657,
+   "end": 399.937,
+   "satz": 86
+  },
+  {
+   "word": "men",
+   "start": 399.977,
+   "end": 400.078,
+   "satz": 86
+  },
+  {
+   "word": "stamped",
+   "start": 400.178,
+   "end": 400.438,
+   "satz": 86
+  },
+  {
+   "word": "their",
+   "start": 400.458,
+   "end": 400.578,
+   "satz": 86
+  },
+  {
+   "word": "passports",
+   "start": 400.618,
+   "end": 400.998,
+   "satz": 86
+  },
+  {
+   "word": "in",
+   "start": 401.039,
+   "end": 401.079,
+   "satz": 86
+  },
+  {
+   "word": "a",
+   "start": 401.119,
+   "end": 401.139,
+   "satz": 86
+  },
+  {
+   "word": "special",
+   "start": 401.179,
+   "end": 401.439,
+   "satz": 86
+  },
+  {
+   "word": "way.",
+   "start": 401.499,
+   "end": 401.639,
+   "satz": 86
+  },
+  {
+   "word": "Without",
+   "start": 402.52,
+   "end": 402.76,
+   "satz": 87
+  },
+  {
+   "word": "knowing",
+   "start": 402.8,
+   "end": 403.02,
+   "satz": 87
+  },
+  {
+   "word": "it,",
+   "start": 403.061,
+   "end": 403.121,
+   "satz": 87
+  },
+  {
+   "word": "those",
+   "start": 403.201,
+   "end": 403.361,
+   "satz": 87
+  },
+  {
+   "word": "people",
+   "start": 403.421,
+   "end": 403.621,
+   "satz": 87
+  },
+  {
+   "word": "had",
+   "start": 403.661,
+   "end": 403.741,
+   "satz": 87
+  },
+  {
+   "word": "lost",
+   "start": 403.801,
+   "end": 403.981,
+   "satz": 87
+  },
+  {
+   "word": "their",
+   "start": 404.021,
+   "end": 404.142,
+   "satz": 87
+  },
+  {
+   "word": "East",
+   "start": 404.202,
+   "end": 404.322,
+   "satz": 87
+  },
+  {
+   "word": "German",
+   "start": 404.342,
+   "end": 404.562,
+   "satz": 87
+  },
+  {
+   "word": "citizenship,",
+   "start": 404.622,
+   "end": 405.063,
+   "satz": 87
+  },
+  {
+   "word": "and",
+   "start": 405.263,
+   "end": 405.343,
+   "satz": 87
+  },
+  {
+   "word": "were",
+   "start": 405.363,
+   "end": 405.483,
+   "satz": 87
+  },
+  {
+   "word": "not",
+   "start": 405.523,
+   "end": 405.643,
+   "satz": 87
+  },
+  {
+   "word": "supposed",
+   "start": 405.683,
+   "end": 405.923,
+   "satz": 87
+  },
+  {
+   "word": "to",
+   "start": 405.943,
+   "end": 406.003,
+   "satz": 87
+  },
+  {
+   "word": "come",
+   "start": 406.043,
+   "end": 406.164,
+   "satz": 87
+  },
+  {
+   "word": "back.",
+   "start": 406.184,
+   "end": 406.344,
+   "satz": 87
+  },
+  {
+   "word": "By",
+   "start": 407.225,
+   "end": 407.305,
+   "satz": 88
+  },
+  {
+   "word": "half",
+   "start": 407.365,
+   "end": 407.485,
+   "satz": 88
+  },
+  {
+   "word": "past",
+   "start": 407.565,
+   "end": 407.725,
+   "satz": 88
+  },
+  {
+   "word": "11,",
+   "start": 407.785,
+   "end": 408.025,
+   "satz": 88
+  },
+  {
+   "word": "there",
+   "start": 408.106,
+   "end": 408.226,
+   "satz": 88
+  },
+  {
+   "word": "were",
+   "start": 408.246,
+   "end": 408.346,
+   "satz": 88
+  },
+  {
+   "word": "far",
+   "start": 408.406,
+   "end": 408.566,
+   "satz": 88
+  },
+  {
+   "word": "too",
+   "start": 408.626,
+   "end": 408.746,
+   "satz": 88
+  },
+  {
+   "word": "many",
+   "start": 408.766,
+   "end": 408.906,
+   "satz": 88
+  },
+  {
+   "word": "people,",
+   "start": 408.966,
+   "end": 409.187,
+   "satz": 88
+  },
+  {
+   "word": "and",
+   "start": 409.487,
+   "end": 409.567,
+   "satz": 88
+  },
+  {
+   "word": "Jäger",
+   "start": 409.627,
+   "end": 409.867,
+   "satz": 88
+  },
+  {
+   "word": "feared",
+   "start": 409.927,
+   "end": 410.108,
+   "satz": 88
+  },
+  {
+   "word": "that",
+   "start": 410.128,
+   "end": 410.228,
+   "satz": 88
+  },
+  {
+   "word": "people",
+   "start": 410.268,
+   "end": 410.448,
+   "satz": 88
+  },
+  {
+   "word": "could",
+   "start": 410.488,
+   "end": 410.608,
+   "satz": 88
+  },
+  {
+   "word": "get",
+   "start": 410.628,
+   "end": 410.708,
+   "satz": 88
+  },
+  {
+   "word": "hurt",
+   "start": 410.768,
+   "end": 410.908,
+   "satz": 88
+  },
+  {
+   "word": "in",
+   "start": 410.968,
+   "end": 411.008,
+   "satz": 88
+  },
+  {
+   "word": "the",
+   "start": 411.028,
+   "end": 411.109,
+   "satz": 88
+  },
+  {
+   "word": "crush,",
+   "start": 411.129,
+   "end": 411.349,
+   "satz": 88
+  },
+  {
+   "word": "or",
+   "start": 411.669,
+   "end": 411.709,
+   "satz": 88
+  },
+  {
+   "word": "that",
+   "start": 411.769,
+   "end": 411.869,
+   "satz": 88
+  },
+  {
+   "word": "someone",
+   "start": 411.889,
+   "end": 412.11,
+   "satz": 88
+  },
+  {
+   "word": "might",
+   "start": 412.13,
+   "end": 412.27,
+   "satz": 88
+  },
+  {
+   "word": "panic.",
+   "start": 412.31,
+   "end": 412.55,
+   "satz": 88
+  },
+  {
+   "word": "Nobody",
+   "start": 413.411,
+   "end": 413.671,
+   "satz": 89
+  },
+  {
+   "word": "above",
+   "start": 413.731,
+   "end": 413.891,
+   "satz": 89
+  },
+  {
+   "word": "him",
+   "start": 413.911,
+   "end": 413.991,
+   "satz": 89
+  },
+  {
+   "word": "gave",
+   "start": 414.051,
+   "end": 414.192,
+   "satz": 89
+  },
+  {
+   "word": "an",
+   "start": 414.232,
+   "end": 414.272,
+   "satz": 89
+  },
+  {
+   "word": "order.",
+   "start": 414.352,
+   "end": 414.512,
+   "satz": 89
+  },
+  {
+   "word": "So",
+   "start": 415.253,
+   "end": 415.333,
+   "satz": 90
+  },
+  {
+   "word": "he",
+   "start": 415.393,
+   "end": 415.453,
+   "satz": 90
+  },
+  {
+   "word": "made",
+   "start": 415.493,
+   "end": 415.613,
+   "satz": 90
+  },
+  {
+   "word": "the",
+   "start": 415.653,
+   "end": 415.713,
+   "satz": 90
+  },
+  {
+   "word": "decision",
+   "start": 415.753,
+   "end": 416.033,
+   "satz": 90
+  },
+  {
+   "word": "himself.",
+   "start": 416.073,
+   "end": 416.354,
+   "satz": 90
+  },
+  {
+   "word": "He",
+   "start": 417.255,
+   "end": 417.315,
+   "satz": 91
+  },
+  {
+   "word": "told",
+   "start": 417.375,
+   "end": 417.515,
+   "satz": 91
+  },
+  {
+   "word": "his",
+   "start": 417.555,
+   "end": 417.635,
+   "satz": 91
+  },
+  {
+   "word": "men",
+   "start": 417.675,
+   "end": 417.795,
+   "satz": 91
+  },
+  {
+   "word": "to",
+   "start": 417.835,
+   "end": 417.895,
+   "satz": 91
+  },
+  {
+   "word": "stop",
+   "start": 417.955,
+   "end": 418.156,
+   "satz": 91
+  },
+  {
+   "word": "checking",
+   "start": 418.216,
+   "end": 418.496,
+   "satz": 91
+  },
+  {
+   "word": "and",
+   "start": 418.576,
+   "end": 418.636,
+   "satz": 91
+  },
+  {
+   "word": "to",
+   "start": 418.676,
+   "end": 418.736,
+   "satz": 91
+  },
+  {
+   "word": "open",
+   "start": 418.796,
+   "end": 418.956,
+   "satz": 91
+  },
+  {
+   "word": "the",
+   "start": 418.996,
+   "end": 419.056,
+   "satz": 91
+  },
+  {
+   "word": "gate.",
+   "start": 419.076,
+   "end": 419.257,
+   "satz": 91
+  },
+  {
+   "word": "In",
+   "start": 420.117,
+   "end": 420.158,
+   "satz": 92
+  },
+  {
+   "word": "the",
+   "start": 420.198,
+   "end": 420.258,
+   "satz": 92
+  },
+  {
+   "word": "next",
+   "start": 420.298,
+   "end": 420.458,
+   "satz": 92
+  },
+  {
+   "word": "45",
+   "start": 420.518,
+   "end": 420.898,
+   "satz": 92
+  },
+  {
+   "word": "minutes,",
+   "start": 420.938,
+   "end": 421.158,
+   "satz": 92
+  },
+  {
+   "word": "an",
+   "start": 421.259,
+   "end": 421.319,
+   "satz": 92
+  },
+  {
+   "word": "estimated",
+   "start": 421.419,
+   "end": 421.799,
+   "satz": 92
+  },
+  {
+   "word": "20,000",
+   "start": 421.859,
+   "end": 422.34,
+   "satz": 92
+  },
+  {
+   "word": "people",
+   "start": 422.42,
+   "end": 422.64,
+   "satz": 92
+  },
+  {
+   "word": "walked",
+   "start": 422.72,
+   "end": 422.92,
+   "satz": 92
+  },
+  {
+   "word": "across",
+   "start": 422.96,
+   "end": 423.201,
+   "satz": 92
+  },
+  {
+   "word": "the",
+   "start": 423.241,
+   "end": 423.301,
+   "satz": 92
+  },
+  {
+   "word": "bridge",
+   "start": 423.341,
+   "end": 423.521,
+   "satz": 92
+  },
+  {
+   "word": "into",
+   "start": 423.561,
+   "end": 423.701,
+   "satz": 92
+  },
+  {
+   "word": "West",
+   "start": 423.741,
+   "end": 423.881,
+   "satz": 92
+  },
+  {
+   "word": "Berlin,",
+   "start": 423.921,
+   "end": 424.222,
+   "satz": 92
+  },
+  {
+   "word": "and",
+   "start": 424.542,
+   "end": 424.602,
+   "satz": 92
+  },
+  {
+   "word": "strangers",
+   "start": 424.662,
+   "end": 425.062,
+   "satz": 92
+  },
+  {
+   "word": "hugged",
+   "start": 425.102,
+   "end": 425.303,
+   "satz": 92
+  },
+  {
+   "word": "each",
+   "start": 425.323,
+   "end": 425.423,
+   "satz": 92
+  },
+  {
+   "word": "other.",
+   "start": 425.483,
+   "end": 425.623,
+   "satz": 92
+  },
+  {
+   "word": "By",
+   "start": 426.464,
+   "end": 426.544,
+   "satz": 93
+  },
+  {
+   "word": "midnight,",
+   "start": 426.624,
+   "end": 426.924,
+   "satz": 93
+  },
+  {
+   "word": "every",
+   "start": 427.064,
+   "end": 427.225,
+   "satz": 93
+  },
+  {
+   "word": "crossing",
+   "start": 427.265,
+   "end": 427.565,
+   "satz": 93
+  },
+  {
+   "word": "in",
+   "start": 427.605,
+   "end": 427.645,
+   "satz": 93
+  },
+  {
+   "word": "Berlin",
+   "start": 427.685,
+   "end": 427.925,
+   "satz": 93
+  },
+  {
+   "word": "was",
+   "start": 427.965,
+   "end": 428.065,
+   "satz": 93
+  },
+  {
+   "word": "open.",
+   "start": 428.145,
+   "end": 428.306,
+   "satz": 93
+  },
+  {
+   "word": "On",
+   "start": 429.186,
+   "end": 429.227,
+   "satz": 94
+  },
+  {
+   "word": "November",
+   "start": 429.267,
+   "end": 429.527,
+   "satz": 94
+  },
+  {
+   "word": "10,",
+   "start": 429.587,
+   "end": 429.727,
+   "satz": 94
+  },
+  {
+   "word": "millions",
+   "start": 430.007,
+   "end": 430.328,
+   "satz": 94
+  },
+  {
+   "word": "of",
+   "start": 430.368,
+   "end": 430.408,
+   "satz": 94
+  },
+  {
+   "word": "East",
+   "start": 430.468,
+   "end": 430.588,
+   "satz": 94
+  },
+  {
+   "word": "Germans",
+   "start": 430.608,
+   "end": 430.888,
+   "satz": 94
+  },
+  {
+   "word": "visited",
+   "start": 430.948,
+   "end": 431.229,
+   "satz": 94
+  },
+  {
+   "word": "the",
+   "start": 431.269,
+   "end": 431.329,
+   "satz": 94
+  },
+  {
+   "word": "West,",
+   "start": 431.369,
+   "end": 431.569,
+   "satz": 94
+  },
+  {
+   "word": "and",
+   "start": 431.869,
+   "end": 431.949,
+   "satz": 94
+  },
+  {
+   "word": "each",
+   "start": 432.029,
+   "end": 432.149,
+   "satz": 94
+  },
+  {
+   "word": "could",
+   "start": 432.189,
+   "end": 432.31,
+   "satz": 94
+  },
+  {
+   "word": "collect",
+   "start": 432.35,
+   "end": 432.57,
+   "satz": 94
+  },
+  {
+   "word": "100",
+   "start": 432.67,
+   "end": 433.03,
+   "satz": 94
+  },
+  {
+   "word": "Deutschmarks",
+   "start": 433.05,
+   "end": 433.491,
+   "satz": 94
+  },
+  {
+   "word": "of",
+   "start": 433.531,
+   "end": 433.571,
+   "satz": 94
+  },
+  {
+   "word": "welcome",
+   "start": 433.631,
+   "end": 433.871,
+   "satz": 94
+  },
+  {
+   "word": "money.",
+   "start": 433.911,
+   "end": 434.051,
+   "satz": 94
+  },
+  {
+   "word": "So,",
+   "start": 436.093,
+   "end": 436.153,
+   "satz": 95
+  },
+  {
+   "word": "how",
+   "start": 436.233,
+   "end": 436.334,
+   "satz": 95
+  },
+  {
+   "word": "could",
+   "start": 436.394,
+   "end": 436.494,
+   "satz": 95
+  },
+  {
+   "word": "a",
+   "start": 436.534,
+   "end": 436.554,
+   "satz": 95
+  },
+  {
+   "word": "wall",
+   "start": 436.594,
+   "end": 436.754,
+   "satz": 95
+  },
+  {
+   "word": "like",
+   "start": 436.794,
+   "end": 436.914,
+   "satz": 95
+  },
+  {
+   "word": "this",
+   "start": 436.954,
+   "end": 437.074,
+   "satz": 95
+  },
+  {
+   "word": "fall",
+   "start": 437.134,
+   "end": 437.315,
+   "satz": 95
+  },
+  {
+   "word": "in",
+   "start": 437.395,
+   "end": 437.435,
+   "satz": 95
+  },
+  {
+   "word": "a",
+   "start": 437.495,
+   "end": 437.515,
+   "satz": 95
+  },
+  {
+   "word": "single",
+   "start": 437.555,
+   "end": 437.775,
+   "satz": 95
+  },
+  {
+   "word": "night?",
+   "start": 437.835,
+   "end": 437.995,
+   "satz": 95
+  },
+  {
+   "word": "The",
+   "start": 438.796,
+   "end": 438.876,
+   "satz": 96
+  },
+  {
+   "word": "slip",
+   "start": 438.916,
+   "end": 439.076,
+   "satz": 96
+  },
+  {
+   "word": "of",
+   "start": 439.136,
+   "end": 439.176,
+   "satz": 96
+  },
+  {
+   "word": "the",
+   "start": 439.196,
+   "end": 439.276,
+   "satz": 96
+  },
+  {
+   "word": "tongue",
+   "start": 439.317,
+   "end": 439.497,
+   "satz": 96
+  },
+  {
+   "word": "was",
+   "start": 439.517,
+   "end": 439.617,
+   "satz": 96
+  },
+  {
+   "word": "only",
+   "start": 439.657,
+   "end": 439.797,
+   "satz": 96
+  },
+  {
+   "word": "the",
+   "start": 439.837,
+   "end": 439.917,
+   "satz": 96
+  },
+  {
+   "word": "spark.",
+   "start": 439.957,
+   "end": 440.157,
+   "satz": 96
+  },
+  {
+   "word": "Without",
+   "start": 441.038,
+   "end": 441.299,
+   "satz": 97
+  },
+  {
+   "word": "it,",
+   "start": 441.339,
+   "end": 441.399,
+   "satz": 97
+  },
+  {
+   "word": "the",
+   "start": 441.479,
+   "end": 441.559,
+   "satz": 97
+  },
+  {
+   "word": "gates",
+   "start": 441.579,
+   "end": 441.739,
+   "satz": 97
+  },
+  {
+   "word": "would",
+   "start": 441.779,
+   "end": 441.899,
+   "satz": 97
+  },
+  {
+   "word": "probably",
+   "start": 441.939,
+   "end": 442.239,
+   "satz": 97
+  },
+  {
+   "word": "have",
+   "start": 442.279,
+   "end": 442.36,
+   "satz": 97
+  },
+  {
+   "word": "opened",
+   "start": 442.42,
+   "end": 442.6,
+   "satz": 97
+  },
+  {
+   "word": "in",
+   "start": 442.64,
+   "end": 442.68,
+   "satz": 97
+  },
+  {
+   "word": "a",
+   "start": 442.74,
+   "end": 442.76,
+   "satz": 97
+  },
+  {
+   "word": "slower,",
+   "start": 442.82,
+   "end": 443.1,
+   "satz": 97
+  },
+  {
+   "word": "more",
+   "start": 443.18,
+   "end": 443.3,
+   "satz": 97
+  },
+  {
+   "word": "orderly",
+   "start": 443.401,
+   "end": 443.661,
+   "satz": 97
+  },
+  {
+   "word": "way,",
+   "start": 443.701,
+   "end": 443.821,
+   "satz": 97
+  },
+  {
+   "word": "with",
+   "start": 443.961,
+   "end": 444.061,
+   "satz": 97
+  },
+  {
+   "word": "visas",
+   "start": 444.121,
+   "end": 444.402,
+   "satz": 97
+  },
+  {
+   "word": "and",
+   "start": 444.462,
+   "end": 444.522,
+   "satz": 97
+  },
+  {
+   "word": "queues.",
+   "start": 444.562,
+   "end": 444.802,
+   "satz": 97
+  },
+  {
+   "word": "But",
+   "start": 445.583,
+   "end": 445.663,
+   "satz": 98
+  },
+  {
+   "word": "the",
+   "start": 445.703,
+   "end": 445.763,
+   "satz": 98
+  },
+  {
+   "word": "fire",
+   "start": 445.803,
+   "end": 446.063,
+   "satz": 98
+  },
+  {
+   "word": "had",
+   "start": 446.103,
+   "end": 446.183,
+   "satz": 98
+  },
+  {
+   "word": "been",
+   "start": 446.203,
+   "end": 446.324,
+   "satz": 98
+  },
+  {
+   "word": "growing",
+   "start": 446.344,
+   "end": 446.544,
+   "satz": 98
+  },
+  {
+   "word": "for",
+   "start": 446.584,
+   "end": 446.664,
+   "satz": 98
+  },
+  {
+   "word": "months:",
+   "start": 446.724,
+   "end": 446.924,
+   "satz": 98
+  },
+  {
+   "word": "the",
+   "start": 447.284,
+   "end": 447.365,
+   "satz": 98
+  },
+  {
+   "word": "people",
+   "start": 447.385,
+   "end": 447.565,
+   "satz": 98
+  },
+  {
+   "word": "who",
+   "start": 447.605,
+   "end": 447.685,
+   "satz": 98
+  },
+  {
+   "word": "fled",
+   "start": 447.745,
+   "end": 447.925,
+   "satz": 98
+  },
+  {
+   "word": "through",
+   "start": 447.945,
+   "end": 448.105,
+   "satz": 98
+  },
+  {
+   "word": "Hungary,",
+   "start": 448.145,
+   "end": 448.406,
+   "satz": 98
+  },
+  {
+   "word": "and",
+   "start": 448.666,
+   "end": 448.726,
+   "satz": 98
+  },
+  {
+   "word": "the",
+   "start": 448.766,
+   "end": 448.826,
+   "satz": 98
+  },
+  {
+   "word": "people",
+   "start": 448.846,
+   "end": 449.026,
+   "satz": 98
+  },
+  {
+   "word": "who",
+   "start": 449.066,
+   "end": 449.146,
+   "satz": 98
+  },
+  {
+   "word": "stayed",
+   "start": 449.206,
+   "end": 449.487,
+   "satz": 98
+  },
+  {
+   "word": "and",
+   "start": 449.527,
+   "end": 449.587,
+   "satz": 98
+  },
+  {
+   "word": "marched.",
+   "start": 449.627,
+   "end": 449.907,
+   "satz": 98
+  },
+  {
+   "word": "On",
+   "start": 450.808,
+   "end": 450.848,
+   "satz": 99
+  },
+  {
+   "word": "that",
+   "start": 450.888,
+   "end": 451.008,
+   "satz": 99
+  },
+  {
+   "word": "night,",
+   "start": 451.088,
+   "end": 451.248,
+   "satz": 99
+  },
+  {
+   "word": "television",
+   "start": 451.348,
+   "end": 451.729,
+   "satz": 99
+  },
+  {
+   "word": "spread",
+   "start": 451.809,
+   "end": 452.009,
+   "satz": 99
+  },
+  {
+   "word": "one",
+   "start": 452.149,
+   "end": 452.249,
+   "satz": 99
+  },
+  {
+   "word": "wrong",
+   "start": 452.289,
+   "end": 452.47,
+   "satz": 99
+  },
+  {
+   "word": "sentence,",
+   "start": 452.55,
+   "end": 452.85,
+   "satz": 99
+  },
+  {
+   "word": "thousands",
+   "start": 453.17,
+   "end": 453.511,
+   "satz": 99
+  },
+  {
+   "word": "believed",
+   "start": 453.571,
+   "end": 453.831,
+   "satz": 99
+  },
+  {
+   "word": "it,",
+   "start": 453.871,
+   "end": 453.931,
+   "satz": 99
+  },
+  {
+   "word": "and",
+   "start": 454.191,
+   "end": 454.271,
+   "satz": 99
+  },
+  {
+   "word": "one",
+   "start": 454.371,
+   "end": 454.472,
+   "satz": 99
+  },
+  {
+   "word": "officer",
+   "start": 454.512,
+   "end": 454.812,
+   "satz": 99
+  },
+  {
+   "word": "chose",
+   "start": 454.872,
+   "end": 455.072,
+   "satz": 99
+  },
+  {
+   "word": "not",
+   "start": 455.112,
+   "end": 455.232,
+   "satz": 99
+  },
+  {
+   "word": "to",
+   "start": 455.252,
+   "end": 455.312,
+   "satz": 99
+  },
+  {
+   "word": "stop",
+   "start": 455.352,
+   "end": 455.533,
+   "satz": 99
+  },
+  {
+   "word": "them.",
+   "start": 455.593,
+   "end": 455.693,
+   "satz": 99
+  },
+  {
+   "word": "Nobody",
+   "start": 456.594,
+   "end": 456.834,
+   "satz": 100
+  },
+  {
+   "word": "at",
+   "start": 456.874,
+   "end": 456.934,
+   "satz": 100
+  },
+  {
+   "word": "the",
+   "start": 456.954,
+   "end": 457.014,
+   "satz": 100
+  },
+  {
+   "word": "top",
+   "start": 457.054,
+   "end": 457.214,
+   "satz": 100
+  },
+  {
+   "word": "ever",
+   "start": 457.334,
+   "end": 457.475,
+   "satz": 100
+  },
+  {
+   "word": "gave",
+   "start": 457.515,
+   "end": 457.655,
+   "satz": 100
+  },
+  {
+   "word": "the",
+   "start": 457.695,
+   "end": 457.755,
+   "satz": 100
+  },
+  {
+   "word": "order",
+   "start": 457.815,
+   "end": 457.975,
+   "satz": 100
+  },
+  {
+   "word": "to",
+   "start": 458.015,
+   "end": 458.055,
+   "satz": 100
+  },
+  {
+   "word": "open",
+   "start": 458.135,
+   "end": 458.275,
+   "satz": 100
+  },
+  {
+   "word": "the",
+   "start": 458.315,
+   "end": 458.375,
+   "satz": 100
+  },
+  {
+   "word": "Wall.",
+   "start": 458.395,
+   "end": 458.576,
+   "satz": 100
+  },
+  {
+   "word": "And",
+   "start": 459.396,
+   "end": 459.477,
+   "satz": 101
+  },
+  {
+   "word": "not",
+   "start": 459.537,
+   "end": 459.677,
+   "satz": 101
+  },
+  {
+   "word": "one",
+   "start": 459.797,
+   "end": 459.897,
+   "satz": 101
+  },
+  {
+   "word": "shot",
+   "start": 459.957,
+   "end": 460.117,
+   "satz": 101
+  },
+  {
+   "word": "was",
+   "start": 460.157,
+   "end": 460.237,
+   "satz": 101
+  },
+  {
+   "word": "fired.",
+   "start": 460.297,
+   "end": 460.578,
+   "satz": 101
+  },
+  {
+   "word": "Less",
+   "start": 461.439,
+   "end": 461.579,
+   "satz": 102
+  },
+  {
+   "word": "than",
+   "start": 461.599,
+   "end": 461.699,
+   "satz": 102
+  },
+  {
+   "word": "a",
+   "start": 461.739,
+   "end": 461.779,
+   "satz": 102
+  },
+  {
+   "word": "year",
+   "start": 461.799,
+   "end": 461.919,
+   "satz": 102
+  },
+  {
+   "word": "later,",
+   "start": 461.979,
+   "end": 462.199,
+   "satz": 102
+  },
+  {
+   "word": "on",
+   "start": 462.299,
+   "end": 462.339,
+   "satz": 102
+  },
+  {
+   "word": "October",
+   "start": 462.399,
+   "end": 462.72,
+   "satz": 102
+  },
+  {
+   "word": "3,",
+   "start": 462.78,
+   "end": 462.98,
+   "satz": 102
+  },
+  {
+   "word": "1990,",
+   "start": 463.08,
+   "end": 463.601,
+   "satz": 102
+  },
+  {
+   "word": "East",
+   "start": 463.941,
+   "end": 464.081,
+   "satz": 102
+  },
+  {
+   "word": "and",
+   "start": 464.141,
+   "end": 464.221,
+   "satz": 102
+  },
+  {
+   "word": "West",
+   "start": 464.241,
+   "end": 464.401,
+   "satz": 102
+  },
+  {
+   "word": "Germany",
+   "start": 464.442,
+   "end": 464.702,
+   "satz": 102
+  },
+  {
+   "word": "were",
+   "start": 464.742,
+   "end": 464.862,
+   "satz": 102
+  },
+  {
+   "word": "united",
+   "start": 464.942,
+   "end": 465.222,
+   "satz": 102
+  },
+  {
+   "word": "again.",
+   "start": 465.262,
+   "end": 465.443,
+   "satz": 102
+  },
+  {
+   "word": "Today,",
+   "start": 466.323,
+   "end": 466.564,
+   "satz": 103
+  },
+  {
+   "word": "in",
+   "start": 466.704,
+   "end": 466.744,
+   "satz": 103
+  },
+  {
+   "word": "many",
+   "start": 466.804,
+   "end": 466.964,
+   "satz": 103
+  },
+  {
+   "word": "places",
+   "start": 467.004,
+   "end": 467.284,
+   "satz": 103
+  },
+  {
+   "word": "in",
+   "start": 467.324,
+   "end": 467.384,
+   "satz": 103
+  },
+  {
+   "word": "Berlin,",
+   "start": 467.424,
+   "end": 467.705,
+   "satz": 103
+  },
+  {
+   "word": "a",
+   "start": 467.865,
+   "end": 467.885,
+   "satz": 103
+  },
+  {
+   "word": "double",
+   "start": 467.945,
+   "end": 468.185,
+   "satz": 103
+  },
+  {
+   "word": "row",
+   "start": 468.225,
+   "end": 468.325,
+   "satz": 103
+  },
+  {
+   "word": "of",
+   "start": 468.365,
+   "end": 468.425,
+   "satz": 103
+  },
+  {
+   "word": "stones",
+   "start": 468.466,
+   "end": 468.726,
+   "satz": 103
+  },
+  {
+   "word": "in",
+   "start": 468.766,
+   "end": 468.806,
+   "satz": 103
+  },
+  {
+   "word": "the",
+   "start": 468.846,
+   "end": 468.906,
+   "satz": 103
+  },
+  {
+   "word": "street",
+   "start": 468.946,
+   "end": 469.166,
+   "satz": 103
+  },
+  {
+   "word": "shows",
+   "start": 469.246,
+   "end": 469.446,
+   "satz": 103
+  },
+  {
+   "word": "where",
+   "start": 469.487,
+   "end": 469.587,
+   "satz": 103
+  },
+  {
+   "word": "the",
+   "start": 469.627,
+   "end": 469.687,
+   "satz": 103
+  },
+  {
+   "word": "Wall",
+   "start": 469.707,
+   "end": 469.867,
+   "satz": 103
+  },
+  {
+   "word": "once",
+   "start": 469.947,
+   "end": 470.047,
+   "satz": 103
+  },
+  {
+   "word": "stood.",
+   "start": 470.087,
+   "end": 470.307,
+   "satz": 103
+  },
+  {
+   "word": "But",
+   "start": 471.188,
+   "end": 471.288,
+   "satz": 104
+  },
+  {
+   "word": "Berlin's",
+   "start": 471.328,
+   "end": 471.649,
+   "satz": 104
+  },
+  {
+   "word": "Wall",
+   "start": 471.669,
+   "end": 471.829,
+   "satz": 104
+  },
+  {
+   "word": "was",
+   "start": 471.869,
+   "end": 471.969,
+   "satz": 104
+  },
+  {
+   "word": "not",
+   "start": 472.029,
+   "end": 472.129,
+   "satz": 104
+  },
+  {
+   "word": "the",
+   "start": 472.169,
+   "end": 472.249,
+   "satz": 104
+  },
+  {
+   "word": "only",
+   "start": 472.329,
+   "end": 472.49,
+   "satz": 104
+  },
+  {
+   "word": "wall",
+   "start": 472.51,
+   "end": 472.65,
+   "satz": 104
+  },
+  {
+   "word": "in",
+   "start": 472.71,
+   "end": 472.75,
+   "satz": 104
+  },
+  {
+   "word": "history",
+   "start": 472.79,
+   "end": 473.07,
+   "satz": 104
+  },
+  {
+   "word": "said",
+   "start": 473.15,
+   "end": 473.27,
+   "satz": 104
+  },
+  {
+   "word": "to",
+   "start": 473.31,
+   "end": 473.37,
+   "satz": 104
+  },
+  {
+   "word": "have",
+   "start": 473.41,
+   "end": 473.511,
+   "satz": 104
+  },
+  {
+   "word": "fallen",
+   "start": 473.531,
+   "end": 473.731,
+   "satz": 104
+  },
+  {
+   "word": "in",
+   "start": 473.771,
+   "end": 473.811,
+   "satz": 104
+  },
+  {
+   "word": "a",
+   "start": 473.851,
+   "end": 473.871,
+   "satz": 104
+  },
+  {
+   "word": "single",
+   "start": 473.931,
+   "end": 474.151,
+   "satz": 104
+  },
+  {
+   "word": "moment.",
+   "start": 474.171,
+   "end": 474.411,
+   "satz": 104
+  },
+  {
+   "word": "In",
+   "start": 475.292,
+   "end": 475.332,
+   "satz": 105
+  },
+  {
+   "word": "the",
+   "start": 475.372,
+   "end": 475.432,
+   "satz": 105
+  },
+  {
+   "word": "next",
+   "start": 475.452,
+   "end": 475.593,
+   "satz": 105
+  },
+  {
+   "word": "video,",
+   "start": 475.633,
+   "end": 475.853,
+   "satz": 105
+  },
+  {
+   "word": "we",
+   "start": 475.933,
+   "end": 476.013,
+   "satz": 105
+  },
+  {
+   "word": "look",
+   "start": 476.053,
+   "end": 476.173,
+   "satz": 105
+  },
+  {
+   "word": "at",
+   "start": 476.213,
+   "end": 476.253,
+   "satz": 105
+  },
+  {
+   "word": "one",
+   "start": 476.313,
+   "end": 476.373,
+   "satz": 105
+  },
+  {
+   "word": "of",
+   "start": 476.393,
+   "end": 476.453,
+   "satz": 105
+  },
+  {
+   "word": "the",
+   "start": 476.473,
+   "end": 476.554,
+   "satz": 105
+  },
+  {
+   "word": "oldest",
+   "start": 476.654,
+   "end": 476.874,
+   "satz": 105
+  },
+  {
+   "word": "stories",
+   "start": 476.914,
+   "end": 477.174,
+   "satz": 105
+  },
+  {
+   "word": "about",
+   "start": 477.214,
+   "end": 477.354,
+   "satz": 105
+  },
+  {
+   "word": "falling",
+   "start": 477.414,
+   "end": 477.655,
+   "satz": 105
+  },
+  {
+   "word": "walls:",
+   "start": 477.675,
+   "end": 477.935,
+   "satz": 105
+  },
+  {
+   "word": "the",
+   "start": 478.215,
+   "end": 478.315,
+   "satz": 105
+  },
+  {
+   "word": "walls",
+   "start": 478.335,
+   "end": 478.536,
+   "satz": 105
+  },
+  {
+   "word": "of",
+   "start": 478.576,
+   "end": 478.616,
+   "satz": 105
+  },
+  {
+   "word": "Jericho.",
+   "start": 478.656,
+   "end": 478.976,
+   "satz": 105
+  },
+  {
+   "word": "What",
+   "start": 479.857,
+   "end": 479.957,
+   "satz": 106
+  },
+  {
+   "word": "does",
+   "start": 479.977,
+   "end": 480.057,
+   "satz": 106
+  },
+  {
+   "word": "the",
+   "start": 480.097,
+   "end": 480.157,
+   "satz": 106
+  },
+  {
+   "word": "Bible",
+   "start": 480.197,
+   "end": 480.437,
+   "satz": 106
+  },
+  {
+   "word": "tell",
+   "start": 480.457,
+   "end": 480.598,
+   "satz": 106
+  },
+  {
+   "word": "us,",
+   "start": 480.678,
+   "end": 480.738,
+   "satz": 106
+  },
+  {
+   "word": "and",
+   "start": 480.898,
+   "end": 480.978,
+   "satz": 106
+  },
+  {
+   "word": "what",
+   "start": 481.038,
+   "end": 481.138,
+   "satz": 106
+  },
+  {
+   "word": "did",
+   "start": 481.158,
+   "end": 481.238,
+   "satz": 106
+  },
+  {
+   "word": "archaeologists",
+   "start": 481.318,
+   "end": 481.899,
+   "satz": 106
+  },
+  {
+   "word": "really",
+   "start": 481.939,
+   "end": 482.119,
+   "satz": 106
+  },
+  {
+   "word": "find?",
+   "start": 482.159,
+   "end": 482.379,
+   "satz": 106
+  },
+  {
+   "word": "If",
+   "start": 483.26,
+   "end": 483.3,
+   "satz": 107
+  },
+  {
+   "word": "you",
+   "start": 483.34,
+   "end": 483.4,
+   "satz": 107
+  },
+  {
+   "word": "want",
+   "start": 483.44,
+   "end": 483.54,
+   "satz": 107
+  },
+  {
+   "word": "to",
+   "start": 483.561,
+   "end": 483.601,
+   "satz": 107
+  },
+  {
+   "word": "see",
+   "start": 483.641,
+   "end": 483.761,
+   "satz": 107
+  },
+  {
+   "word": "it,",
+   "start": 483.801,
+   "end": 483.861,
+   "satz": 107
+  },
+  {
+   "word": "subscribe",
+   "start": 483.981,
+   "end": 484.381,
+   "satz": 107
+  },
+  {
+   "word": "so",
+   "start": 484.421,
+   "end": 484.481,
+   "satz": 107
+  },
+  {
+   "word": "you",
+   "start": 484.541,
+   "end": 484.602,
+   "satz": 107
+  },
+  {
+   "word": "don't",
+   "start": 484.622,
+   "end": 484.742,
+   "satz": 107
+  },
+  {
+   "word": "miss",
+   "start": 484.762,
+   "end": 484.902,
+   "satz": 107
+  },
+  {
+   "word": "it.",
+   "start": 484.962,
+   "end": 485.042,
+   "satz": 107
+  }
+ ]
+}

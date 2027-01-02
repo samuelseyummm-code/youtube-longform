@@ -1,0 +1,15 @@
+{
+ "fehler": [],
+ "hinweise": [
+  "   1.22s wind howling: schon benutzt in 05_napoleon",
+  "  22.74s armor movement: schon benutzt in 04_david",
+  " 231.11s crowd murmur: schon benutzt in 04_david",
+  " 234.89s marching army: schon benutzt in 04_david",
+  " 276.86s hit deep: schon benutzt in 04_david",
+  " 280.30s quill writing: schon benutzt in 04_david",
+  " 344.44s sub drop: schon benutzt in 09_sarajevo",
+  " 400.08s stone drop: schon benutzt in 06_pest"
+ ],
+ "anzahl": 57,
+ "verschiedene": 57
+}

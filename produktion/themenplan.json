@@ -128,8 +128,10 @@
    "hauptfrage": "Wie fiel die Mauer in einer Nacht, und warum durch einen Versprecher?",
    "schulstoff": "Kl. 10",
    "bibel": false,
-   "status": "freigegeben",
-   "plan": "Plan 1 (16.12.2026)"
+   "status": "fertig",
+   "plan": "Plan 1 (16.12.2026)",
+   "ordner": "11_mauerfall",
+   "geaendert": "2027-01-02T01:13:07"
   },
   {
    "nr": 12,
